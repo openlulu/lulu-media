@@ -2,6 +2,8 @@
 
 [作者主页](https://www.douyin.com/user/MS4wLjABAAAAxeMJ_tk0kTeL4u1aEtmlTvQRfZSKQvyE03mM8QdakAPYqA-uImaTAtci9KSRO7k6) · 已归档 **137 / 137** 条视频，按北京时间倒序排列。每期目录包含 `video.mp4` 和 2～3 张表情 GIF，共 341 张。
 
+[表情含义与适用场景](GIF.md) · [表情数据清单](gif-catalog.json)
+
 [作品 ID](ids.txt) 和 [完整元数据](index.json) 仅记录已归档视频。元数据包含原始文案、发布时间、来源、时长、分辨率、编码和 SHA-256 校验值。 GIF 为 240×240，约 15 帧/秒，按原速循环。索引中的 start 和 duration 均以秒计。
 
 |发布日期|时间|作品 ID · 抖音原页|视频|时长|表情 GIF|

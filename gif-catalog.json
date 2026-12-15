@@ -1,0 +1,6104 @@
+{
+  "collection": "lulu-curated-20261106",
+  "gifs": [
+    {
+      "path": "2026-12-11/01.gif",
+      "sha256": "079daadc634915aa9f24e5ae7dd953e239428fdd5312b3ef8e340c4f3945b0e1",
+      "frames_reviewed": 27,
+      "meaning": "我来闯关",
+      "note": "玩跳台冲刺",
+      "usage": "主动接挑战",
+      "reference": null
+    },
+    {
+      "path": "2026-12-11/02.gif",
+      "sha256": "567c685a13308b72715ee424da1bb300521d1986504b6efd6afcb6320feef812",
+      "frames_reviewed": 20,
+      "meaning": "轮到我了吗",
+      "note": "探头升起来",
+      "usage": "等着轮到自己",
+      "reference": null
+    },
+    {
+      "path": "2026-12-11/03.gif",
+      "sha256": "bc4fd2360346e5db9ab40491fb942aef1b5b49675e0ac522f7d1b2de4422299a",
+      "frames_reviewed": 25,
+      "meaning": "让我想想",
+      "note": "抱着小手歪头",
+      "usage": "想办法",
+      "reference": null
+    },
+    {
+      "path": "2026-12-04/01.gif",
+      "sha256": "1b92a5dffe66cbdb841635aea20a2ab276d2af296b2333b761ff5536548f6894",
+      "frames_reviewed": 27,
+      "meaning": "不想出门",
+      "note": "裹被子窝窗边",
+      "usage": "拒绝出门",
+      "reference": null
+    },
+    {
+      "path": "2026-12-04/02.gif",
+      "sha256": "144b9c34926e20faeff6f7a97cdf2d44e909d7e6f4ed6565fd33c3fc68e3aa99",
+      "frames_reviewed": 23,
+      "meaning": "冒寒赴约",
+      "note": "雪地走近",
+      "usage": "冬日赴约",
+      "reference": null
+    },
+    {
+      "path": "2026-11-27/01.gif",
+      "sha256": "27c22da36afffb6a91c739d4373b6180fb600dae02463467e0b93079e17f14c4",
+      "frames_reviewed": 19,
+      "meaning": "你说什么",
+      "note": "侧脸凑近",
+      "usage": "没听清",
+      "reference": null
+    },
+    {
+      "path": "2026-11-27/02.gif",
+      "sha256": "c46e11b3eee269a98712fdbda2f98aa67a9db786f271491535d4e1498ccabf83",
+      "frames_reviewed": 25,
+      "meaning": "看我的新装",
+      "note": "穿菠萝装转圈",
+      "usage": "展示穿搭",
+      "reference": null
+    },
+    {
+      "path": "2026-11-27/03.gif",
+      "sha256": "064c2c358fd69e965b13b496da78d7d278f3c23d0a191325df272717853d6bf6",
+      "frames_reviewed": 27,
+      "meaning": "舍不得分",
+      "note": "抱紧菠萝",
+      "usage": "护食",
+      "reference": null
+    },
+    {
+      "path": "2026-11-20/01.gif",
+      "sha256": "5236a68a0ee66692e625812417451739c60bad0f698d023f08cbb35b8fe0e322",
+      "frames_reviewed": 27,
+      "meaning": "先走啦",
+      "note": "滑板滑远",
+      "usage": "先行离开",
+      "reference": null
+    },
+    {
+      "path": "2026-11-20/02.gif",
+      "sha256": "0ce57cf7be83f1ab95f74e1c67eef319079a7253569e0e7e86e9941e3448d491",
+      "frames_reviewed": 27,
+      "meaning": "稳住",
+      "note": "躲在伞下滑行",
+      "usage": "提醒冷静",
+      "reference": null
+    },
+    {
+      "path": "2026-11-20/03.gif",
+      "sha256": "a685f29f7faa93b009952bea14febf26f0f1cbdeddfdd93708fe087734de40df",
+      "frames_reviewed": 27,
+      "meaning": "快停下",
+      "note": "滑向围栏",
+      "usage": "玩滑板失控",
+      "reference": null
+    },
+    {
+      "path": "2026-11-13/01.gif",
+      "sha256": "f6ffa725d86e60cd92458cc575430026691e61448e4e26da50c9bc0a0ca4f2c2",
+      "frames_reviewed": 19,
+      "meaning": "滴滴接人",
+      "note": "开小车仰头笑",
+      "usage": "接朋友",
+      "reference": null
+    },
+    {
+      "path": "2026-11-13/02.gif",
+      "sha256": "3b7e9e55fb0589d49d3471bb6dd05755eb31cd09b0a84a8caf419fd845d45ab2",
+      "frames_reviewed": 19,
+      "meaning": "等你上车",
+      "note": "车门边露头",
+      "usage": "等人上车",
+      "reference": null
+    },
+    {
+      "path": "2026-11-13/03.gif",
+      "sha256": "8a2c5f9ecc59d1f379a85083849bdea5bd71485d29f9d5b9229310c6088cb361",
+      "frames_reviewed": 19,
+      "meaning": "溜了",
+      "note": "缩到窗后",
+      "usage": "结束聊天",
+      "reference": null
+    },
+    {
+      "path": "2026-11-06/01.gif",
+      "sha256": "d05c447fae6113be829e2974e5debc6f4df3e9a090e536465a742ceb1dac01bd",
+      "frames_reviewed": 27,
+      "meaning": "放空一下",
+      "note": "背对夕阳",
+      "usage": "看日落",
+      "reference": null
+    },
+    {
+      "path": "2026-11-06/02.gif",
+      "sha256": "86f9815ef8b558e6353369c09b82028cc627b79e74c5f3d896c64e9894a485a4",
+      "frames_reviewed": 23,
+      "meaning": "惊喜登场",
+      "note": "从远处跳近",
+      "usage": "惊喜现身",
+      "reference": null
+    },
+    {
+      "path": "2026-11-06/03.gif",
+      "sha256": "d7792d43627bfa8436a1fc80d5f67cbf07d1f3cd6917eec71ec1943363f19cb4",
+      "frames_reviewed": 27,
+      "meaning": "彻底放松",
+      "note": "仰头躺倒",
+      "usage": "忙完休息",
+      "reference": null
+    },
+    {
+      "path": "2026-10-30/01.gif",
+      "sha256": "6e571bab5c2392e5fb859c340cc970326768f8f115d7a958d9f5e97aba68fe28",
+      "frames_reviewed": 24,
+      "meaning": "一起运动",
+      "note": "广场扭身",
+      "usage": "邀人锻炼",
+      "reference": null
+    },
+    {
+      "path": "2026-10-30/02.gif",
+      "sha256": "9698db09ec168e4455ef481b8cadb6a51b71c45e38703ae2543d5faa302cf5c1",
+      "frames_reviewed": 27,
+      "meaning": "体力见底",
+      "note": "坐下歪倒",
+      "usage": "运动后累倒",
+      "reference": null
+    },
+    {
+      "path": "2026-10-30/03.gif",
+      "sha256": "2ae3a4184d424489c7715583846edc83a43334676c9967583092b05573ee07bc",
+      "frames_reviewed": 22,
+      "meaning": "活动一下",
+      "note": "歪头扭脖子",
+      "usage": "久坐休息",
+      "reference": null
+    },
+    {
+      "path": "2026-10-23/01.gif",
+      "sha256": "790f652b416d9d526e9eebcef968c8605b029a00394cd513cf1bae62d9edd1b3",
+      "frames_reviewed": 27,
+      "meaning": "享受周末",
+      "note": "趴着晒太阳",
+      "usage": "晒太阳",
+      "reference": null
+    },
+    {
+      "path": "2026-10-23/02.gif",
+      "sha256": "7a7b0df9200607e1a8a0ff614c6c092abbc23003dd96291eb781fb4a93e78f16",
+      "frames_reviewed": 27,
+      "meaning": "出来兜风",
+      "note": "笑着骑车靠近",
+      "usage": "邀人骑行",
+      "reference": null
+    },
+    {
+      "path": "2026-10-23/03.gif",
+      "sha256": "ea7b11b7de7929ab7f5e4b3a39cc231899f4c95b39aa4d0eec5f0fbedd54e612",
+      "frames_reviewed": 27,
+      "meaning": "晒个太阳",
+      "note": "背朝上躺着",
+      "usage": "午后偷懒",
+      "reference": null
+    },
+    {
+      "path": "2026-10-16/01.gif",
+      "sha256": "0a065b0a8d7a306f45d0fcab6eff851cb3a507476057ae6cc767f7e896ee1e0c",
+      "frames_reviewed": 27,
+      "meaning": "没扶稳",
+      "note": "从浴缸边滑落",
+      "usage": "意外滑倒",
+      "reference": null
+    },
+    {
+      "path": "2026-10-16/02.gif",
+      "sha256": "ccb849351324bf545c9d7805b0a021be1947363ce223c2915db83e6db4df9bf2",
+      "frames_reviewed": 20,
+      "meaning": "洗好啦",
+      "note": "裹着毛巾转头",
+      "usage": "洗漱结束",
+      "reference": null
+    },
+    {
+      "path": "2026-10-16/03.gif",
+      "sha256": "37f0db36d6a25129a9578466f71c66946c8edb9008ba747631d9b0967093b385",
+      "frames_reviewed": 22,
+      "meaning": "不想起来",
+      "note": "扒着浴缸边",
+      "usage": "赖在浴室",
+      "reference": null
+    },
+    {
+      "path": "2026-10-09/01.gif",
+      "sha256": "2e349764a7a849aedd59ab5fff7bd5c65375b551678160e2ea4273144f54ea81",
+      "frames_reviewed": 19,
+      "meaning": "怎么回事",
+      "note": "掀开遮挡露头",
+      "usage": "突闻八卦",
+      "reference": null
+    },
+    {
+      "path": "2026-10-09/02.gif",
+      "sha256": "26fd1506855b4b023d3c9bbce472f3c6e5ad508efb630011881d2685a847f1ed",
+      "frames_reviewed": 20,
+      "meaning": "有点慌张",
+      "note": "桌边来回跑",
+      "usage": "手忙脚乱",
+      "reference": null
+    },
+    {
+      "path": "2026-10-02/01.gif",
+      "sha256": "d6dcaed1ff0ca48cc9e50ca21783e8c9f96dc9ad88a2588e302feec390f0d41d",
+      "frames_reviewed": 22,
+      "meaning": "悠闲看戏",
+      "note": "趴在栏杆上笑",
+      "usage": "轻松围观",
+      "reference": null
+    },
+    {
+      "path": "2026-10-02/02.gif",
+      "sha256": "5b89bfb4f213d898e7e8fe1f0a259f2c2294161616513b6517109e802e3f3e8f",
+      "frames_reviewed": 27,
+      "meaning": "嗯哼",
+      "note": "歪头看镜头",
+      "usage": "俏皮回应",
+      "reference": null
+    },
+    {
+      "path": "2026-09-25/01.gif",
+      "sha256": "f8fa6bb21c62007f7b948ff4f1d77f7a27c40e613471881db0c597d838354396",
+      "frames_reviewed": 19,
+      "meaning": "准备好了",
+      "note": "正面盯住",
+      "usage": "等待指令",
+      "reference": null
+    },
+    {
+      "path": "2026-09-25/02.gif",
+      "sha256": "b76c20f63dfc5a6c5fcf76e86326b5df382f0d6dbbd50bb2b1667b2ba5279e89",
+      "frames_reviewed": 27,
+      "meaning": "突然出击",
+      "note": "戴头盔跃过箱子",
+      "usage": "突然出现",
+      "reference": null
+    },
+    {
+      "path": "2026-09-25/03.gif",
+      "sha256": "bfc462e4e080e3576d23016dd993a0b3a20b0c1e250f4dcb6f86a21e43b1d22e",
+      "frames_reviewed": 19,
+      "meaning": "收不住了",
+      "note": "钻进箱子滑走",
+      "usage": "紧急撤离",
+      "reference": null
+    },
+    {
+      "path": "2026-09-18/01.gif",
+      "sha256": "cbdbe1d5ccb548ff4edc1e85b7528af7b2fee478e1280996d35575ff4dfd3fdb",
+      "frames_reviewed": 35,
+      "meaning": "错啦",
+      "note": "低头鞠躬",
+      "usage": "道歉赔笑",
+      "reference": null
+    },
+    {
+      "path": "2026-09-18/02.gif",
+      "sha256": "4ce34d4d31e32dd42a1fe3b2d673e832e9f13125873deae92e4f545a69546309",
+      "frames_reviewed": 19,
+      "meaning": "我在哪",
+      "note": "坐起发愣",
+      "usage": "刚睡醒",
+      "reference": null
+    },
+    {
+      "path": "2026-09-18/03.gif",
+      "sha256": "b9acd52d276121629c7b94ff26865d3c01693bd4fb1b601877c78f53433c9ffb",
+      "frames_reviewed": 19,
+      "meaning": "心虚躲躲",
+      "note": "缩在角落",
+      "usage": "闯祸心虚",
+      "reference": null
+    },
+    {
+      "path": "2026-09-11/01.gif",
+      "sha256": "113f556b7bda37eba1952a2c29857b1be38f69250042d37a5d146b5d40df7217",
+      "frames_reviewed": 19,
+      "meaning": "咦",
+      "note": "歪脑袋张嘴",
+      "usage": "好奇追问",
+      "reference": null
+    },
+    {
+      "path": "2026-09-11/02.gif",
+      "sha256": "88200f1e7f1cce6513fb54b2eb93433a82e6eb3bb53451dfaa9e329f4365be80",
+      "frames_reviewed": 25,
+      "meaning": "开心出门",
+      "note": "沿路小跳",
+      "usage": "轻快出门",
+      "reference": null
+    },
+    {
+      "path": "2026-09-11/03.gif",
+      "sha256": "1aab7ee47bb0a29ee7fbdcfcefdc4edb1cb99942ced31f661107b388f088e132",
+      "frames_reviewed": 19,
+      "meaning": "烦恼走开",
+      "note": "蹦着前进",
+      "usage": "安慰朋友",
+      "reference": null
+    },
+    {
+      "path": "2026-09-04/01.gif",
+      "sha256": "94effb53d1d84fc8b6ae41d86787b3136910a6fbe41dd05eced865be22df7863",
+      "frames_reviewed": 19,
+      "meaning": "我来指挥",
+      "note": "场边跑动",
+      "usage": "接管现场",
+      "reference": null
+    },
+    {
+      "path": "2026-09-04/02.gif",
+      "sha256": "3c563bbd8c01d456fbb47c8cdd70c71f910f2ab502f9bcd2fb83b7193e120ef2",
+      "frames_reviewed": 19,
+      "meaning": "听我口令",
+      "note": "闭眼转头",
+      "usage": "提醒注意",
+      "reference": null
+    },
+    {
+      "path": "2026-09-04/03.gif",
+      "sha256": "f587da9ec019bc8de6e850d00cf939528e6b83af6fc783f06aca90934d9baed5",
+      "frames_reviewed": 27,
+      "meaning": "全场看我",
+      "note": "人群中挥动",
+      "usage": "集体欢呼",
+      "reference": null
+    },
+    {
+      "path": "2026-08-28/01.gif",
+      "sha256": "74dd248e22a9bbac89642d03e2e041699917949915047dc9c607e48af6b72804",
+      "frames_reviewed": 27,
+      "meaning": "无语了",
+      "note": "坐在转椅上转走",
+      "usage": "遇到离谱的话、尴尬的操作或不想吐槽的事时，表达无语。",
+      "reference": "C013"
+    },
+    {
+      "path": "2026-08-28/02.gif",
+      "sha256": "cc6b2e687f09ca5db91223127c70cb8dd512826df51b7e0e1cc441fd20473385",
+      "frames_reviewed": 19,
+      "meaning": "听歌放空",
+      "note": "戴耳机仰头",
+      "usage": "休闲、享受当下或忙完想放松时，回应轻松的话题。",
+      "reference": "C014"
+    },
+    {
+      "path": "2026-08-28/03.gif",
+      "sha256": "e21d566c130f9bc6671e34f69bee1eb45a1b887e8b54820db9d5fb6afb2b5cc4",
+      "frames_reviewed": 27,
+      "meaning": "沉浸其中",
+      "note": "戴耳机摇摆",
+      "usage": "分享歌单",
+      "reference": null
+    },
+    {
+      "path": "2026-08-21/01.gif",
+      "sha256": "cbf4f721043f16ff87e5eaa7edf811c6eee042af33fd0a33f48d958735bedee2",
+      "frames_reviewed": 27,
+      "meaning": "小心脚下",
+      "note": "台阶上蹦跳",
+      "usage": "开心下楼",
+      "reference": null
+    },
+    {
+      "path": "2026-08-21/02.gif",
+      "sha256": "2aba65e4e86d668aa22a11aa2377b2709ee71bc8d77b98dd51a6ea2b0e64a96f",
+      "frames_reviewed": 19,
+      "meaning": "好事在手",
+      "note": "拿着甜筒走",
+      "usage": "晒甜品",
+      "reference": null
+    },
+    {
+      "path": "2026-08-21/03.gif",
+      "sha256": "d0d739247992a1a07cd8e1b6a9c1d5de4ee179aad14ba833e22b5ad180f21433",
+      "frames_reviewed": 27,
+      "meaning": "先走啦",
+      "note": "背过身走开",
+      "usage": "暂时离开",
+      "reference": null
+    },
+    {
+      "path": "2026-08-14/01.gif",
+      "sha256": "b968b3a0baac20b49092f6e1a144869532a443bc705b57fdd55ae0bce285324c",
+      "frames_reviewed": 27,
+      "meaning": "悄悄行动",
+      "note": "夜里捧着东西回头",
+      "usage": "深夜找吃的",
+      "reference": null
+    },
+    {
+      "path": "2026-08-14/02.gif",
+      "sha256": "4f3e4a4e74d040289c1d65ea7ae7d4bc4966c06d466ce39356769da4a4a79489",
+      "frames_reviewed": 27,
+      "meaning": "打个招呼",
+      "note": "圆窗探头笑又缩回",
+      "usage": "短暂冒泡",
+      "reference": null
+    },
+    {
+      "path": "2026-08-14/03.gif",
+      "sha256": "927940151d56413da1bbbdebfb988f9c1a53db87798688d46cf8a63dae4a1343",
+      "frames_reviewed": 22,
+      "meaning": "得手就溜",
+      "note": "转身走开",
+      "usage": "分享收获",
+      "reference": null
+    },
+    {
+      "path": "2026-08-07/01.gif",
+      "sha256": "daf6e0d49f27782f0f345ca6cdafd7df9d24549e7ed8b83da627d24c3c30c995",
+      "frames_reviewed": 24,
+      "meaning": "开心登场",
+      "note": "从旁边跳出来",
+      "usage": "开心上线",
+      "reference": null
+    },
+    {
+      "path": "2026-08-07/02.gif",
+      "sha256": "1023e74f60edd477968213d4c7297f64eee50f06928a9f8612ac407491c15b1d",
+      "frames_reviewed": 27,
+      "meaning": "偷偷看",
+      "note": "躲在绿叶后",
+      "usage": "有点害羞、想关注对方又不好意思直视时，悄悄露个面。",
+      "reference": "C016"
+    },
+    {
+      "path": "2026-07-31/01.gif",
+      "sha256": "b1d77687f3da6e41686fe00cf8d6a4bceae218df891989ab2951b0b0c0860336",
+      "frames_reviewed": 20,
+      "meaning": "有点丧",
+      "note": "裹紧雨衣",
+      "usage": "雨天低落",
+      "reference": null
+    },
+    {
+      "path": "2026-07-31/02.gif",
+      "sha256": "9146ee9fc0c344dd2d9eb1dd89bf809c22e65ffd85351e3019a6143aa0a1fe60",
+      "frames_reviewed": 27,
+      "meaning": "安静等候",
+      "note": "雨窗旁伫立",
+      "usage": "等人回复",
+      "reference": null
+    },
+    {
+      "path": "2026-07-31/03.gif",
+      "sha256": "d8509c83061105f740ac573d4c29b825cd8f541ac74c4a9dba7856f63fce3957",
+      "frames_reviewed": 27,
+      "meaning": "心情低落",
+      "note": "回头看雨",
+      "usage": "心情低落、提不起劲或想安静一会儿时，表达自己的情绪。",
+      "reference": "C008"
+    },
+    {
+      "path": "2026-07-24/01.gif",
+      "sha256": "f2a4c3714773da24a93419e50efcb3e25e45d229d2410bf49286104752e89e33",
+      "frames_reviewed": 27,
+      "meaning": "呵呵再见",
+      "note": "笑着转身",
+      "usage": "不想继续接某个玩笑或话题时，用“呵呵”轻轻带过并结束回应。",
+      "reference": "C002"
+    },
+    {
+      "path": "2026-07-24/02.gif",
+      "sha256": "4a06a5c4cd20d209bc420c1427787e6f1005eae3cccaa0847a144c37122e9a1b",
+      "frames_reviewed": 21,
+      "meaning": "走喽",
+      "note": "背对镜头跑远",
+      "usage": "准备暂时离开聊天、去忙别的事情，或开玩笑地表示“我先溜了”。",
+      "reference": "C003"
+    },
+    {
+      "path": "2026-07-24/03.gif",
+      "sha256": "0823fc1f7db882910aa3e5818260b5e0cd892f326090176c307f81affb32b21e",
+      "frames_reviewed": 27,
+      "meaning": "我来了",
+      "note": "坐上小车靠近",
+      "usage": "回应呼唤、加入聊天或答应过来时，表示“来咯／我到了”。",
+      "reference": "C017"
+    },
+    {
+      "path": "2026-07-17/01.gif",
+      "sha256": "9fcc6c8a86f37282fa11ca36b7d38d6a8773a30236ea1b1713cd785fe56ef3d3",
+      "frames_reviewed": 25,
+      "meaning": "养生时间",
+      "note": "躺着晃悠",
+      "usage": "泡澡放松",
+      "reference": null
+    },
+    {
+      "path": "2026-07-17/02.gif",
+      "sha256": "e1fb47a9d51b05cc213b8046568a9cdb732a5743c6ded8c2b335416506f704e0",
+      "frames_reviewed": 27,
+      "meaning": "舒服极了",
+      "note": "泡在盆里闭眼",
+      "usage": "犒劳自己",
+      "reference": null
+    },
+    {
+      "path": "2026-07-10/01.gif",
+      "sha256": "37d384c1442ff820ba9c134a0c58d08ca256b50a1d2caf8eada4da38d37a3c29",
+      "frames_reviewed": 25,
+      "meaning": "边吃边看",
+      "note": "藏在西瓜后吃",
+      "usage": "表示正在吃饭、要开吃或暂时去吃东西。",
+      "reference": "C125"
+    },
+    {
+      "path": "2026-07-10/02.gif",
+      "sha256": "5b501d6801e9bbc0cd46babf2c67cde72d377e996ab78c3ff857b05f7f67e59c",
+      "frames_reviewed": 26,
+      "meaning": "太好笑了",
+      "note": "看屏幕大笑",
+      "usage": "接朋友的梗",
+      "reference": null
+    },
+    {
+      "path": "2026-07-10/03.gif",
+      "sha256": "6b16b301eb57df47699d07d741b0917984fb34e155a08e7bca66d94b5f55e43a",
+      "frames_reviewed": 27,
+      "meaning": "笑不活了",
+      "note": "夜里扑倒在地",
+      "usage": "笑到趴下",
+      "reference": null
+    },
+    {
+      "path": "2026-07-03/01.gif",
+      "sha256": "eb26c3baa14cb9444cd37ee59bd40f805453aa8581ce8df1d0e7c0e754db6437",
+      "frames_reviewed": 27,
+      "meaning": "还没好吗",
+      "note": "来回走动",
+      "usage": "催进度",
+      "reference": null
+    },
+    {
+      "path": "2026-07-03/02.gif",
+      "sha256": "f28f83069999bde2f46207c848c0a68bb744b0a16ddab09860b65fe14b24855e",
+      "frames_reviewed": 27,
+      "meaning": "目不转睛",
+      "note": "盯着眼前的东西",
+      "usage": "专注观察",
+      "reference": null
+    },
+    {
+      "path": "2026-07-03/03.gif",
+      "sha256": "0b16aab8ed028628fb9cf80fdc57a36c0f23613dd87fa11e0d2b2d869979fb93",
+      "frames_reviewed": 26,
+      "meaning": "开饭了吗",
+      "note": "抬头等吃",
+      "usage": "饭还没好、正在等开饭或期待美食时，表达“等着吃”。",
+      "reference": "C122"
+    },
+    {
+      "path": "2026-06-26/01.gif",
+      "sha256": "12c694c1147fd87c411a492738805bad3fd07ed1c713ee957de8182865248e84",
+      "frames_reviewed": 27,
+      "meaning": "困得撑不住",
+      "note": "桌前闭眼点头",
+      "usage": "想睡、犯困或撑不住精神时，表示“我困了”。",
+      "reference": "C126"
+    },
+    {
+      "path": "2026-06-26/02.gif",
+      "sha256": "287461f4399ab1bb0d93a5572fc3f85c808d7d3d98154c94312c445c8027bb51",
+      "frames_reviewed": 27,
+      "meaning": "再看五分钟",
+      "note": "被窝里看手机",
+      "usage": "刷手机",
+      "reference": null
+    },
+    {
+      "path": "2026-06-26/03.gif",
+      "sha256": "f01a950104125ce8fddf5c4b5c97262bd72b5b26f080f953ce6166fd762af883",
+      "frames_reviewed": 27,
+      "meaning": "后悔熬夜",
+      "note": "站着慢慢瘫下",
+      "usage": "发现做错、错过机会或想起不该做的事时，表达后悔。",
+      "reference": "C119"
+    },
+    {
+      "path": "2026-06-19/01.gif",
+      "sha256": "eb6141e4e1eae5db7173ec893b0e87262d1b3ff08d1bf4d8d84aee15217a5170",
+      "frames_reviewed": 27,
+      "meaning": "我来接",
+      "note": "球场迎球跑",
+      "usage": "主动救场",
+      "reference": null
+    },
+    {
+      "path": "2026-06-19/02.gif",
+      "sha256": "1de33455778164028773261c2657c977efc2fb22d9dddba781b4ff84e239ad24",
+      "frames_reviewed": 27,
+      "meaning": "尽力了",
+      "note": "扑倒在球堆里",
+      "usage": "救场失败",
+      "reference": null
+    },
+    {
+      "path": "2026-06-19/03.gif",
+      "sha256": "187fc2f0f9cc02e69cca1e217e721efff22f9639570ef98a650ccd4101b8a769",
+      "frames_reviewed": 27,
+      "meaning": "快跑",
+      "note": "滚着逃开",
+      "usage": "紧急撤离",
+      "reference": null
+    },
+    {
+      "path": "2026-06-12/01.gif",
+      "sha256": "1dbd5164f82a3483eb96baab14b5370cacf1cdd3a05fbba9aa7b707f7a58e73c",
+      "frames_reviewed": 23,
+      "meaning": "等不及了",
+      "note": "歪着身子晃",
+      "usage": "等烧烤",
+      "reference": null
+    },
+    {
+      "path": "2026-06-12/02.gif",
+      "sha256": "205db272ff9bef65f1dc051fc59cd72e5ac1fe3db806ce307ce641b114f36324",
+      "frames_reviewed": 27,
+      "meaning": "逗你玩",
+      "note": "从柱后探头又缩回",
+      "usage": "熟人玩笑",
+      "reference": null
+    },
+    {
+      "path": "2026-06-12/03.gif",
+      "sha256": "602d69803692463d7089f265ae32abfa0f9533407133c627b3ac58b755337322",
+      "frames_reviewed": 27,
+      "meaning": "都想尝尝",
+      "note": "左右换着吃",
+      "usage": "分享零食",
+      "reference": null
+    },
+    {
+      "path": "2026-06-05/01.gif",
+      "sha256": "ef5747e523baec424a561c856c65f49808b5d2a15739f04024081a22d16e8fa8",
+      "frames_reviewed": 26,
+      "meaning": "想下水",
+      "note": "泳池边歪身",
+      "usage": "准备游泳",
+      "reference": null
+    },
+    {
+      "path": "2026-06-05/02.gif",
+      "sha256": "2788d6d7ee4c7ba6bd5818491fac6985b0b20604210c85bbba531cb175a7c926",
+      "frames_reviewed": 27,
+      "meaning": "调皮一下",
+      "note": "摸鼻子咧嘴笑",
+      "usage": "熟人闲聊或互相打趣时，用随意的小动作轻松接话。",
+      "reference": "C117"
+    },
+    {
+      "path": "2026-06-05/03.gif",
+      "sha256": "3dc66daa398e932e7d2b5321099307f879190737bd03a9b822c12d4a48877b96",
+      "frames_reviewed": 20,
+      "meaning": "悠闲度假",
+      "note": "戴墨镜漂泳圈",
+      "usage": "休闲、享受当下或忙完想放松时，回应轻松的话题。",
+      "reference": "C011"
+    },
+    {
+      "path": "2026-05-29/01.gif",
+      "sha256": "0648f366ddbd7a6f1dbf7039f620696849c86bea88db8adbc0f062c590cfa60e",
+      "frames_reviewed": 27,
+      "meaning": "好困",
+      "note": "沙发上打哈欠",
+      "usage": "想睡、犯困或撑不住精神时，表示“我困了”。",
+      "reference": "C123"
+    },
+    {
+      "path": "2026-05-29/02.gif",
+      "sha256": "9ce61eb6dee5dd3e37fd19ff157ed6133080ef8b436ada47602229716c631231",
+      "frames_reviewed": 25,
+      "meaning": "都喜欢",
+      "note": "举着两样东西大笑",
+      "usage": "看到喜欢的东西、听到合心意的话或想表达好感时使用。",
+      "reference": "C129"
+    },
+    {
+      "path": "2026-05-29/03.gif",
+      "sha256": "a78a842cff113669d807077c6f881162f01738796858048c0a16bd9d90ff5ee1",
+      "frames_reviewed": 21,
+      "meaning": "求求了",
+      "note": "双手合起看你",
+      "usage": "撒娇请求",
+      "reference": null
+    },
+    {
+      "path": "2026-05-22/01.gif",
+      "sha256": "8c25692ecab9e5feb06592323bc6e4240d9152150fbd0ef880766f0c2ed69464",
+      "frames_reviewed": 27,
+      "meaning": "等开饭",
+      "note": "餐桌前坐好",
+      "usage": "饭还没好、正在等开饭或期待美食时，表达“等着吃”。",
+      "reference": "C162"
+    },
+    {
+      "path": "2026-05-22/02.gif",
+      "sha256": "5bfa714586966d7ce54078ac23f8994f8918cdece38516c335309eec0373cd7e",
+      "frames_reviewed": 21,
+      "meaning": "什么情况",
+      "note": "头顶粉色物件转头",
+      "usage": "突发状况",
+      "reference": null
+    },
+    {
+      "path": "2026-05-22/03.gif",
+      "sha256": "592a45e9a9066bafa76610bde62c0d68611b20c6fdb662a4bfae71cb79912457",
+      "frames_reviewed": 27,
+      "meaning": "躺着吃",
+      "note": "端着盘子钻被窝",
+      "usage": "宅家休息",
+      "reference": null
+    },
+    {
+      "path": "2026-05-15/01.gif",
+      "sha256": "05b552434d2f319a8dd32b36d54cdbd722844ff186038cd4e314efc5c0dc00c4",
+      "frames_reviewed": 26,
+      "meaning": "好呀",
+      "note": "贴近镜头比耶",
+      "usage": "轻快地出场、回应拍照或分享小小的好消息时，比耶表示开心。",
+      "reference": "C147"
+    },
+    {
+      "path": "2026-05-15/02.gif",
+      "sha256": "6d3392887bc1e67afe7f1e7ebbdb590ac459ea7b63878ea9b1dd2fbac3b8ba88",
+      "frames_reviewed": 22,
+      "meaning": "准备出发",
+      "note": "背包转过去",
+      "usage": "准备出发",
+      "reference": null
+    },
+    {
+      "path": "2026-05-15/03.gif",
+      "sha256": "83f63255bd19207fa0c17981e31b02a6a3a00c7c1d5495246d29a27503945b6a",
+      "frames_reviewed": 19,
+      "meaning": "春游去",
+      "note": "小路上跑远",
+      "usage": "旅行出门",
+      "reference": null
+    },
+    {
+      "path": "2026-05-08/01.gif",
+      "sha256": "67a27771ab82b89df45a5c9e45bcb4f12a41db03d74bf111a1d716a621be4f94",
+      "frames_reviewed": 19,
+      "meaning": "我来帮忙",
+      "note": "跑来绊了一下又站稳",
+      "usage": "帮忙添乱",
+      "reference": null
+    },
+    {
+      "path": "2026-05-08/02.gif",
+      "sha256": "39bc4e6e30be6c111be6847ed140602dec3a70e34ad0b83add8248bc0bb3bddc",
+      "frames_reviewed": 27,
+      "meaning": "看看情况",
+      "note": "低头从门框下探身",
+      "usage": "想听后续、凑热闹或安静关注聊天时，表示“我来看看”。",
+      "reference": "C160"
+    },
+    {
+      "path": "2026-05-08/03.gif",
+      "sha256": "9fa519870e74546dfe65b7a29772631058645de3778d1c934b6244ad5eacaecf",
+      "frames_reviewed": 27,
+      "meaning": "发生什么了",
+      "note": "转头看向一旁",
+      "usage": "听见动静",
+      "reference": null
+    },
+    {
+      "path": "2026-05-01/01.gif",
+      "sha256": "e128043556e19c9722437612dcca1160f98d868fcce43ec6815399c013972732",
+      "frames_reviewed": 27,
+      "meaning": "等等我",
+      "note": "追着车跑",
+      "usage": "赶车",
+      "reference": null
+    },
+    {
+      "path": "2026-05-01/02.gif",
+      "sha256": "9f740525aa225e9ab555f8ccc280c91a3ce13803e3e43e41827800594dc89091",
+      "frames_reviewed": 27,
+      "meaning": "努力追赶",
+      "note": "一蹦一跳往前跑",
+      "usage": "追赶朋友",
+      "reference": null
+    },
+    {
+      "path": "2026-05-01/03.gif",
+      "sha256": "4fb63d85906c1331104b904a90bbd89341082d4b26dbe7358688ab8c65547353",
+      "frames_reviewed": 27,
+      "meaning": "还看得到我吗",
+      "note": "草丛里探头",
+      "usage": "害羞探头",
+      "reference": null
+    },
+    {
+      "path": "2026-04-24/01.gif",
+      "sha256": "6d1921f104d31c336ee4b5f85b9b4eb6fc9cac76f0a57f20f29100c236cdd867",
+      "frames_reviewed": 27,
+      "meaning": "太开心了",
+      "note": "荡起来张嘴笑",
+      "usage": "分享快乐",
+      "reference": null
+    },
+    {
+      "path": "2026-04-24/02.gif",
+      "sha256": "d40b81d458d85d2a5fb0bfb3ebf453eeeb6905cd66c280a6461c206ecfce3d4d",
+      "frames_reviewed": 27,
+      "meaning": "玩得尽兴",
+      "note": "晃过镜头",
+      "usage": "游乐场",
+      "reference": null
+    },
+    {
+      "path": "2026-04-17/01.gif",
+      "sha256": "586337ef7323250101ac4027d7f4d0c48d73ddf72a2790b8762cba7544a396e7",
+      "frames_reviewed": 24,
+      "meaning": "急着等答案",
+      "note": "走到面前张开嘴",
+      "usage": "催回应",
+      "reference": null
+    },
+    {
+      "path": "2026-04-17/02.gif",
+      "sha256": "8cbc14dc1394fc7900786bf239542dc1209a4fc0f539b89183caa50c0b9603ad",
+      "frames_reviewed": 20,
+      "meaning": "抱抱你",
+      "note": "抱紧小伙伴",
+      "usage": "亲密安慰",
+      "reference": null
+    },
+    {
+      "path": "2026-04-17/03.gif",
+      "sha256": "7d1daa464e1581a81c9e5584e160cd663091b7a9b9ff398f975e63aababaa94d",
+      "frames_reviewed": 27,
+      "meaning": "在家吗",
+      "note": "门边歪头",
+      "usage": "拜访朋友",
+      "reference": null
+    },
+    {
+      "path": "2026-04-10/01.gif",
+      "sha256": "95a59b52933c0684aaa48cb3dbf1948b187189354ade1c879112f92e16599156",
+      "frames_reviewed": 20,
+      "meaning": "得意一下",
+      "note": "戴上像素墨镜",
+      "usage": "完成一件事、受到夸奖或想轻轻炫耀时，表达自豪和得意。",
+      "reference": "C040"
+    },
+    {
+      "path": "2026-04-10/02.gif",
+      "sha256": "d961cf02df499084323a577e7971551bb5e9581d8dc98903388c70041ae87ae9",
+      "frames_reviewed": 27,
+      "meaning": "没力气了",
+      "note": "从沙发上滑下来",
+      "usage": "笨拙自嘲",
+      "reference": "C041"
+    },
+    {
+      "path": "2026-04-10/03.gif",
+      "sha256": "5c6720fd49ec9dfdcdf4c048f40ac7d34dbae4ef888e0076975d7f75b9dab104",
+      "frames_reviewed": 27,
+      "meaning": "选我呀",
+      "note": "穿玩偶服仰头",
+      "usage": "在亲近、轻松的交流里卖萌，软化语气或求一点关注。",
+      "reference": "C043"
+    },
+    {
+      "path": "2026-04-03/01.gif",
+      "sha256": "925a606b0aa653b59329d4f5e37502dca271d1aa49f2d8228bb755422970aa04",
+      "frames_reviewed": 27,
+      "meaning": "挑哪个好",
+      "note": "抱着零食翻找",
+      "usage": "纠结选购",
+      "reference": null
+    },
+    {
+      "path": "2026-04-03/02.gif",
+      "sha256": "4818d650d0853356a2e4d0f392adf37a5fc88a4ff2b64bcd4180e352f0e1e1b3",
+      "frames_reviewed": 27,
+      "meaning": "满载而归",
+      "note": "抱着东西冲来",
+      "usage": "晒战利品",
+      "reference": "C044"
+    },
+    {
+      "path": "2026-03-27/01.gif",
+      "sha256": "4d634bcef20750eba757023a542b06069284f75aafc6fef48d3e2c426a339f6c",
+      "frames_reviewed": 19,
+      "meaning": "偷看一下",
+      "note": "树后探头",
+      "usage": "躲猫猫",
+      "reference": null
+    },
+    {
+      "path": "2026-03-27/02.gif",
+      "sha256": "40d8f4975488af95ba599b7c9225acd8cf4753beabb4617e154c72402f0d64f8",
+      "frames_reviewed": 19,
+      "meaning": "扑过来",
+      "note": "滑下来趴平",
+      "usage": "见面拥抱",
+      "reference": null
+    },
+    {
+      "path": "2026-03-27/03.gif",
+      "sha256": "7863faba1350bcb6152638eb0de631c1f489bd1aa597eeb3723da596f548c4b2",
+      "frames_reviewed": 26,
+      "meaning": "求关注",
+      "note": "贴地抬眼",
+      "usage": "撒娇卖萌",
+      "reference": null
+    },
+    {
+      "path": "2026-03-21/01.gif",
+      "sha256": "c2d6123d37c92bc5a4a25a0a423776fc4ae3e31b48031b0883665296c778aaf7",
+      "frames_reviewed": 27,
+      "meaning": "我吗",
+      "note": "眨眼歪头",
+      "usage": "被点名或不确定对方是不是在说自己时，询问“我吗”。",
+      "reference": "C032"
+    },
+    {
+      "path": "2026-03-21/02.gif",
+      "sha256": "3732458f2c3e0a0d8ae70b3c930d1cd80ae41b635e63e2e1d0d1b7afa7f13e47",
+      "frames_reviewed": 27,
+      "meaning": "谢谢祝福",
+      "note": "弯腰行礼",
+      "usage": "收到祝福",
+      "reference": null
+    },
+    {
+      "path": "2026-03-21/03.gif",
+      "sha256": "a395ec14f242071aa3a3ab240bcef42d22aee7f6e75a377ce8b44eab63d13327",
+      "frames_reviewed": 27,
+      "meaning": "生日惊喜",
+      "note": "从礼物后探出又躲下",
+      "usage": "生日祝福",
+      "reference": null
+    },
+    {
+      "path": "2026-03-13/01.gif",
+      "sha256": "c114be3f19c9e94e542c2b25b5d70d19b003e3c166546fa592ffa09901d58f36",
+      "frames_reviewed": 19,
+      "meaning": "起床出游",
+      "note": "从被窝里翻起",
+      "usage": "早起出游",
+      "reference": null
+    },
+    {
+      "path": "2026-03-13/02.gif",
+      "sha256": "177ad043d6c9747b451cfd8c33228d79fd9f33608fc6f7c11d1459af7a4763df",
+      "frames_reviewed": 27,
+      "meaning": "再睡一下",
+      "note": "仰头往后倒",
+      "usage": "忙累了、没力气继续或想躺一会儿时，表达疲惫。",
+      "reference": "C042"
+    },
+    {
+      "path": "2026-03-13/03.gif",
+      "sha256": "a6c232405d664cf0337f8861793a3b85237083c5e10c019db300968d84a26648",
+      "frames_reviewed": 27,
+      "meaning": "我准备好了",
+      "note": "门口转身笑",
+      "usage": "出发报到",
+      "reference": null
+    },
+    {
+      "path": "2026-03-06/01.gif",
+      "sha256": "8d708272308a78bc54ccfb47d426ada5bf1f60f156b2fcb767efb08b54527d0e",
+      "frames_reviewed": 27,
+      "meaning": "尴尬又礼貌",
+      "note": "愣一下再露齿笑",
+      "usage": "没接好话、出了小糗或不知道怎么回应时，用尴尬的笑缓和气氛。",
+      "reference": "C102"
+    },
+    {
+      "path": "2026-03-06/02.gif",
+      "sha256": "536a24108f031dc4fe8ac7cdbd34f67b16db8fe99872234110a6a576952eddd4",
+      "frames_reviewed": 25,
+      "meaning": "准备开工",
+      "note": "拿着东西转身",
+      "usage": "准备工作",
+      "reference": null
+    },
+    {
+      "path": "2026-03-06/03.gif",
+      "sha256": "656ec4463caae2e9e2c95c8da18d8606df3f86fe33d92031034a7f8af9a9d16c",
+      "frames_reviewed": 19,
+      "meaning": "努力营业",
+      "note": "踩着步子摇摆",
+      "usage": "忙里偷乐",
+      "reference": null
+    },
+    {
+      "path": "2026-02-27/01.gif",
+      "sha256": "c3aba9f2da780efecebf6354d50dcc457da222d9b3c6d0dc44dd1ad93470184c",
+      "frames_reviewed": 19,
+      "meaning": "困着也得起",
+      "note": "打哈欠翻下床",
+      "usage": "起床困难",
+      "reference": null
+    },
+    {
+      "path": "2026-02-27/02.gif",
+      "sha256": "bc2fd5a93fa5f82a5d0e07c66d5a7f19f51e481b5e5131fe3928a532a35bd27c",
+      "frames_reviewed": 19,
+      "meaning": "来看看你",
+      "note": "从帘后探出",
+      "usage": "关心朋友",
+      "reference": null
+    },
+    {
+      "path": "2026-02-21/01.gif",
+      "sha256": "07a3dfa7c12fe3889c4c231b779d8ed6a32e745a48483f07ceb88011aba790da",
+      "frames_reviewed": 19,
+      "meaning": "吃撑了",
+      "note": "仰面倒下",
+      "usage": "饭后撑住",
+      "reference": null
+    },
+    {
+      "path": "2026-02-21/02.gif",
+      "sha256": "a2207f0255c62596ab90bea12c01ebe3407f4909531f74fed46abf40c8018be7",
+      "frames_reviewed": 30,
+      "meaning": "等不及开饭",
+      "note": "对着餐盘笑",
+      "usage": "饭还没好、正在等开饭或期待美食时，表达“等着吃”。",
+      "reference": "C105"
+    },
+    {
+      "path": "2026-02-21/03.gif",
+      "sha256": "99e77c1d37ed288174ec5f3bc97c162b7d162ddc36c101be4cee10b3aefcf64c",
+      "frames_reviewed": 27,
+      "meaning": "怎么又是这个",
+      "note": "餐盘前皱嘴",
+      "usage": "吐槽伙食",
+      "reference": "C106"
+    },
+    {
+      "path": "2026-02-13/01.gif",
+      "sha256": "61093ec5fee3b9110aaa70856b7c815f96cf9daa884a94df7a511035877c5843",
+      "frames_reviewed": 27,
+      "meaning": "归途波折",
+      "note": "骑车带着行李摔倒",
+      "usage": "旅途意外",
+      "reference": null
+    },
+    {
+      "path": "2026-02-13/02.gif",
+      "sha256": "ab6f08c684cf0d8f4d742d1bac1fc7d1cf8a023f9e53080c3aeef51619c94984",
+      "frames_reviewed": 27,
+      "meaning": "回来啦",
+      "note": "花丛旁走来",
+      "usage": "报平安",
+      "reference": null
+    },
+    {
+      "path": "2026-02-06/01.gif",
+      "sha256": "af6d755249d048ca13774d3bcfc945b0f4f46ce0fefa27ada5c7a4a13822f47e",
+      "frames_reviewed": 27,
+      "meaning": "突然袭击",
+      "note": "水花里探出",
+      "usage": "恶作剧",
+      "reference": null
+    },
+    {
+      "path": "2026-02-06/02.gif",
+      "sha256": "c943d00706d002dade44e512bcceafe420ad62985882b6f65522fc443d337b34",
+      "frames_reviewed": 20,
+      "meaning": "闹别扭",
+      "note": "背对着窗户",
+      "usage": "闹别扭",
+      "reference": null
+    },
+    {
+      "path": "2026-02-06/03.gif",
+      "sha256": "b298b4f82d668be3bfc79b5614a9fa152fa3d14213394b90e091671bb4094d99",
+      "frames_reviewed": 27,
+      "meaning": "气得团团转",
+      "note": "原地转圈",
+      "usage": "表达不满",
+      "reference": null
+    },
+    {
+      "path": "2026-01-30/01.gif",
+      "sha256": "9ef0dae2c55ec16f945a198e1584f82480135eac71994052590f9aee20a81cb0",
+      "frames_reviewed": 27,
+      "meaning": "抄个近道",
+      "note": "顺楼梯扶手滑下",
+      "usage": "放学回家",
+      "reference": null
+    },
+    {
+      "path": "2026-01-30/02.gif",
+      "sha256": "9751ef0ace0c78a7bfb4f831358ed82b9116ff774042569f71f00c5eb907fd20",
+      "frames_reviewed": 24,
+      "meaning": "有主意了",
+      "note": "转身走开",
+      "usage": "作出决定",
+      "reference": null
+    },
+    {
+      "path": "2026-01-30/03.gif",
+      "sha256": "713b0b28819f60d0891f81c01b3648d1bb93e9a4893c9d90b3123105b2727bd5",
+      "frames_reviewed": 27,
+      "meaning": "就这么定了",
+      "note": "笑得摇头",
+      "usage": "赞同安排",
+      "reference": null
+    },
+    {
+      "path": "2026-01-23/01.gif",
+      "sha256": "70f7a6afe903c95947a102315e5aea41ec35e27e46f136fe41fbb915cc7998e8",
+      "frames_reviewed": 27,
+      "meaning": "学习中",
+      "note": "捧书看",
+      "usage": "正在看书、学习或想认真记下对方说的话时使用。",
+      "reference": "C172"
+    },
+    {
+      "path": "2026-01-23/02.gif",
+      "sha256": "6b78795a6e167dede9209e82133bfdb6ffb0583de809e91a4bdfeb2b9ae7710a",
+      "frames_reviewed": 27,
+      "meaning": "放学啦",
+      "note": "笑着跑来",
+      "usage": "放学庆祝",
+      "reference": null
+    },
+    {
+      "path": "2026-01-16/01.gif",
+      "sha256": "7a39df38e26874c9dfc04d8a99068bf5bb185c486a16e38992d6328e4ba06159",
+      "frames_reviewed": 19,
+      "meaning": "一起跳舞",
+      "note": "跟拍子跳",
+      "usage": "邀人跳舞",
+      "reference": null
+    },
+    {
+      "path": "2026-01-16/02.gif",
+      "sha256": "d3ff29d9bae40dc27d61f33175839a261a6068a7a5baeea9bbabc87e6b5f33e4",
+      "frames_reviewed": 27,
+      "meaning": "学我呀",
+      "note": "背着镜头扭",
+      "usage": "模仿朋友",
+      "reference": null
+    },
+    {
+      "path": "2026-01-16/03.gif",
+      "sha256": "052497c9a965315ec42c52fed14fff1bb95413a707e1fcd5d11a00082efb376c",
+      "frames_reviewed": 28,
+      "meaning": "跟上节奏",
+      "note": "沙发上摇头笑",
+      "usage": "跟音乐摇摆",
+      "reference": null
+    },
+    {
+      "path": "2026-01-09/01.gif",
+      "sha256": "22a4df0d9303f3b05241b8c1a26733dc45c972f71a5cc8e3c8b9d9c8d8b65372",
+      "frames_reviewed": 27,
+      "meaning": "出发滑雪",
+      "note": "雪地晃着前行",
+      "usage": "冬季出游",
+      "reference": null
+    },
+    {
+      "path": "2026-01-09/02.gif",
+      "sha256": "9676113a0538a2878a15e71b05290fe3a7ef3bcba5439ad5e040d545037fcf84",
+      "frames_reviewed": 27,
+      "meaning": "摔惨了",
+      "note": "雪坡翻滚",
+      "usage": "滑雪出糗",
+      "reference": null
+    },
+    {
+      "path": "2026-01-09/03.gif",
+      "sha256": "32206e7c21c0e331a748ccfb9d12b693298a70f75017280a72234a390a14e179",
+      "frames_reviewed": 27,
+      "meaning": "躲回被窝",
+      "note": "盖被只露头",
+      "usage": "不想起床",
+      "reference": null
+    },
+    {
+      "path": "2026-01-02/01.gif",
+      "sha256": "58ead6f639d301c82dd5783bc8968a9108014f65a176057a39153bcf11aa409c",
+      "frames_reviewed": 17,
+      "meaning": "宅家真好",
+      "note": "抬手笑起来",
+      "usage": "宅家庆祝",
+      "reference": null
+    },
+    {
+      "path": "2026-01-02/02.gif",
+      "sha256": "2f4845a7011ba7d6a4bfffea296c9b448eb19e5401e2d2131572bfd94319af33",
+      "frames_reviewed": 27,
+      "meaning": "不想动",
+      "note": "躺着盯手机",
+      "usage": "假期躺平",
+      "reference": null
+    },
+    {
+      "path": "2025-12-25/01.gif",
+      "sha256": "83af696abdca679c4f08da62a543d475ddf4b273f4c66fc80a18213fd82c0d1c",
+      "frames_reviewed": 27,
+      "meaning": "一起过冬",
+      "note": "雪人旁忙活",
+      "usage": "冬日邀约",
+      "reference": null
+    },
+    {
+      "path": "2025-12-25/02.gif",
+      "sha256": "a8f83a4ef6c35c7c842b00d3e4a6442037cc33989c22214fa5740e4602080e8a",
+      "frames_reviewed": 27,
+      "meaning": "忙着堆雪人",
+      "note": "推着雪球走出画面",
+      "usage": "积累进度",
+      "reference": null
+    },
+    {
+      "path": "2025-12-19/01.gif",
+      "sha256": "31114f33202447c446d5cfdcc5f6a9f731b7fcfe7db7c0586e569bcf6caf83bd",
+      "frames_reviewed": 16,
+      "meaning": "下雪真好",
+      "note": "雪地里笑着跑",
+      "usage": "初雪分享",
+      "reference": null
+    },
+    {
+      "path": "2025-12-19/02.gif",
+      "sha256": "72d8b0b9653b6dbbf976dd701f3680e5d5df8b76c59ea7a7e766f397c090b1c6",
+      "frames_reviewed": 27,
+      "meaning": "留下脚印",
+      "note": "踩雪跳远",
+      "usage": "邀人玩雪",
+      "reference": "C177"
+    },
+    {
+      "path": "2025-12-19/03.gif",
+      "sha256": "726ff6cba63b71e374884e05624ec09293d221ed53dc399ff427bef68d69e678",
+      "frames_reviewed": 18,
+      "meaning": "撒欢",
+      "note": "在雪地里打滚",
+      "usage": "雪地撒欢",
+      "reference": null
+    },
+    {
+      "path": "2025-12-12/01.gif",
+      "sha256": "18c331b70f892b244991238aefbf1cfbc58cbbefcc057aa36a6b1fe5351e2f2d",
+      "frames_reviewed": 21,
+      "meaning": "注意保暖",
+      "note": "雪地抬手",
+      "usage": "冬天问候",
+      "reference": null
+    },
+    {
+      "path": "2025-12-12/02.gif",
+      "sha256": "48b77a4001ea54e1f3f9fbeccdc44f08514d10d9058d0456f9e6be2d0cbedfa3",
+      "frames_reviewed": 28,
+      "meaning": "怎么啦",
+      "note": "斜着脑袋看",
+      "usage": "没听懂、突然被叫到或发现情况不对时，询问“怎么了”。",
+      "reference": "C020"
+    },
+    {
+      "path": "2025-12-12/03.gif",
+      "sha256": "5a40814d5e60394efd3f9529bd6b4ca01b323771e831d79210d4981c41281772",
+      "frames_reviewed": 27,
+      "meaning": "冻得发抖",
+      "note": "原地缩着晃",
+      "usage": "抱怨寒冷",
+      "reference": null
+    },
+    {
+      "path": "2025-12-05/01.gif",
+      "sha256": "f37306fe9e462386d33e35ac6a13464ede0e487e11feae40b303d83b68c38cfe",
+      "frames_reviewed": 27,
+      "meaning": "出糗了",
+      "note": "脚下一滑摔倒",
+      "usage": "出糗自嘲",
+      "reference": null
+    },
+    {
+      "path": "2025-12-05/02.gif",
+      "sha256": "14278a62a0f9d410e8e8c265431718e728708046e64a84f3ee6b37216d6a9e99",
+      "frames_reviewed": 19,
+      "meaning": "再来还是不行",
+      "note": "站起又摔倒",
+      "usage": "再次失败",
+      "reference": null
+    },
+    {
+      "path": "2025-12-05/03.gif",
+      "sha256": "154a1350b9b94e1c3e1390d165e0f0121a53c385cf52dc0fc8ef8a06abcfba1b",
+      "frames_reviewed": 27,
+      "meaning": "让我静静",
+      "note": "趴着不起来",
+      "usage": "不想解释",
+      "reference": null
+    },
+    {
+      "path": "2025-11-28/01.gif",
+      "sha256": "e1c1c41ac33891702a009a7c8bb27ca92dbb3201ca4dda56eb3c6983f6fc457a",
+      "frames_reviewed": 27,
+      "meaning": "突然翻车",
+      "note": "从长椅上翻下去",
+      "usage": "计划落空",
+      "reference": null
+    },
+    {
+      "path": "2025-11-28/02.gif",
+      "sha256": "8c2d5fe479fa8bc964575035d1c0c7e34ba5842f9bd7a5e67571a5df8c5dd140",
+      "frames_reviewed": 27,
+      "meaning": "彻底趴窝",
+      "note": "背对镜头扑倒",
+      "usage": "工作太累",
+      "reference": null
+    },
+    {
+      "path": "2025-11-28/03.gif",
+      "sha256": "04443974c858696f8de29b4f94055434a32faae0d1ddbcde1e4a10f2161a5524",
+      "frames_reviewed": 20,
+      "meaning": "撑不住啦",
+      "note": "歪身倒地",
+      "usage": "需要休息",
+      "reference": null
+    },
+    {
+      "path": "2025-11-21/01.gif",
+      "sha256": "b8dab898fd0d8e6f867903e5b6e0e1d8c01d6b0b19ef3b0c7017674c39286453",
+      "frames_reviewed": 27,
+      "meaning": "有点心虚",
+      "note": "夜里转头笑",
+      "usage": "偷吃心虚",
+      "reference": null
+    },
+    {
+      "path": "2025-11-21/02.gif",
+      "sha256": "0a8371b3abc0e0799648cd5312b48e728f3dfa2c549de8c1f377f5720ec65403",
+      "frames_reviewed": 27,
+      "meaning": "找夜宵",
+      "note": "夜里背对着开冰箱",
+      "usage": "深夜饥饿",
+      "reference": null
+    },
+    {
+      "path": "2025-11-21/03.gif",
+      "sha256": "aea90457eb9a136acd4ca085077071231cfee4d63d090903404c1950faea0ca3",
+      "frames_reviewed": 27,
+      "meaning": "偷吃被抓",
+      "note": "抱着吃的转身",
+      "usage": "偷吃被抓",
+      "reference": null
+    },
+    {
+      "path": "2025-11-14/01.gif",
+      "sha256": "c4333c0b958530cce7cbc0e8aa38d9b0472ca27763ae591a70017972a7436077",
+      "frames_reviewed": 27,
+      "meaning": "活动筋骨",
+      "note": "转动大轮子",
+      "usage": "久坐提醒",
+      "reference": null
+    },
+    {
+      "path": "2025-11-14/02.gif",
+      "sha256": "e0a14be48d3d33549e1f1becc0837b4ac4aaddf038cbdb0f343d7eeb0873fa82",
+      "frames_reviewed": 29,
+      "meaning": "一起锻炼",
+      "note": "抓着横杆上下动",
+      "usage": "运动邀约",
+      "reference": null
+    },
+    {
+      "path": "2025-11-07/01.gif",
+      "sha256": "97de2fa1e6890bedd3966ebf912564c452b7081a51a1edc102dbd03f585c231c",
+      "frames_reviewed": 27,
+      "meaning": "崩溃了",
+      "note": "从椅子上滑下",
+      "usage": "计划泡汤",
+      "reference": null
+    },
+    {
+      "path": "2025-11-07/02.gif",
+      "sha256": "73c6f86075d748bf3da5891d1b7174cb09144bfd4474a5e741b8a07a72cee4e9",
+      "frames_reviewed": 25,
+      "meaning": "委屈求哄",
+      "note": "躺着张嘴哭",
+      "usage": "受委屈",
+      "reference": null
+    },
+    {
+      "path": "2025-11-07/03.gif",
+      "sha256": "b5a3010136d793643b34f257a7bf8287d22586947fdb7e64c7e9ee7232267666",
+      "frames_reviewed": 19,
+      "meaning": "找你评理",
+      "note": "从远处跑来",
+      "usage": "寻求安慰",
+      "reference": null
+    },
+    {
+      "path": "2025-10-31/01.gif",
+      "sha256": "05822aa39cb8780e2900b16493be7775afbc050252fc7b15101760c7037e1ec1",
+      "frames_reviewed": 19,
+      "meaning": "周五到了",
+      "note": "扭头眨眼",
+      "usage": "期待周末",
+      "reference": null
+    },
+    {
+      "path": "2025-10-31/02.gif",
+      "sha256": "f245ebe1082fdda6565f0db57f9ed6661741fc5795d0d254beb716fef0a0778b",
+      "frames_reviewed": 27,
+      "meaning": "放假真好",
+      "note": "裹被子笑着倒下",
+      "usage": "假日放松",
+      "reference": null
+    },
+    {
+      "path": "2025-10-24/01.gif",
+      "sha256": "36897638cc64707c5e6968aacbd9886e44d822c97dc05851869d60cab7bf1c6b",
+      "frames_reviewed": 27,
+      "meaning": "捣蛋成功",
+      "note": "撞倒积木",
+      "usage": "熟人打闹",
+      "reference": null
+    },
+    {
+      "path": "2025-10-24/02.gif",
+      "sha256": "c59cbb1b1b81f70a3aab5dd36eb43c521273541ef07ba20893fd492a20c6beb2",
+      "frames_reviewed": 27,
+      "meaning": "闯祸装乖",
+      "note": "趴在地上扭",
+      "usage": "犯错卖萌",
+      "reference": null
+    },
+    {
+      "path": "2025-10-16/01.gif",
+      "sha256": "c931895d8b72979b7366eb7da60537b0439ffa0fd3d2a470f1a01a0219c29554",
+      "frames_reviewed": 24,
+      "meaning": "又有工作",
+      "note": "书桌前回头",
+      "usage": "工作被催",
+      "reference": null
+    },
+    {
+      "path": "2025-10-16/02.gif",
+      "sha256": "72011b86690266bf66e38d6d4f4811234b822e9a84e6a729869d973704535af4",
+      "frames_reviewed": 27,
+      "meaning": "有意见",
+      "note": "抬头盯住",
+      "usage": "提出异议",
+      "reference": null
+    },
+    {
+      "path": "2025-10-16/03.gif",
+      "sha256": "a79d48089028c50602a0896f11095e47ac6cbfb8d426ce8a88bf9f9fbee865b0",
+      "frames_reviewed": 20,
+      "meaning": "忍不了了",
+      "note": "跳起把东西摔下",
+      "usage": "对某件事明显不满、恼火或想抗议时，表达生气。",
+      "reference": "C060"
+    },
+    {
+      "path": "2025-10-10/01.gif",
+      "sha256": "fa991fef5dbefabc62eb4f816d95f2b40c6ff517310dc68029ad624439012aaf",
+      "frames_reviewed": 21,
+      "meaning": "来抱抱",
+      "note": "冲近笑起来",
+      "usage": "回应邀请",
+      "reference": "C063"
+    },
+    {
+      "path": "2025-10-10/02.gif",
+      "sha256": "3d90b5f2879c46ec046b0566ceed1f2b7551e00ca94b3d44bdb5f1432263934d",
+      "frames_reviewed": 19,
+      "meaning": "想贴贴",
+      "note": "笑脸贴近",
+      "usage": "想得到安慰、亲近或回应拥抱时，表达“抱抱我”。",
+      "reference": "C063"
+    },
+    {
+      "path": "2025-10-10/03.gif",
+      "sha256": "a6d84d14f6aa9fd10a6ce4d001b7c95cf5a614c5434cb9a973de658dd637d71f",
+      "frames_reviewed": 19,
+      "meaning": "送你一颗心",
+      "note": "吐出爱心",
+      "usage": "与已经有亲近互动的人表达喜欢，回应亲亲或亲昵的玩笑。",
+      "reference": "C065"
+    },
+    {
+      "path": "2025-10-03/01.gif",
+      "sha256": "2e2cb436abd13d4c2ec2b51c5d04514fe8c9a70834eb8dfe8d9e131bcc9bf6d5",
+      "frames_reviewed": 21,
+      "meaning": "突然出现",
+      "note": "柜边歪身冒出",
+      "usage": "突然上线",
+      "reference": null
+    },
+    {
+      "path": "2025-10-03/02.gif",
+      "sha256": "e489a7386ee6961fd390eb1f1c89858dca01ff2f063275071447bb216b08617e",
+      "frames_reviewed": 27,
+      "meaning": "怎么没理我",
+      "note": "突然冒出鼓脸",
+      "usage": "求关注",
+      "reference": null
+    },
+    {
+      "path": "2025-09-25/01.gif",
+      "sha256": "cb9654a43252fc70206af7be63f29a675483aca3f235177ef450a6a4f0721ef7",
+      "frames_reviewed": 26,
+      "meaning": "赶紧走",
+      "note": "背对镜头跑开",
+      "usage": "准备暂时离开聊天、去忙别的事情，或开玩笑地表示“我先溜了”。",
+      "reference": "C072"
+    },
+    {
+      "path": "2025-09-25/02.gif",
+      "sha256": "352b275162eb9b78df57a93ec929a1fda81bc2a5d0e7645e82013c83ad3f7d0e",
+      "frames_reviewed": 20,
+      "meaning": "没拿稳",
+      "note": "滚倒在地",
+      "usage": "粗心失手",
+      "reference": null
+    },
+    {
+      "path": "2025-09-25/03.gif",
+      "sha256": "59ab74eac129be4e5ff376cd8b1347503ec6d5b6385e1b3787c57e9e65d246fc",
+      "frames_reviewed": 27,
+      "meaning": "赶快去追",
+      "note": "转身小跑",
+      "usage": "追人",
+      "reference": null
+    },
+    {
+      "path": "2025-09-18/01.gif",
+      "sha256": "df7988ebc7f37d492ef07d82cd6676b47f3e9cc61d2b41f6d733c163f7f9343c",
+      "frames_reviewed": 27,
+      "meaning": "先躲躲",
+      "note": "从门边转身躲开",
+      "usage": "避免误会",
+      "reference": "C073"
+    },
+    {
+      "path": "2025-09-18/02.gif",
+      "sha256": "575389c6cc5de5b03cd55292fcf2c94a6a6c0b54d33e76a9d185d5f4ca759278",
+      "frames_reviewed": 27,
+      "meaning": "悄悄观察",
+      "note": "从门缝露头",
+      "usage": "偷听八卦",
+      "reference": null
+    },
+    {
+      "path": "2025-09-12/01.gif",
+      "sha256": "7e64cea2aacca727b163e5dd337650d24d8bc96b766ad96bf8abbc18bce56604",
+      "frames_reviewed": 20,
+      "meaning": "跟我来",
+      "note": "楼梯上摆动",
+      "usage": "带朋友出发",
+      "reference": null
+    },
+    {
+      "path": "2025-09-12/02.gif",
+      "sha256": "d10ff0c39fc29454bf1ed0ab802b5accf57563f68b47e96d2980c54372237e6f",
+      "frames_reviewed": 26,
+      "meaning": "甩掉烦恼",
+      "note": "背对着扭动",
+      "usage": "跳舞解压",
+      "reference": null
+    },
+    {
+      "path": "2025-09-12/03.gif",
+      "sha256": "ed3ee89975737b2343bcdc19bb8cf65b6075c3d6baf0335e3085a4e56858901d",
+      "frames_reviewed": 26,
+      "meaning": "你好呀",
+      "note": "歪头摆手",
+      "usage": "日常招呼",
+      "reference": null
+    },
+    {
+      "path": "2025-09-05/01.gif",
+      "sha256": "66bcd87a89c23a3abb5b8901204bef171ccb26672e19ca59314e844c053f9c5a",
+      "frames_reviewed": 27,
+      "meaning": "赖床中",
+      "note": "盖被眯眼",
+      "usage": "周末赖床",
+      "reference": null
+    },
+    {
+      "path": "2025-09-05/02.gif",
+      "sha256": "b02693c552f4930dd8410fed31b8b98e92c73e9e36b59d7fcf18b0ba1273efe1",
+      "frames_reviewed": 27,
+      "meaning": "睡个够",
+      "note": "翻个身躺平",
+      "usage": "睡前告别",
+      "reference": null
+    },
+    {
+      "path": "2025-09-01/01.gif",
+      "sha256": "67a44df70ecbab7f2f356e82cf82f75c0d47c4773740194e809f5c75516c37a2",
+      "frames_reviewed": 27,
+      "meaning": "认真记下",
+      "note": "捧着本子抬眼",
+      "usage": "正在看书、学习或想认真记下对方说的话时使用。",
+      "reference": "C082"
+    },
+    {
+      "path": "2025-09-01/02.gif",
+      "sha256": "e6495e83277810fae5a0f1705bc03b674b36b9f90187e803fe2dbba3a1695b6a",
+      "frames_reviewed": 19,
+      "meaning": "忙着呢",
+      "note": "低头在桌前忙活",
+      "usage": "正在忙、要处理事情或需要稍后回复时，说明当前状态。",
+      "reference": "C085"
+    },
+    {
+      "path": "2025-08-26/01.gif",
+      "sha256": "859eab03914393602f84dc787be016b41311fb7bf385ded54101f0018f9ce0c3",
+      "frames_reviewed": 22,
+      "meaning": "脚好痛",
+      "note": "路边跳脚",
+      "usage": "意外受伤",
+      "reference": null
+    },
+    {
+      "path": "2025-08-26/02.gif",
+      "sha256": "64cf4d2f6a870194df46879ba7e70ab94aa6e63e7f25dc3532bcd92c894fc064",
+      "frames_reviewed": 27,
+      "meaning": "谁干的",
+      "note": "站定转头",
+      "usage": "追问缘由",
+      "reference": null
+    },
+    {
+      "path": "2025-08-21/01.gif",
+      "sha256": "917e83f7347adf720c598ed00c0040c4b4a6beb6ad5274eb19f99d94940e48bf",
+      "frames_reviewed": 22,
+      "meaning": "想到周末就开心",
+      "note": "仰头咧嘴笑",
+      "usage": "自己忍不住傻乐，或想用憨憨的笑回应轻松的话题。",
+      "reference": "C087"
+    },
+    {
+      "path": "2025-08-21/02.gif",
+      "sha256": "a0ada63594d222cdcf8a4cda286a21da2ad823ebb88981fec669206469c8757f",
+      "frames_reviewed": 24,
+      "meaning": "等不及放假",
+      "note": "笑着蹦跶",
+      "usage": "放假庆祝",
+      "reference": null
+    },
+    {
+      "path": "2025-08-18/01.gif",
+      "sha256": "8575e9e3e122c01bc5583240865eb9e8e4ff99bdc17cd47f325328e4a31ad6d6",
+      "frames_reviewed": 27,
+      "meaning": "拒绝周一",
+      "note": "转过去背对你",
+      "usage": "周一厌班",
+      "reference": null
+    },
+    {
+      "path": "2025-08-18/02.gif",
+      "sha256": "04e4c088cd4a5312f024c23b91698118ce150b9a57458f1d9e33ffdd2ccb8af5",
+      "frames_reviewed": 27,
+      "meaning": "你在干什么",
+      "note": "指着镜头走近",
+      "usage": "觉得对方的说法或操作有疑点时，追问“你在干什么／怎么回事”。",
+      "reference": "C089"
+    },
+    {
+      "path": "2025-08-15/01.gif",
+      "sha256": "3c5301f8ca7a57a5babe1546ab11092d88bb6d0517a1695dd4a7e3773577efc5",
+      "frames_reviewed": 23,
+      "meaning": "就地休息",
+      "note": "沙滩上趴着晃脚",
+      "usage": "失败后休息",
+      "reference": null
+    },
+    {
+      "path": "2025-08-15/02.gif",
+      "sha256": "0c2af5a35510ce1212847fa292605f9d642113d3b8bfa06031b4199e35d998d9",
+      "frames_reviewed": 27,
+      "meaning": "被治愈了",
+      "note": "躺着泛起爱心",
+      "usage": "看到喜欢的东西、听到合心意的话或想表达好感时使用。",
+      "reference": "C092"
+    },
+    {
+      "path": "2025-08-15/03.gif",
+      "sha256": "c29a6b63708b831fc85d44b33c3e2b9d1d44dc9f55318717e36bca576168d2e1",
+      "frames_reviewed": 27,
+      "meaning": "换个角度",
+      "note": "歪头倒着看",
+      "usage": "搞怪回应",
+      "reference": "C090"
+    },
+    {
+      "path": "2025-08-12/01.gif",
+      "sha256": "64e099fffeaa8f826419e6b83ae95eb7cca922df426f2134fa43f11bbf1c0cf8",
+      "frames_reviewed": 27,
+      "meaning": "我不依",
+      "note": "哭着往地上倒",
+      "usage": "用夸张哭闹表达委屈、不依或不满，适合轻松的撒娇和抱怨。",
+      "reference": "C094"
+    },
+    {
+      "path": "2025-08-12/02.gif",
+      "sha256": "fd3bf292cd182ec3bf90b59495516c87b37aeaa3a1ae92b3abc49b4c5cbe22aa",
+      "frames_reviewed": 20,
+      "meaning": "快哄我",
+      "note": "躺着哭闹",
+      "usage": "求安慰",
+      "reference": null
+    },
+    {
+      "path": "2025-08-09/01.gif",
+      "sha256": "0fa1e7d46e736f2728112d861c530fb542ab26035fc6bcd5a33c83dccc10ab18",
+      "frames_reviewed": 27,
+      "meaning": "围观一下",
+      "note": "站在门口看",
+      "usage": "围观讨论",
+      "reference": null
+    },
+    {
+      "path": "2025-08-09/02.gif",
+      "sha256": "6bc917c1445070ccf8318d80d8b1ec9232734b284341747d0e57cfdac9e364c8",
+      "frames_reviewed": 23,
+      "meaning": "告辞",
+      "note": "突然缩回门后",
+      "usage": "尴尬退场",
+      "reference": null
+    },
+    {
+      "path": "2025-08-06/01.gif",
+      "sha256": "fcd02e85b32c9f16d0f87916eb2230c1ff8384a93e2f398af7b7a08371107763",
+      "frames_reviewed": 27,
+      "meaning": "顺势而为",
+      "note": "沿斜坡滑下",
+      "usage": "随遇而安",
+      "reference": null
+    },
+    {
+      "path": "2025-08-06/02.gif",
+      "sha256": "16a7539b9ddc77e92369574eef4c8512f1be52d66ccf5697678c753d206eda13",
+      "frames_reviewed": 19,
+      "meaning": "左右为难",
+      "note": "在两面斜坡间滑动",
+      "usage": "选择困难",
+      "reference": null
+    },
+    {
+      "path": "2025-08-06/03.gif",
+      "sha256": "08b94126a6cd054e05cb1773962efd9f10b1891366f00bc8a75853348b76abcb",
+      "frames_reviewed": 27,
+      "meaning": "认栽",
+      "note": "脸朝下趴住",
+      "usage": "无奈认输",
+      "reference": null
+    },
+    {
+      "path": "2025-08-03/01.gif",
+      "sha256": "021561be8adb614642a413a266fd95921ac92062671d7fb0c6aba022ce0d2b4f",
+      "frames_reviewed": 18,
+      "meaning": "度假中",
+      "note": "沙滩椅上躺好",
+      "usage": "海边度假",
+      "reference": null
+    },
+    {
+      "path": "2025-08-03/02.gif",
+      "sha256": "8a75d0848575643323705f8719f73acb17c2a38752ef87279bf7d0c615b65034",
+      "frames_reviewed": 27,
+      "meaning": "晒着发呆",
+      "note": "侧躺眨眼",
+      "usage": "午后发呆",
+      "reference": null
+    },
+    {
+      "path": "2025-07-31/01.gif",
+      "sha256": "f2346d50b7fd186b0e3a5e239a2d9154a02fdc11b0cc2e4d48199baa0fc86ecb",
+      "frames_reviewed": 27,
+      "meaning": "玩水去",
+      "note": "海边踏水",
+      "usage": "邀人玩水",
+      "reference": null
+    },
+    {
+      "path": "2025-07-31/02.gif",
+      "sha256": "72dd39c02430fdc394e1a6a5eccc3054100b5b5670e609d16fe399e73f0c6727",
+      "frames_reviewed": 19,
+      "meaning": "水里冒泡",
+      "note": "扒着边沿露头",
+      "usage": "群聊冒泡",
+      "reference": null
+    },
+    {
+      "path": "2025-07-28/01.gif",
+      "sha256": "fe28dcd3f9b1f7e9b6946e584487013b68686fb96bd7551229ab1a7dda041999",
+      "frames_reviewed": 19,
+      "meaning": "起床洗漱",
+      "note": "转向洗手台",
+      "usage": "早间打卡",
+      "reference": null
+    },
+    {
+      "path": "2025-07-28/02.gif",
+      "sha256": "6994ff107dc524a2ef0cdf7652b4a260ea64b26d189fb10de6e99c638c762fbb",
+      "frames_reviewed": 24,
+      "meaning": "认真刷牙",
+      "note": "镜前晃脑袋",
+      "usage": "提醒刷牙",
+      "reference": null
+    },
+    {
+      "path": "2025-07-25/01.gif",
+      "sha256": "a65ec9e011da666a4e58756e6036230cb2552e5fe90e811afc21a891b0a16236",
+      "frames_reviewed": 19,
+      "meaning": "叫我吗",
+      "note": "仰头回应",
+      "usage": "刚见面、被叫到或想引起对方注意时，用“oi／嗨”回应。",
+      "reference": "C140"
+    },
+    {
+      "path": "2025-07-25/02.gif",
+      "sha256": "df8654f9aff946a5d136d653325db64a0bc76b0cf5befee78a990e78737c658b",
+      "frames_reviewed": 27,
+      "meaning": "在找什么",
+      "note": "坐着来回转头",
+      "usage": "听到动静",
+      "reference": null
+    },
+    {
+      "path": "2025-07-22/01.gif",
+      "sha256": "0d43e79dc8646e6d21d5b249bd0a7318ea6c6cb07390bbd8be0355d07ee7e4fd",
+      "frames_reviewed": 27,
+      "meaning": "酷酷登场",
+      "note": "压低牛仔帽凑近",
+      "usage": "耍帅登场",
+      "reference": null
+    },
+    {
+      "path": "2025-07-22/02.gif",
+      "sha256": "3154fabbd25f702cc4f5787656943d06889199583ebbc45b433adaf984df6d73",
+      "frames_reviewed": 26,
+      "meaning": "出发冒险",
+      "note": "骑着白马颠簸",
+      "usage": "邀人冒险",
+      "reference": null
+    },
+    {
+      "path": "2025-07-19/01.gif",
+      "sha256": "e11a9aae716d3def5bdcfc5f888a06ee4341fa26d4cd00f1cf4e2236fea945f1",
+      "frames_reviewed": 29,
+      "meaning": "赶路中",
+      "note": "一路跑近掠过",
+      "usage": "赶赴约定",
+      "reference": null
+    },
+    {
+      "path": "2025-07-19/02.gif",
+      "sha256": "57fb4e401339e6401292cef901852191dacc268253bca5d41fac9fda48e96783",
+      "frames_reviewed": 27,
+      "meaning": "出发了",
+      "note": "沿栅栏跑远",
+      "usage": "告知启程",
+      "reference": null
+    },
+    {
+      "path": "2025-07-16/01.gif",
+      "sha256": "358ee92b3b37c2dc2ebcad0135eac927af45ce27a47460cfa8ff87153a1f90e8",
+      "frames_reviewed": 27,
+      "meaning": "早安",
+      "note": "被窝里翻脸朝上",
+      "usage": "早间问候",
+      "reference": null
+    },
+    {
+      "path": "2025-07-16/02.gif",
+      "sha256": "a02bec16a35423180949a041b70937cb2f39a2ca70cede1e33d6460f09ee3e63",
+      "frames_reviewed": 25,
+      "meaning": "醒啦",
+      "note": "从粉色被子里弹起",
+      "usage": "睡醒报到",
+      "reference": null
+    },
+    {
+      "path": "2025-07-13/01.gif",
+      "sha256": "f3224be887928e117fec4c9473324c09c99236458b4a7f212e13ed509246261c",
+      "frames_reviewed": 24,
+      "meaning": "星期天真好",
+      "note": "转身大笑",
+      "usage": "周日庆祝",
+      "reference": null
+    },
+    {
+      "path": "2025-07-13/02.gif",
+      "sha256": "4d69f614571dc3993f89b3341a24c83b745a7b992601cb8f887adc2c3b5f671c",
+      "frames_reviewed": 19,
+      "meaning": "听你说",
+      "note": "抬头站好",
+      "usage": "耐心倾听",
+      "reference": null
+    },
+    {
+      "path": "2025-07-10/01.gif",
+      "sha256": "ddc725bbd885572ca7774de7e2f5127da80c883d48a8232257601b22fbffde12",
+      "frames_reviewed": 25,
+      "meaning": "准备睡觉",
+      "note": "钻进小被子",
+      "usage": "睡前告别",
+      "reference": null
+    },
+    {
+      "path": "2025-07-10/02.gif",
+      "sha256": "ca1106f873eac6b5c3f1ec21cbe1cb758dfbceb354c58913a81d2d1739b664c6",
+      "frames_reviewed": 20,
+      "meaning": "还没睡着",
+      "note": "抱着被子睁眼",
+      "usage": "失眠",
+      "reference": null
+    },
+    {
+      "path": "2025-07-07/01.gif",
+      "sha256": "808f36dc8e9601856c6f36f52f59174eec851a58a65cd615e53ee67fa22d3abc",
+      "frames_reviewed": 17,
+      "meaning": "耍个帅",
+      "note": "牛仔帽压下来",
+      "usage": "开玩笑耍酷",
+      "reference": null
+    },
+    {
+      "path": "2025-07-07/02.gif",
+      "sha256": "c6438ced01f3a26e0d72fdfcdd2ced56831ad8f7955e269b6dea32fd033e82e8",
+      "frames_reviewed": 17,
+      "meaning": "帅气出发",
+      "note": "骑着小白马晃",
+      "usage": "约人出发",
+      "reference": null
+    },
+    {
+      "path": "2025-07-04/01.gif",
+      "sha256": "642b4e29a9aa9719a2d684dc627324b1c642238b7bfeaf27ec8167dc6bfda530",
+      "frames_reviewed": 24,
+      "meaning": "电量耗尽",
+      "note": "趴桌子不动",
+      "usage": "工作疲惫",
+      "reference": null
+    },
+    {
+      "path": "2025-07-04/02.gif",
+      "sha256": "439d9e88fe2438dbc0c497773614e4e14531d1640e95bd75be50b9dba006f999",
+      "frames_reviewed": 27,
+      "meaning": "雪上加霜",
+      "note": "夜路上被水花淹没",
+      "usage": "连续倒霉",
+      "reference": null
+    },
+    {
+      "path": "2025-07-01/01.gif",
+      "sha256": "a75b1b59b86f584458647c0435f0a5e729b832a481e896cfb14c1e3b21e18f8e",
+      "frames_reviewed": 27,
+      "meaning": "好痛快",
+      "note": "迎风张嘴笑",
+      "usage": "出门兜风",
+      "reference": null
+    },
+    {
+      "path": "2025-07-01/02.gif",
+      "sha256": "4165f15175cc171c7fcbd14a8957f9a265ed3df0f6f1cc2db6e07e0468a0b541",
+      "frames_reviewed": 26,
+      "meaning": "快乐到起飞",
+      "note": "风里仰头大笑",
+      "usage": "分享喜悦",
+      "reference": null
+    },
+    {
+      "path": "2025-07-01/03.gif",
+      "sha256": "ab48441dd172ad15d93d625386c0a6f2151d0b679d156fff5eb230f1310fa165",
+      "frames_reviewed": 27,
+      "meaning": "追风去",
+      "note": "沿路张手跑",
+      "usage": "邀人散步",
+      "reference": null
+    },
+    {
+      "path": "2025-06-27/01.gif",
+      "sha256": "1b746f2ec3a78c62c5fb23f1be4e7b82875ed6e81da6a529a3f4a61f99668c4c",
+      "frames_reviewed": 27,
+      "meaning": "来找我",
+      "note": "树旁一闪躲开",
+      "usage": "玩捉迷藏",
+      "reference": null
+    },
+    {
+      "path": "2025-06-27/02.gif",
+      "sha256": "aff2b94ceeeec0c581a50aaad48e39d77ba77e0eb49cee58a2bae5dc122550d2",
+      "frames_reviewed": 21,
+      "meaning": "藏不住笑",
+      "note": "捂嘴偷看",
+      "usage": "憋笑",
+      "reference": null
+    },
+    {
+      "path": "2025-06-24/01.gif",
+      "sha256": "f67df9dcd1f47f3c691927a09f4b9b827794b92c6122129866af14092021dacb",
+      "frames_reviewed": 27,
+      "meaning": "乖乖等你",
+      "note": "并手坐好",
+      "usage": "等待安排",
+      "reference": null
+    },
+    {
+      "path": "2025-06-24/02.gif",
+      "sha256": "38dab68fa97c757dd36c4d3bccc82f741826fd0fbdf8fbaa893585eba06a27c3",
+      "frames_reviewed": 27,
+      "meaning": "被夸开心了",
+      "note": "突然咧嘴笑",
+      "usage": "收到夸奖",
+      "reference": null
+    },
+    {
+      "path": "2025-06-21/01.gif",
+      "sha256": "e6c5a0f5792ceb90853357b3ddff15392c68d8fa9bc095ce9e257df49b6cb5fd",
+      "frames_reviewed": 27,
+      "meaning": "暗中观察",
+      "note": "从帘缝偷偷露头",
+      "usage": "好奇围观",
+      "reference": null
+    },
+    {
+      "path": "2025-06-21/02.gif",
+      "sha256": "c389a9068f88cf3721e22b331a91a1ce1af06504d4f8ba843cd53420432acee6",
+      "frames_reviewed": 25,
+      "meaning": "我生气了",
+      "note": "皱眉仰头再瞪眼",
+      "usage": "抗议",
+      "reference": null
+    },
+    {
+      "path": "2025-06-19/01.gif",
+      "sha256": "6446bcf3b909ca72a714169545ba458db21937f6cd4be80a845caa31332c5e6b",
+      "frames_reviewed": 25,
+      "meaning": "没忍住",
+      "note": "打喷嚏猛低头",
+      "usage": "喷嚏惊吓",
+      "reference": null
+    },
+    {
+      "path": "2025-06-19/02.gif",
+      "sha256": "03c361c0f8f4706e3a762ab1efb2119186c31d29c52753c667c9ee5c773acc98",
+      "frames_reviewed": 27,
+      "meaning": "还好没事",
+      "note": "闭眼缓过来",
+      "usage": "虚惊一场",
+      "reference": null
+    },
+    {
+      "path": "2025-06-16/01.gif",
+      "sha256": "70a0881bfd4c296211e94efd88cfc873ffa54ea3c14a0bb28ad28aff1dcfced0",
+      "frames_reviewed": 28,
+      "meaning": "怎么还没放假",
+      "note": "左右晃头",
+      "usage": "等放假",
+      "reference": null
+    },
+    {
+      "path": "2025-06-16/02.gif",
+      "sha256": "8f373fe4be2e9cf2cee331c8ffa979f0f1637af1a0f17722888044fa527c0fc0",
+      "frames_reviewed": 23,
+      "meaning": "上班好累",
+      "note": "低着脑袋走",
+      "usage": "上班疲惫",
+      "reference": null
+    },
+    {
+      "path": "2025-06-13/01.gif",
+      "sha256": "44b7bc1327870f2b844590a7515c93798280063d90081e639a39d01bf0bd12c9",
+      "frames_reviewed": 27,
+      "meaning": "救命啊",
+      "note": "悬着手脚晃",
+      "usage": "请求帮忙",
+      "reference": null
+    },
+    {
+      "path": "2025-06-13/02.gif",
+      "sha256": "43b5ffc2613cc23f29f9d587eabf9743c49a15ef7276e5ec55ee97830134163b",
+      "frames_reviewed": 27,
+      "meaning": "进退两难",
+      "note": "被挂住来回转",
+      "usage": "陷入困境",
+      "reference": null
+    },
+    {
+      "path": "2025-06-13/03.gif",
+      "sha256": "f7d16e0d775a03f4a6f17a75562b5d12aa82f922120194d4edb5e752d5a62256",
+      "frames_reviewed": 21,
+      "meaning": "晕头转向",
+      "note": "空中翻转",
+      "usage": "不知所措",
+      "reference": null
+    },
+    {
+      "path": "2025-06-10/01.gif",
+      "sha256": "82b8c6af98e25d0e1bcb0c4c7f8a2a469829a30e67b184d2da7ca94061efea82",
+      "frames_reviewed": 27,
+      "meaning": "心情不错",
+      "note": "坐着笑看旁边",
+      "usage": "心情分享",
+      "reference": null
+    },
+    {
+      "path": "2025-06-10/02.gif",
+      "sha256": "b7eb7915a115e9428c19c4e33c28c0218127ba09c2c9e7ca69e6975189795751",
+      "frames_reviewed": 26,
+      "meaning": "怎么啦",
+      "note": "笑着转过头",
+      "usage": "好奇追问",
+      "reference": null
+    },
+    {
+      "path": "2025-06-07/01.gif",
+      "sha256": "7d02b3b0813cde74fba58fbe9c9c8f2b8cae1c71b7d2f54d52bd75c05328f7a4",
+      "frames_reviewed": 27,
+      "meaning": "好委屈",
+      "note": "趴着泪眼看",
+      "usage": "觉得伤心、委屈或想哭时，表达自己的难过。",
+      "reference": "C046"
+    },
+    {
+      "path": "2025-06-07/02.gif",
+      "sha256": "2448d1011dbbd8d6eb2332da2fb8c88489139ae683c44278c25de35a2fd25b42",
+      "frames_reviewed": 19,
+      "meaning": "快哭了",
+      "note": "低头又抬眼",
+      "usage": "觉得伤心、委屈或想哭时，表达自己的难过。",
+      "reference": "C046"
+    },
+    {
+      "path": "2025-06-04/01.gif",
+      "sha256": "d8d4ee46b8592602b16cb1dd2b2d31650eb1cd42578f21ce31f4c410e65f9ec2",
+      "frames_reviewed": 19,
+      "meaning": "先吃为敬",
+      "note": "对着杯子张嘴",
+      "usage": "吃饭报备",
+      "reference": null
+    },
+    {
+      "path": "2025-06-04/02.gif",
+      "sha256": "68f0c33541464c8477eabccc9b7d7feaebcd3205bf954d4fe90e9c3421df7f46",
+      "frames_reviewed": 21,
+      "meaning": "吃完再说",
+      "note": "桌前举起零食",
+      "usage": "零食分享",
+      "reference": null
+    },
+    {
+      "path": "2025-06-02/01.gif",
+      "sha256": "3f4ce256ca07fa6955869dfdfb58124f4999bc483f37baa16c5b715d753d0545",
+      "frames_reviewed": 27,
+      "meaning": "我来啦",
+      "note": "恐龙装张嘴冲来",
+      "usage": "热闹登场",
+      "reference": null
+    },
+    {
+      "path": "2025-06-02/02.gif",
+      "sha256": "d4a19bfaec7021ebd685964bd6625b4a1cb2d21009c3dacd35b31cafdadc2eb0",
+      "frames_reviewed": 27,
+      "meaning": "舍不得假期",
+      "note": "转头望向镜头",
+      "usage": "假期结束",
+      "reference": null
+    },
+    {
+      "path": "2025-05-30/01.gif",
+      "sha256": "b781ea1fc6a473c2ba2361a1442199a60c9a9ef9872e8e600f79ca12bd3a0e97",
+      "frames_reviewed": 26,
+      "meaning": "真的可以吗",
+      "note": "双手身前歪头",
+      "usage": "没听懂、突然被叫到或发现情况不对时，询问“怎么了”。",
+      "reference": "C076"
+    },
+    {
+      "path": "2025-05-30/02.gif",
+      "sha256": "4ac82d417ce4cef250acbbcf171e005395a566bf42153ca00e21cf0419f2f299",
+      "frames_reviewed": 19,
+      "meaning": "等你回答",
+      "note": "站定微笑",
+      "usage": "等回复",
+      "reference": null
+    },
+    {
+      "path": "2025-05-27/01.gif",
+      "sha256": "04453c1b66366e9c06c8f9902d5ec524d25112cd0a0b144a61dfd65da3224065",
+      "frames_reviewed": 20,
+      "meaning": "快速路过",
+      "note": "恐龙装从远处跑过",
+      "usage": "群聊路过",
+      "reference": null
+    },
+    {
+      "path": "2025-05-27/02.gif",
+      "sha256": "c1ccf9f72e9c9f85cb211fa12710af24a4ef8b49ee557ccf98b5244e076e44ef",
+      "frames_reviewed": 27,
+      "meaning": "躲猫猫",
+      "note": "躲在墙边探头",
+      "usage": "熟人逗趣",
+      "reference": null
+    },
+    {
+      "path": "2025-05-27/03.gif",
+      "sha256": "3eb64e6a75d5294506c9a8d8de3ba21db90a421b582ef9e5ef74311c1d101570",
+      "frames_reviewed": 22,
+      "meaning": "吓你一跳",
+      "note": "恐龙装跑过",
+      "usage": "朋友打闹",
+      "reference": null
+    },
+    {
+      "path": "2025-05-25/01.gif",
+      "sha256": "af9b0b42910661efa5fa3396fa3e7b6cdf6e7f1dccb1e91983c269e6321a45ed",
+      "frames_reviewed": 27,
+      "meaning": "雨过天晴",
+      "note": "踩水笑着转身",
+      "usage": "坏事过去",
+      "reference": null
+    },
+    {
+      "path": "2025-05-25/02.gif",
+      "sha256": "c13573baa7aca5f9671298d975c6b3f98021b6d8b36569304a4749ead8c44d33",
+      "frames_reviewed": 28,
+      "meaning": "玩水去",
+      "note": "背对镜头蹦起来",
+      "usage": "雨后散步",
+      "reference": null
+    },
+    {
+      "path": "2025-05-22/01.gif",
+      "sha256": "d19de951ee22b94b2df2ef3c6943a1a076d98fbfb36c9dceb530bd515c9ef145",
+      "frames_reviewed": 26,
+      "meaning": "哪里有瓜",
+      "note": "捧西瓜转头",
+      "usage": "听见八卦",
+      "reference": "C075"
+    },
+    {
+      "path": "2025-05-22/02.gif",
+      "sha256": "569ec222c003bcdcedb1ee40ed554c1f40e1ef7739a069232ef29df49dbd5b7c",
+      "frames_reviewed": 20,
+      "meaning": "等你爆料",
+      "note": "捧瓜左顾右盼",
+      "usage": "等待爆料",
+      "reference": "C075"
+    },
+    {
+      "path": "2025-05-22/03.gif",
+      "sha256": "80dd890863828d1d4eb57743556fb06b10d82f9c41755ddf81c3d496644e28e8",
+      "frames_reviewed": 19,
+      "meaning": "边吃边听",
+      "note": "放下西瓜扭头",
+      "usage": "听故事",
+      "reference": null
+    },
+    {
+      "path": "2025-05-20/01.gif",
+      "sha256": "4c41d3b69ebb76e560bb012264d7d3381a07374dd09054bdce495ffe6b635517",
+      "frames_reviewed": 20,
+      "meaning": "申请休息",
+      "note": "桌前趴下",
+      "usage": "想睡、犯困或撑不住精神时，表示“我困了”。",
+      "reference": "C057"
+    },
+    {
+      "path": "2025-05-20/02.gif",
+      "sha256": "cb29b7dc61b4e8a69285da51a25cacf7a5beac5449e5ffb8e502df4b41195406",
+      "frames_reviewed": 19,
+      "meaning": "下班撤退",
+      "note": "趴着滑出画面",
+      "usage": "下班告别",
+      "reference": null
+    },
+    {
+      "path": "2025-05-18/01.gif",
+      "sha256": "bfefcc7ea0657ba1e61f9eb1f6998b69efaa3391e118eabe80736b2e08639cf7",
+      "frames_reviewed": 27,
+      "meaning": "怎么会这样",
+      "note": "贴墙张嘴",
+      "usage": "震惊",
+      "reference": null
+    },
+    {
+      "path": "2025-05-18/02.gif",
+      "sha256": "b059f54d57bf09d571b0494efd0474eb3225d4afc72e913ee30b3377099d7e4e",
+      "frames_reviewed": 21,
+      "meaning": "不想听",
+      "note": "举起手捂耳朵",
+      "usage": "听不进劝",
+      "reference": null
+    },
+    {
+      "path": "2025-05-16/01.gif",
+      "sha256": "2cbcf401466a06f0a49a59b63157b8243abd58dfdf71f884b8a1ca5967d373c7",
+      "frames_reviewed": 27,
+      "meaning": "兜风啦",
+      "note": "开车左右晃",
+      "usage": "开车出门",
+      "reference": null
+    },
+    {
+      "path": "2025-05-16/02.gif",
+      "sha256": "eb2f28c1fc4bc7f018e5fde5d1fb3f5dc4c01914bf74a7a78c14ad0f2c4e1894",
+      "frames_reviewed": 16,
+      "meaning": "周末出发",
+      "note": "笑着开车远去",
+      "usage": "周五下班",
+      "reference": null
+    },
+    {
+      "path": "2025-05-13/01.gif",
+      "sha256": "038b26c476e3ca4315d1aa9b6b62687a8d420946bd78e636fbfec7c927907e01",
+      "frames_reviewed": 27,
+      "meaning": "求降温",
+      "note": "一头扎进水里",
+      "usage": "夏日消暑",
+      "reference": null
+    },
+    {
+      "path": "2025-05-13/02.gif",
+      "sha256": "1517881060b43dc4da5aa1bc5b7ebe822c1875b2894492f97dbf7362a63c652f",
+      "frames_reviewed": 27,
+      "meaning": "好凉快",
+      "note": "迎风笑出声",
+      "usage": "吹风放松",
+      "reference": "C056"
+    },
+    {
+      "path": "2025-05-11/01.gif",
+      "sha256": "bac361ad6077270e2cde8268261893fcd6e3b91062c89fa34f790b3333599f03",
+      "frames_reviewed": 22,
+      "meaning": "出来玩",
+      "note": "彩虹下走过",
+      "usage": "夏日出游",
+      "reference": null
+    },
+    {
+      "path": "2025-05-11/02.gif",
+      "sha256": "e1aec5b35202430ff27e5e90a53d541e374d94764a3c8e4ae9400573c9ff55b7",
+      "frames_reviewed": 19,
+      "meaning": "略略略",
+      "note": "吐舌头歪脑袋",
+      "usage": "熟人逗趣",
+      "reference": null
+    },
+    {
+      "path": "2025-05-09/01.gif",
+      "sha256": "c900bbb1300f9719abcbd9ffd8b29efafc9b02f31e8416caf0a03959f83f7770",
+      "frames_reviewed": 27,
+      "meaning": "干饭中",
+      "note": "捧大碗吃",
+      "usage": "表示正在吃饭、要开吃或暂时去吃东西。",
+      "reference": "C055"
+    },
+    {
+      "path": "2025-05-09/02.gif",
+      "sha256": "c524ab711a78d5a160a7f6b338c2c166760a80cc08de7bb1f976485333307fa2",
+      "frames_reviewed": 27,
+      "meaning": "休息一下",
+      "note": "坐在粉色躺椅上眨眼",
+      "usage": "午后休闲",
+      "reference": null
+    },
+    {
+      "path": "2025-05-07/01.gif",
+      "sha256": "100234c269306b2dd09755037be5bf4a76702643cbd4bd08cec0e9aa08c2d7fb",
+      "frames_reviewed": 27,
+      "meaning": "迫不及待",
+      "note": "张嘴晃腿",
+      "usage": "期待节日",
+      "reference": null
+    },
+    {
+      "path": "2025-05-07/02.gif",
+      "sha256": "70642767a9ba3eec62bc41760a060241784aacda53f3cd4b018aec99e40e339f",
+      "frames_reviewed": 20,
+      "meaning": "笑到坐不稳",
+      "note": "椅子上笑得后仰",
+      "usage": "笑到失控",
+      "reference": null
+    },
+    {
+      "path": "2025-05-07/03.gif",
+      "sha256": "6bf578bf9a23d779c179192a089f2cf684918f484aeda61d373c3ac8d3da0d60",
+      "frames_reviewed": 27,
+      "meaning": "又摔了",
+      "note": "从椅子翻下去",
+      "usage": "出糗自嘲",
+      "reference": null
+    },
+    {
+      "path": "2025-05-04/01.gif",
+      "sha256": "ee8a106265a50dff8a803bce3260b381291acbded47800e272ebdb5e8f9dd28c",
+      "frames_reviewed": 27,
+      "meaning": "路过一下",
+      "note": "蓝色地面上跑过",
+      "usage": "短暂冒个泡、随意加入一下话题，或表示“路过看看”。",
+      "reference": "C051"
+    },
+    {
+      "path": "2025-05-04/02.gif",
+      "sha256": "429dffb84317eb742a9dfa346b369aaef6b58e41ec5b96c56374c3003c08a8f8",
+      "frames_reviewed": 27,
+      "meaning": "忙着玩",
+      "note": "俯视小步跑",
+      "usage": "忙着玩",
+      "reference": null
+    },
+    {
+      "path": "2025-05-04/03.gif",
+      "sha256": "9bfaf3e587e4660888ef4430cc7bb3e0361b3219cb7bd3f8d8b740c55a6923c6",
+      "frames_reviewed": 27,
+      "meaning": "度假模式",
+      "note": "戴墨镜晃动",
+      "usage": "休闲度假",
+      "reference": null
+    },
+    {
+      "path": "2025-05-02/01.gif",
+      "sha256": "9405ba1a11d0f62d6e3b530541187d939281d551927af184aa926ba8df0ee376",
+      "frames_reviewed": 27,
+      "meaning": "海边打招呼",
+      "note": "沙滩举手",
+      "usage": "海边问候",
+      "reference": null
+    },
+    {
+      "path": "2025-05-02/02.gif",
+      "sha256": "7687a613f4778eb13bd11adead1ccf2e3acc1362ca8022d72bc5394b86c7e272",
+      "frames_reviewed": 20,
+      "meaning": "起来接着玩",
+      "note": "沙地上翻身",
+      "usage": "跌倒后振作",
+      "reference": null
+    },
+    {
+      "path": "2025-05-02/03.gif",
+      "sha256": "0aac5f018d474bb6aa29afa89f03dd232163726642f28b72eda5ae8d512f5220",
+      "frames_reviewed": 19,
+      "meaning": "超满足",
+      "note": "扬起脸笑",
+      "usage": "分享喜悦",
+      "reference": null
+    },
+    {
+      "path": "2025-04-30/01.gif",
+      "sha256": "f2c5d9a8871298a29d9d4f4766adc394ac1196d983113ed7e17aa28a2856b558",
+      "frames_reviewed": 20,
+      "meaning": "放假冲啊",
+      "note": "骑车冲到镜头前",
+      "usage": "放假出发",
+      "reference": null
+    },
+    {
+      "path": "2025-04-30/02.gif",
+      "sha256": "06e7c86941e23fd782fa59e82bee5d67bb7d6e660e04ad331baccaa45600f9bb",
+      "frames_reviewed": 27,
+      "meaning": "一路顺风",
+      "note": "沿路骑过去",
+      "usage": "祝人顺利",
+      "reference": null
+    },
+    {
+      "path": "2025-04-27/01.gif",
+      "sha256": "efb9702eb4df15cbb59de823a2ca15bd148a8c5d618e196a3fff4a46b135b313",
+      "frames_reviewed": 27,
+      "meaning": "不想上班",
+      "note": "沙发边跺脚跺到跳起",
+      "usage": "抱怨加班",
+      "reference": null
+    },
+    {
+      "path": "2025-04-27/02.gif",
+      "sha256": "6b7b6b39b9b73fe362bd6c1834683f71156ba27553587c97862369359837a863",
+      "frames_reviewed": 28,
+      "meaning": "气死我了",
+      "note": "仰头跺脚",
+      "usage": "对某件事明显不满、恼火或想抗议时，表达生气。",
+      "reference": "C144"
+    },
+    {
+      "path": "2025-04-24/01.gif",
+      "sha256": "fceee6d2ed0a12d707f5db6dedd8fde5eb9edd6cb2f482ca21265cd31acf2e05",
+      "frames_reviewed": 20,
+      "meaning": "钻被子",
+      "note": "翻进被窝",
+      "usage": "睡前告别",
+      "reference": null
+    },
+    {
+      "path": "2025-04-24/02.gif",
+      "sha256": "5a13162b59c0e9b78776f803d1e627686399b42ff36fba08b5ff38d6e4037b03",
+      "frames_reviewed": 27,
+      "meaning": "睡得好香",
+      "note": "贴着枕头滚",
+      "usage": "赖床",
+      "reference": null
+    },
+    {
+      "path": "2025-04-22/01.gif",
+      "sha256": "b405021708ddb81595623c83a5d6eec27a15e3982dad406923850149a102c103",
+      "frames_reviewed": 27,
+      "meaning": "喝点奶",
+      "note": "端杯子沿桌边走",
+      "usage": "喝饮料",
+      "reference": null
+    },
+    {
+      "path": "2025-04-22/02.gif",
+      "sha256": "7ab74af2a95d9702aa3a33e68ea587fa5ad6e3805b6db91959ac05df2b40225a",
+      "frames_reviewed": 27,
+      "meaning": "借奶消愁",
+      "note": "捧杯子露出脑袋",
+      "usage": "安慰自己",
+      "reference": null
+    },
+    {
+      "path": "2025-04-20/01.gif",
+      "sha256": "50a08bd693fceec32db44c961f6dbf2d380f4f08f281935af23350d145c585a1",
+      "frames_reviewed": 27,
+      "meaning": "周末开吃",
+      "note": "捧着零食坐好",
+      "usage": "周末追剧",
+      "reference": null
+    },
+    {
+      "path": "2025-04-20/02.gif",
+      "sha256": "ec64a21f772add27cd7c9c33580bdbc62b175843f9cb99be90072fca844a5050",
+      "frames_reviewed": 27,
+      "meaning": "幸福一刻",
+      "note": "咬一口眯眼",
+      "usage": "分享零食",
+      "reference": null
+    },
+    {
+      "path": "2025-04-17/01.gif",
+      "sha256": "22d12c542fe671b1b55df953f7531636496eec6817af3df3952e4cede9d8c222",
+      "frames_reviewed": 27,
+      "meaning": "困醒了",
+      "note": "歪身打盹再站直",
+      "usage": "想睡、犯困或撑不住精神时，表示“我困了”。",
+      "reference": "C050"
+    },
+    {
+      "path": "2025-04-17/02.gif",
+      "sha256": "f21106d55dbf34034a082761fcc8ff2977bfc7efb92381481d5d2ae16c7c9cca",
+      "frames_reviewed": 27,
+      "meaning": "才周四吗",
+      "note": "站着眨眼",
+      "usage": "惊讶星期几",
+      "reference": null
+    },
+    {
+      "path": "2025-04-15/01.gif",
+      "sha256": "7550b4f9e524313a5dd1e1c32e9cba2ddb77ed5ed9693b86b9757bafc796d2a4",
+      "frames_reviewed": 27,
+      "meaning": "坚持住",
+      "note": "风里举伞又被吹歪",
+      "usage": "遇到困难",
+      "reference": null
+    },
+    {
+      "path": "2025-04-15/02.gif",
+      "sha256": "ab02e2030ea79e2297b7867732cb89312a5a6190b7ba0de26f8365f762f85345",
+      "frames_reviewed": 27,
+      "meaning": "风太大了",
+      "note": "伞翻了跟着扑倒",
+      "usage": "接连受挫",
+      "reference": null
+    },
+    {
+      "path": "2025-04-12/01.gif",
+      "sha256": "636f7dca6d31fdc8707688a3cdcac71ad60e80afe55342dcd1a2cb43310bba99",
+      "frames_reviewed": 25,
+      "meaning": "真过瘾",
+      "note": "仰躺着越笑越大声",
+      "usage": "游玩分享",
+      "reference": null
+    },
+    {
+      "path": "2025-04-12/02.gif",
+      "sha256": "757e0cecbe1cea06d74ff0df6664707952b58828fcf879a5bc52c065c31fe3a4",
+      "frames_reviewed": 25,
+      "meaning": "笑不停",
+      "note": "笑得前仰后合",
+      "usage": "朋友讲笑话",
+      "reference": null
+    },
+    {
+      "path": "2025-04-10/01.gif",
+      "sha256": "bcc47eca2ee629e38fc9aef417b1d43b36cc273675edb22b393ce36bbfe94171",
+      "frames_reviewed": 26,
+      "meaning": "准备洗漱",
+      "note": "在浴室转过身",
+      "usage": "洗漱报备",
+      "reference": null
+    },
+    {
+      "path": "2025-04-10/02.gif",
+      "sha256": "8421b7b3ef3e80997d7e357915f3ed73c7562c419e0a57d7f5fa5f0d03214abf",
+      "frames_reviewed": 26,
+      "meaning": "洗白白",
+      "note": "顶着泡沫靠近",
+      "usage": "洗澡时间",
+      "reference": null
+    },
+    {
+      "path": "2025-04-08/01.gif",
+      "sha256": "3e9f904cd3256eb5d086f4fd8241951f161a6c2cd06353298dcd712d59b162e1",
+      "frames_reviewed": 19,
+      "meaning": "出事了",
+      "note": "低头看地上又抬头",
+      "usage": "意外失落",
+      "reference": null
+    },
+    {
+      "path": "2025-04-08/02.gif",
+      "sha256": "1a20255dcc0ef924326d27d94c477eee3a7e79baa19c0a8301e544c7a01cff0d",
+      "frames_reviewed": 24,
+      "meaning": "不敢相信",
+      "note": "马路上站住",
+      "usage": "难以置信",
+      "reference": null
+    },
+    {
+      "path": "2025-04-08/03.gif",
+      "sha256": "5ab77435eb1c1105a99af5d5a58ab943f9c3d0ae01f991c24e5b08577a476dad",
+      "frames_reviewed": 27,
+      "meaning": "心碎了",
+      "note": "往前一扑趴下",
+      "usage": "痛失心爱之物",
+      "reference": null
+    },
+    {
+      "path": "2025-04-05/01.gif",
+      "sha256": "1fa21f1cfe67e0fdd4b5e070c101d1099c1bbe32b4675e3be1568cc02628a12d",
+      "frames_reviewed": 27,
+      "meaning": "放假好开心",
+      "note": "荡秋千摆回来",
+      "usage": "假日快乐",
+      "reference": null
+    },
+    {
+      "path": "2025-04-05/02.gif",
+      "sha256": "e151919f678923275d403847e0a5d25d0e3f2d3a57c53004035c10f2f8336f2a",
+      "frames_reviewed": 27,
+      "meaning": "再玩一会",
+      "note": "秋千上晃着笑",
+      "usage": "不肯回家",
+      "reference": null
+    },
+    {
+      "path": "2025-04-03/01.gif",
+      "sha256": "99647729fe43d6b3555a01e5f901f6dc53f0a000caf04008ca2518531e6044d5",
+      "frames_reviewed": 27,
+      "meaning": "玩疯了",
+      "note": "滑梯冲下来",
+      "usage": "开心玩耍",
+      "reference": null
+    },
+    {
+      "path": "2025-04-03/02.gif",
+      "sha256": "59f09274d71577afefaf8f7b64dee8a2448660784b4fe10927f515cef0795cd8",
+      "frames_reviewed": 27,
+      "meaning": "接住我",
+      "note": "笑着滑过",
+      "usage": "扑向朋友",
+      "reference": null
+    },
+    {
+      "path": "2025-04-01/01.gif",
+      "sha256": "94a7fd34759c0b48a8d8f0f37e8e265a4fd618af5c8f5d3d1bd796356e9140a5",
+      "frames_reviewed": 27,
+      "meaning": "还要等多久",
+      "note": "捧着零食慢慢吃",
+      "usage": "倒数假期",
+      "reference": null
+    },
+    {
+      "path": "2025-04-01/02.gif",
+      "sha256": "bcfc5554d86ca8c71e5b24da65e3dd00e850b2806d42f6ec8b21fa4de61bd632",
+      "frames_reviewed": 27,
+      "meaning": "提不起劲",
+      "note": "低头眯眼",
+      "usage": "情绪低落",
+      "reference": null
+    },
+    {
+      "path": "2025-04-01/03.gif",
+      "sha256": "43b36effd572f610508d16a9a127ec1218b8d5a2a9c948f7f8beec50dccbe295",
+      "frames_reviewed": 28,
+      "meaning": "好没精神",
+      "note": "捧着吃的眯上眼",
+      "usage": "工作犯困",
+      "reference": null
+    },
+    {
+      "path": "2025-03-30/01.gif",
+      "sha256": "ac59fe1e54fcc53078a5bcdad13a7f2efd5c7a68e7f585bac9f1fe0d97c77d5d",
+      "frames_reviewed": 27,
+      "meaning": "放松一下",
+      "note": "泡沫里抬手揉脸",
+      "usage": "泡澡放松",
+      "reference": null
+    },
+    {
+      "path": "2025-03-30/02.gif",
+      "sha256": "15ff98c060b7bb2ed7ea8f4920e867f257b68c6615a67dabf7cc1e1db82f872e",
+      "frames_reviewed": 27,
+      "meaning": "舒舒服服",
+      "note": "浴缸里揉肚子",
+      "usage": "晚间休息",
+      "reference": null
+    },
+    {
+      "path": "2025-03-27/01.gif",
+      "sha256": "f4927a01eeae45fd58c43e5179b5639a5f5b3b21b52489a23418c140192e982b",
+      "frames_reviewed": 26,
+      "meaning": "舒服泡澡",
+      "note": "泡沫里翻个身",
+      "usage": "正在洗澡、准备去洗澡或要晚点回复时，说明暂时离开。",
+      "reference": "C166"
+    },
+    {
+      "path": "2025-03-27/02.gif",
+      "sha256": "3ba0c47b512285a27cfa0e13ea53908f35be204ab34453d5da80902e4d136fb8",
+      "frames_reviewed": 26,
+      "meaning": "洗澡中",
+      "note": "戴浴帽露出头",
+      "usage": "正在洗澡、准备去洗澡或要晚点回复时，说明暂时离开。",
+      "reference": "C164"
+    },
+    {
+      "path": "2025-03-25/01.gif",
+      "sha256": "1b146e70ca47537dfb2698c01e132b17a3882f7f95c6fc1e8b98fb8c0b136804",
+      "frames_reviewed": 27,
+      "meaning": "翻个跟头",
+      "note": "跑跳着翻出去",
+      "usage": "展示身手",
+      "reference": null
+    },
+    {
+      "path": "2025-03-25/02.gif",
+      "sha256": "01f4f79ed60608f351a0df7962d90cabb7e22403cf2224160e36aeeedab13473",
+      "frames_reviewed": 22,
+      "meaning": "没事没事",
+      "note": "翻完慢慢起身",
+      "usage": "失误圆场",
+      "reference": null
+    },
+    {
+      "path": "2025-03-25/03.gif",
+      "sha256": "6541cf647b5bbe8a7058bd764862fb3b4c83b8c5d840fbdb3d73b7c0023963f3",
+      "frames_reviewed": 19,
+      "meaning": "怎么啦",
+      "note": "歪头眨眼",
+      "usage": "好奇询问",
+      "reference": null
+    },
+    {
+      "path": "2025-03-24/01.gif",
+      "sha256": "1704918ca9e22931123c82c25c777cb6ab822c1fe96a82f1f3ea5450da146463",
+      "frames_reviewed": 27,
+      "meaning": "周一暴击",
+      "note": "滚落一地",
+      "usage": "周一崩溃",
+      "reference": null
+    },
+    {
+      "path": "2025-03-24/02.gif",
+      "sha256": "9cc46c9a3cfc2744b7608d14e52dde18784a8406d51a940bfbef08b7c6232e6a",
+      "frames_reviewed": 26,
+      "meaning": "赶紧开工",
+      "note": "慌忙爬起来",
+      "usage": "赶回工位",
+      "reference": null
+    },
+    {
+      "path": "2025-03-24/03.gif",
+      "sha256": "8bc447629cdd7204e7c8b472c866c99f52c56cb70248deece5b1cceb62094095",
+      "frames_reviewed": 27,
+      "meaning": "忙中出错",
+      "note": "冲出去又摔倒",
+      "usage": "慌张出错",
+      "reference": null
+    },
+    {
+      "path": "2025-03-21/01.gif",
+      "sha256": "c8581d82a9095af604254f6ee31e79bf8affb174932f9f8a80cd41506696a47f",
+      "frames_reviewed": 25,
+      "meaning": "谁叫我",
+      "note": "走近再扭头",
+      "usage": "被点名",
+      "reference": null
+    },
+    {
+      "path": "2025-03-21/02.gif",
+      "sha256": "c5fc3cd1fbefd2cc01804c514e4f74264d7f99f0013f13bf077ccd1fd9672d44",
+      "frames_reviewed": 26,
+      "meaning": "让我看看",
+      "note": "凑近镜头出现文字",
+      "usage": "凑近围观",
+      "reference": null
+    },
+    {
+      "path": "2025-03-19/01.gif",
+      "sha256": "a015193dbb4c5e2e91b94b4b113e6b9705c183eac4708d91ba8570189d8d80ec",
+      "frames_reviewed": 27,
+      "meaning": "盼不到周末",
+      "note": "从椅子滑下",
+      "usage": "盼望放假",
+      "reference": null
+    },
+    {
+      "path": "2025-03-19/02.gif",
+      "sha256": "6abb610b0fc8680953ef84fe84f300b22346b09b53cf333e35284f61530b859c",
+      "frames_reviewed": 19,
+      "meaning": "彻底没电",
+      "note": "瘫在地上",
+      "usage": "精疲力尽",
+      "reference": null
+    },
+    {
+      "path": "2025-03-17/01.gif",
+      "sha256": "e2488e2457d500969114005d8721921d48c03c38cb5b6962ca44cc38fba9b81d",
+      "frames_reviewed": 25,
+      "meaning": "先走一步",
+      "note": "沿路跑远",
+      "usage": "道别",
+      "reference": null
+    },
+    {
+      "path": "2025-03-17/02.gif",
+      "sha256": "b1d6c6e771a805e32e9ae657be7f14dba9c2e2640787009c201507d9ddef8613",
+      "frames_reviewed": 19,
+      "meaning": "开心赴约",
+      "note": "笑着向前跑",
+      "usage": "开心赴约",
+      "reference": null
+    },
+    {
+      "path": "2025-03-17/03.gif",
+      "sha256": "23aea1920088976ccd940db85100ed4f97f35ad2d5da119ce6af3b448e24909c",
+      "frames_reviewed": 27,
+      "meaning": "奔向自由",
+      "note": "夕阳下奔跑",
+      "usage": "下班庆祝",
+      "reference": null
+    },
+    {
+      "path": "2025-03-15/01.gif",
+      "sha256": "8c1c8ab3c6e2c8b50ac31aedceb4d9bfde8f7b2f5aa550eda02ea2c2718c95da",
+      "frames_reviewed": 20,
+      "meaning": "偷偷忙活",
+      "note": "背对镜头扒拉墙角",
+      "usage": "偷偷行动",
+      "reference": null
+    },
+    {
+      "path": "2025-03-15/02.gif",
+      "sha256": "62c3922ed4e8671845fb71ed97165cab395afb4ecd2a3e30dd12bbe5213e3185",
+      "frames_reviewed": 27,
+      "meaning": "弄巧成拙",
+      "note": "一头扑进灰尘里",
+      "usage": "搞砸事情",
+      "reference": null
+    },
+    {
+      "path": "2025-03-15/03.gif",
+      "sha256": "90ddb06394573ff33274097914e4cdd6bf9572f4b66779a5f8007b866cf21bcb",
+      "frames_reviewed": 27,
+      "meaning": "若无其事",
+      "note": "灰头土脸站起",
+      "usage": "假装镇定",
+      "reference": null
+    },
+    {
+      "path": "2025-03-13/01.gif",
+      "sha256": "3777b1c176abb290bc8f1eb0d7916dcb640cc7fbfb81e0b8792051d8be428c49",
+      "frames_reviewed": 27,
+      "meaning": "来找你啦",
+      "note": "小跑着越靠越近",
+      "usage": "回应呼唤",
+      "reference": null
+    },
+    {
+      "path": "2025-03-13/02.gif",
+      "sha256": "e1cfaeb01ccc2b6ca88adbda5cfd21cd6b2d02ad985eee2306a4129e40cda398",
+      "frames_reviewed": 21,
+      "meaning": "求摸摸",
+      "note": "贴近镜头摇晃",
+      "usage": "亲密撒娇",
+      "reference": null
+    },
+    {
+      "path": "2025-03-11/01.gif",
+      "sha256": "acea9e5907192fdd3a05fe56459c281213de49c811399b019fec0e39b4da802c",
+      "frames_reviewed": 27,
+      "meaning": "软萌撒娇",
+      "note": "暖光里左右摇摆",
+      "usage": "求关注",
+      "reference": null
+    },
+    {
+      "path": "2025-03-11/02.gif",
+      "sha256": "ac9c7cce2a8cd6bb7cccd99cf9d351d3be1924cbaefbd7a7e637e9e2c51862c7",
+      "frames_reviewed": 28,
+      "meaning": "静静等你",
+      "note": "暗处轻轻晃头",
+      "usage": "安静等待",
+      "reference": null
+    },
+    {
+      "path": "2025-03-09/01.gif",
+      "sha256": "867c50a0cab06fa9141092f0710df5137bc27ce1f410613c0ef0a8084663d3eb",
+      "frames_reviewed": 27,
+      "meaning": "委屈坏了",
+      "note": "流着眼泪张嘴走",
+      "usage": "委屈诉苦",
+      "reference": null
+    },
+    {
+      "path": "2025-03-09/02.gif",
+      "sha256": "41fab8e6516c27c286ed39b51ed3a702a85b822643be06b52d6f738c8d6bcfb6",
+      "frames_reviewed": 27,
+      "meaning": "哭着告辞",
+      "note": "一路哭着跑远",
+      "usage": "伤心告别",
+      "reference": null
+    },
+    {
+      "path": "2025-03-07/01.gif",
+      "sha256": "26a8588a22077495fb320ec6dba41541c4a49664047dc529184eb5a4f25de985",
+      "frames_reviewed": 19,
+      "meaning": "得意极了",
+      "note": "扭来扭去咧嘴乐",
+      "usage": "得意炫耀",
+      "reference": null
+    },
+    {
+      "path": "2025-03-07/02.gif",
+      "sha256": "7f5ffcead8630c51ca2d32bfcad8a422d3a770c16296d66aebc291ce8e91efb2",
+      "frames_reviewed": 27,
+      "meaning": "假装没听见",
+      "note": "左顾右盼转过去",
+      "usage": "回避尴尬",
+      "reference": null
+    },
+    {
+      "path": "2025-03-07/03.gif",
+      "sha256": "ddba2d9d45678de8d2f60fa2f719f7fc4f3dea7ff63f3ef5d0ffb851b390c899",
+      "frames_reviewed": 27,
+      "meaning": "不理你了",
+      "note": "转头背过去",
+      "usage": "闹小脾气",
+      "reference": null
+    },
+    {
+      "path": "2025-03-04/01.gif",
+      "sha256": "ed4a53bde80e00b553dda19d23c38f2ab6e5b55e793c19c4afb1d93876efbbe4",
+      "frames_reviewed": 24,
+      "meaning": "卖萌求夸",
+      "note": "歪脑袋晃身子",
+      "usage": "求夸奖",
+      "reference": null
+    },
+    {
+      "path": "2025-03-04/02.gif",
+      "sha256": "0a780ebe634d6f56cc9c323547d1524233640d3a154090128339ffeb2e95bf46",
+      "frames_reviewed": 27,
+      "meaning": "我还在",
+      "note": "画面一晃又站好",
+      "usage": "短暂离线后回来",
+      "reference": null
+    },
+    {
+      "path": "2025-03-04/03.gif",
+      "sha256": "6248c2b83fca30c1b50895ddb090f1bd85b34346cbd36fa6acf73eef04f43e81",
+      "frames_reviewed": 27,
+      "meaning": "你在说我吗",
+      "note": "歪头再摆正",
+      "usage": "被点名",
+      "reference": null
+    },
+    {
+      "path": "2025-02-28/01.gif",
+      "sha256": "d69767912b5801123fd2f665653a742d3f72ffe1a2d90479f73ca2cae608cfe2",
+      "frames_reviewed": 25,
+      "meaning": "困得睁不开眼",
+      "note": "抓着方向盘打盹",
+      "usage": "困倦",
+      "reference": null
+    },
+    {
+      "path": "2025-02-28/02.gif",
+      "sha256": "11dfe4a47d689c1b43c65a51e7a2139e50c882152d0b669950d9f2bf1b9e2623",
+      "frames_reviewed": 25,
+      "meaning": "突然清醒",
+      "note": "握着方向盘猛然睁眼",
+      "usage": "突然回神",
+      "reference": null
+    },
+    {
+      "path": "2025-02-28/03.gif",
+      "sha256": "4ee9dfc16ba2b1274e1af39a4efa0c00b7af730777332d946f1eeaab18d3b362",
+      "frames_reviewed": 27,
+      "meaning": "努力保持清醒",
+      "note": "握着方向盘眨眼",
+      "usage": "强撑精神",
+      "reference": null
+    }
+  ],
+  "curated": [
+    {
+      "id": "C001",
+      "sha256": "fc8e4801798e53e9a687d0297ca5531606441dbcd246441fc0f0d1ed7e3d6ca5",
+      "desc": "摊手歪头",
+      "localNote": "摊手歪头",
+      "tags": [
+        "无奈",
+        "自嘲",
+        "低落"
+      ],
+      "usage": "遇到没办法解决的小状况、被说中或无力反驳时，表示“真没招了”。",
+      "intents": [
+        "无奈"
+      ],
+      "tones": [
+        "自嘲",
+        "低落"
+      ]
+    },
+    {
+      "id": "C002",
+      "sha256": "1712f409bdbe3334de0953e1113364c275b072673fe83df91487d2a8d6b88be0",
+      "desc": "用“呵呵”带过，扭头就走",
+      "localNote": "用“呵呵”带过，扭头就走",
+      "tags": [
+        "敷衍"
+      ],
+      "usage": "不想继续接某个玩笑或话题时，用“呵呵”轻轻带过并结束回应。",
+      "intents": [
+        "无语"
+      ],
+      "tones": [
+        "中性",
+        "自嘲"
+      ]
+    },
+    {
+      "id": "C003",
+      "sha256": "35956ccd8a63c21acbc0a2fe0ac750678680a3d7cff6ec6651fed5c532c360c3",
+      "desc": "转身跑走，表示“走喽”",
+      "localNote": "转身跑走，表示“走喽”",
+      "tags": [
+        "离开"
+      ],
+      "usage": "准备暂时离开聊天、去忙别的事情，或开玩笑地表示“我先溜了”。",
+      "intents": [
+        "离开"
+      ],
+      "tones": [
+        "中性",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C004",
+      "sha256": "cc0a57d5b23f02b60ac32ec0f2b97848381bc3190f20ca9c11540f7c6785b47f",
+      "desc": "戴耳机摇摆",
+      "localNote": "戴耳机摇摆",
+      "tags": [
+        "玩耍",
+        "调皮"
+      ],
+      "usage": "正在玩、准备去玩，或回应轻松活跃的玩笑和邀请。",
+      "intents": [
+        "玩耍"
+      ],
+      "tones": [
+        "轻松",
+        "调皮"
+      ]
+    },
+    {
+      "id": "C005",
+      "sha256": "40e395821ba372895e70affb62dfcd0a5d8ccc6d04e1b8c04677111b45af5428",
+      "desc": "皱眉鼓起脸",
+      "localNote": "皱眉鼓起脸",
+      "tags": [
+        "不满"
+      ],
+      "usage": "被逗到或有小意见时，用“哼”表达轻微不满和小脾气。",
+      "intents": [
+        "抗议"
+      ],
+      "tones": [
+        "调皮"
+      ]
+    },
+    {
+      "id": "C006",
+      "sha256": "b6e5bd95b784a01453a08b6686c3ea2709e50e6ebbeb6e6d1ffa0473a7364192",
+      "desc": "裹着绿色被子抖动，调皮又活跃",
+      "localNote": "裹着绿色被子抖动，调皮又活跃",
+      "tags": [
+        "调皮",
+        "活泼"
+      ],
+      "usage": "轻松闲聊、接梗或想活跃气氛时，表达调皮和跃跃欲试。",
+      "intents": [
+        "调皮",
+        "玩耍"
+      ],
+      "tones": [
+        "调皮",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C007",
+      "sha256": "0e853f09dfea4c3054f309c4e0eb608739471ee803063da76594ba94578786c8",
+      "desc": "歪头瞪眼",
+      "localNote": "歪头瞪眼",
+      "tags": [
+        "疑惑"
+      ],
+      "usage": "没听懂、突然被叫到或发现情况不对时，询问“怎么了”。",
+      "intents": [
+        "疑惑"
+      ],
+      "tones": [
+        "中性"
+      ]
+    },
+    {
+      "id": "C008",
+      "sha256": "f802f18e6f5e76366d60a5d80cf7f4ffa432f3b678089dc2a014baf9cc76fbf6",
+      "desc": "emo，心情低落、提不起精神",
+      "localNote": "emo，心情低落、提不起精神",
+      "tags": [
+        "低落"
+      ],
+      "usage": "心情低落、提不起劲或想安静一会儿时，表达自己的情绪。",
+      "intents": [
+        "难过"
+      ],
+      "tones": [
+        "低落"
+      ]
+    },
+    {
+      "id": "C009",
+      "sha256": "ad7b7573b52fc33a87bb2e6b6cc9669069e380a4d39a0042431c1ef1b21e3e24",
+      "desc": "挥手走开",
+      "localNote": "挥手走开",
+      "tags": [
+        "告别"
+      ],
+      "usage": "结束一段聊天或准备离开时，轻松地说再见。",
+      "intents": [
+        "告别"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C010",
+      "sha256": "6d9b7064ad6e793971957acc3f008d40ed8c1b13f4410a8f52416fb3f9c55999",
+      "desc": "从圆窗探出又缩回，像在打招呼或说再见",
+      "localNote": "从圆窗探出又缩回，像在打招呼或说再见",
+      "tags": [
+        "问候",
+        "告别"
+      ],
+      "usage": "刚出现时可回应“hello／我来啦”，结束聊天时也可用来轻松告别。",
+      "intents": [
+        "问候",
+        "告别"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C011",
+      "sha256": "831d80d1f710560d7d29c361e46a8123bdf00e9c620a82973fddbd9d60749b79",
+      "desc": "戴墨镜坐泳圈",
+      "localNote": "戴墨镜坐泳圈",
+      "tags": [
+        "放松"
+      ],
+      "usage": "休闲、享受当下或忙完想放松时，回应轻松的话题。",
+      "intents": [
+        "放松"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C012",
+      "sha256": "cb571fa080ce838ab0422e65f86a975e26f1ad9f2e5ff3f2529c607ab4a36353",
+      "desc": "抬头回应“有人找我吗”",
+      "localNote": "抬头回应“有人找我吗”",
+      "tags": [
+        "回应呼唤",
+        "疑惑"
+      ],
+      "usage": "被叫名字、被拍一拍或有人找自己时，回应“叫我吗／我在”。",
+      "intents": [
+        "问候"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C013",
+      "sha256": "71a13ad3b96ef4c53c4234af6ab996119bacb007ad7619c02f6406013e0ba22d",
+      "desc": "无语，一时不知道说什么",
+      "localNote": "无语，一时不知道说什么",
+      "tags": [
+        "无语"
+      ],
+      "usage": "遇到离谱的话、尴尬的操作或不想吐槽的事时，表达无语。",
+      "intents": [
+        "无语"
+      ],
+      "tones": [
+        "中性",
+        "自嘲"
+      ]
+    },
+    {
+      "id": "C014",
+      "sha256": "5f07d1b05930511b3bbde4c595836804057400aaa668275d173bb81896ee7a80",
+      "desc": "闭眼听音乐",
+      "localNote": "闭眼听音乐",
+      "tags": [
+        "放松"
+      ],
+      "usage": "休闲、享受当下或忙完想放松时，回应轻松的话题。",
+      "intents": [
+        "放松"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C015",
+      "sha256": "e99930154cee7d4380fb28ab479df784784785ad606754b53a157e637a597141",
+      "desc": "转身往远处走",
+      "localNote": "转身往远处走",
+      "tags": [
+        "离开"
+      ],
+      "usage": "准备暂时离开聊天、去忙别的事情，或开玩笑地表示“我先溜了”。",
+      "intents": [
+        "离开"
+      ],
+      "tones": [
+        "中性",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C016",
+      "sha256": "018fd7581ec70c98261a6f065e837f5fd508223eff587c1a69600f8b870a03ca",
+      "desc": "偷偷看一眼，又把脸藏起来",
+      "localNote": "偷偷看一眼，又把脸藏起来",
+      "tags": [
+        "害羞",
+        "偷看"
+      ],
+      "usage": "有点害羞、想关注对方又不好意思直视时，悄悄露个面。",
+      "intents": [
+        "害羞",
+        "围观"
+      ],
+      "tones": [
+        "温柔",
+        "中性",
+        "调皮"
+      ]
+    },
+    {
+      "id": "C017",
+      "sha256": "40db1aefb5c93dc6ed0c80b9fcde5ccd29194408bed49f2d9ae638e50db943fd",
+      "desc": "来了，加入聊天",
+      "localNote": "来了，加入聊天",
+      "tags": [
+        "到场"
+      ],
+      "usage": "回应呼唤、加入聊天或答应过来时，表示“来咯／我到了”。",
+      "intents": [
+        "问候"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C018",
+      "sha256": "1a326df879315be808704b01d9109cbb8a92e9e97422585366eed63fda0b3a75",
+      "desc": "乖乖的，温顺配合",
+      "localNote": "乖乖的，温顺配合",
+      "tags": [
+        "乖巧"
+      ],
+      "usage": "温顺地答应、表示会配合，或在亲近的聊天里乖乖等候。",
+      "intents": [
+        "陪伴"
+      ],
+      "tones": [
+        "温柔"
+      ]
+    },
+    {
+      "id": "C019",
+      "sha256": "38614f34ef68e67e0a614a2fd83e3d06c676bdea6c675860a9e7a843037e5161",
+      "desc": "犯错后的心虚和不好意思",
+      "localNote": "犯错后的心虚和不好意思",
+      "tags": [
+        "认错"
+      ],
+      "usage": "意识到自己弄错或做了小糗事时，表示心虚、认错或不好意思。",
+      "intents": [
+        "求助"
+      ],
+      "tones": [
+        "温柔"
+      ]
+    },
+    {
+      "id": "C020",
+      "sha256": "6087f32f5eb59111eaa79c88378cb777f4f998a50e548ca905fed6c6820a4c7d",
+      "desc": "看着对方，询问“怎么了”",
+      "localNote": "看着对方，询问“怎么了”",
+      "tags": [
+        "疑惑",
+        "关注"
+      ],
+      "usage": "没听懂、突然被叫到或发现情况不对时，询问“怎么了”。",
+      "intents": [
+        "疑惑"
+      ],
+      "tones": [
+        "中性"
+      ]
+    },
+    {
+      "id": "C021",
+      "sha256": "e1464767f48b12bf203e1c37bf64ad0bf27da4b1ad110cb576e9496a3a258a41",
+      "desc": "惊讶，没想到会这样",
+      "localNote": "惊讶，没想到会这样",
+      "tags": [
+        "惊讶"
+      ],
+      "usage": "听到意外消息、看到出乎预料的结果时，表示“哇／真的假的”。",
+      "intents": [
+        "惊讶"
+      ],
+      "tones": [
+        "惊讶"
+      ]
+    },
+    {
+      "id": "C022",
+      "sha256": "01fac80af435c0b93b3e1c1fa48cb7b2945ae41611dd9b99a557152a7343be9e",
+      "desc": "坐在车旁微笑",
+      "localNote": "坐在车旁微笑",
+      "tags": [
+        "开心"
+      ],
+      "usage": "遇到开心的事、收到好消息或回应让自己高兴的话。",
+      "intents": [
+        "开心"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C023",
+      "sha256": "447bd1a1094edd0ea686c667d3afd8c2704215e2099460300e76c9e2a61d5311",
+      "desc": "哭，表达难过和委屈",
+      "localNote": "哭，表达难过和委屈",
+      "tags": [
+        "哭泣",
+        "难过"
+      ],
+      "usage": "伤心、委屈或想哭时，表达自己的情绪。",
+      "intents": [
+        "难过",
+        "委屈"
+      ],
+      "tones": [
+        "低落",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C024",
+      "sha256": "fc0572aec2bd6354d6a403629738835eed2a882ee22ab18885653c59f9a7118c",
+      "desc": "躺着吃零食，悠闲地休息",
+      "localNote": "躺着吃零食，悠闲地休息",
+      "tags": [
+        "休闲"
+      ],
+      "usage": "躺着吃零食、休闲放松或聊到宅着的日常时，分享自己的悠闲状态。",
+      "intents": [
+        "放松"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C025",
+      "sha256": "19baa893f08cf00444bea31e11ba0c5b37886316da29037419faf06094c4cbaa",
+      "desc": "来咯，回应呼唤或加入聊天",
+      "localNote": "来咯，回应呼唤或加入聊天",
+      "tags": [
+        "到场"
+      ],
+      "usage": "回应呼唤、加入聊天或答应过来时，表示“来咯／我到了”。",
+      "intents": [
+        "问候"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C026",
+      "sha256": "deeb8452cab931f05c92f3162b514af2b8f4e32f78c429105b74caa74472580d",
+      "desc": "乖乖的，温顺配合",
+      "localNote": "乖乖的，温顺配合",
+      "tags": [
+        "乖巧"
+      ],
+      "usage": "温顺地答应、表示会配合，或在亲近的聊天里乖乖等候。",
+      "intents": [
+        "陪伴"
+      ],
+      "tones": [
+        "温柔"
+      ]
+    },
+    {
+      "id": "C027",
+      "sha256": "7b289f4f93cc991af2455664738195f7fd0e707a65b0c592c3974b4a6a78aff9",
+      "desc": "运动，活动身体",
+      "localNote": "运动，活动身体",
+      "tags": [
+        "运动"
+      ],
+      "usage": "表示正在锻炼、准备运动，或回应运动和活动身体的话题。",
+      "intents": [
+        "运动"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C028",
+      "sha256": "ad49b3a461bab24abcae55ddfc1f325d5e6e36d87ab6a855b5fad7942519c74a",
+      "desc": "运动，活动身体",
+      "localNote": "运动，活动身体",
+      "tags": [
+        "运动"
+      ],
+      "usage": "表示正在锻炼、准备运动，或回应运动和活动身体的话题。",
+      "intents": [
+        "运动"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C029",
+      "sha256": "08241cf390282f1e67c72e983b59932021d03c96873a38606e8419111f597bf7",
+      "desc": "破门而入，热闹地说“来咯”",
+      "localNote": "破门而入，热闹地说“来咯”",
+      "tags": [
+        "到场"
+      ],
+      "usage": "回应呼唤、加入聊天或答应过来时，表示“来咯／我到了”。",
+      "intents": [
+        "问候"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C030",
+      "sha256": "ab28cea1daedaf666abd8b2f4d654de99cea7b606d2fe575a6e6152bc48172fe",
+      "desc": "摔倒，显得有点狼狈",
+      "localNote": "摔倒，显得有点狼狈",
+      "tags": [
+        "翻车"
+      ],
+      "usage": "自己出糗、事情没做好或小计划失败时，用摔倒自嘲“翻车了”。",
+      "intents": [
+        "无奈"
+      ],
+      "tones": [
+        "自嘲",
+        "低落"
+      ]
+    },
+    {
+      "id": "C031",
+      "sha256": "203b91f9dc54d82b488437264c67c6393b89098990443bf23968ffff2d20f310",
+      "desc": "摔倒，显得有点狼狈",
+      "localNote": "摔倒，显得有点狼狈",
+      "tags": [
+        "翻车"
+      ],
+      "usage": "自己出糗、事情没做好或小计划失败时，用摔倒自嘲“翻车了”。",
+      "intents": [
+        "无奈"
+      ],
+      "tones": [
+        "自嘲",
+        "低落"
+      ]
+    },
+    {
+      "id": "C032",
+      "sha256": "b4bb51eb0b43a5a8d53e257564c2de85fb834cb48cb2efccf0cb88948b3876c0",
+      "desc": "抬头歪头，像在问“我吗”",
+      "localNote": "抬头歪头，像在问“我吗”",
+      "tags": [
+        "确认对象",
+        "疑惑"
+      ],
+      "usage": "被点名或不确定对方是不是在说自己时，询问“我吗”。",
+      "intents": [
+        "疑惑"
+      ],
+      "tones": [
+        "中性"
+      ]
+    },
+    {
+      "id": "C033",
+      "sha256": "8fc8f3228028dddf562877e6f7b11466b6fc88c306d1ca1dbe060774f630df08",
+      "desc": "像在问“是吗”，带着疑惑思考",
+      "localNote": "像在问“是吗”，带着疑惑思考",
+      "tags": [
+        "疑惑",
+        "思考"
+      ],
+      "usage": "听到不确定的说法、需要确认或还在琢磨时，回应“是吗”。",
+      "intents": [
+        "疑惑",
+        "思考"
+      ],
+      "tones": [
+        "中性"
+      ]
+    },
+    {
+      "id": "C034",
+      "sha256": "75f895966644f8285b3f1681618f60fb77555e836739b31214b87656b7dfa6fc",
+      "desc": "嘿嘿笑着搓手手",
+      "localNote": "嘿嘿笑着搓手手",
+      "tags": [
+        "期待"
+      ],
+      "usage": "期待有趣的事、跃跃欲试或想讨一点好处时，嘿嘿笑着表示“我准备好了”。",
+      "intents": [
+        "期待"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C035",
+      "sha256": "477bf6c6249f0e6d60ae7fcd6f0e71ad3a08374b1baceda7e81bc67ad8da819c",
+      "desc": "从花坛旁探头",
+      "localNote": "从花坛旁探头",
+      "tags": [
+        "围观",
+        "调皮"
+      ],
+      "usage": "想听后续、凑热闹或安静关注聊天时，表示“我来看看”。",
+      "intents": [
+        "围观"
+      ],
+      "tones": [
+        "中性",
+        "调皮"
+      ]
+    },
+    {
+      "id": "C036",
+      "sha256": "03b4617cac0ca307ae3ad703caf00115bb6235993b4a4d0953df1bf66260bc6f",
+      "desc": "哼哼地看着对方",
+      "localNote": "哼哼地看着对方",
+      "tags": [
+        "不满",
+        "关注"
+      ],
+      "usage": "被逗到或有小意见时，用“哼”表达轻微不满和小脾气。",
+      "intents": [
+        "抗议"
+      ],
+      "tones": [
+        "调皮"
+      ]
+    },
+    {
+      "id": "C037",
+      "sha256": "898721a4af81e8aa075d4f00fbb67fee60e074ce85cd0763ec85678830f2836b",
+      "desc": "开心地发出“哇”的反应",
+      "localNote": "开心地发出“哇”的反应",
+      "tags": [
+        "开心",
+        "惊讶"
+      ],
+      "usage": "遇到开心的事、收到好消息或回应让自己高兴的话。",
+      "intents": [
+        "开心"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C038",
+      "sha256": "16b6f749d40715def8c4ad0cefb7a09359041d4b43c67a92b0d28909923514cb",
+      "desc": "想起来却起不来",
+      "localNote": "想起来却起不来",
+      "tags": [
+        "疲惫"
+      ],
+      "usage": "忙累了、没力气继续或想躺一会儿时，表达疲惫。",
+      "intents": [
+        "疲惫"
+      ],
+      "tones": [
+        "疲惫"
+      ]
+    },
+    {
+      "id": "C039",
+      "sha256": "a3fe6eb2fb07764498519b76384e356ecf1e1b0b89090929a5a2204ee2f95ce9",
+      "desc": "骄傲得意，想炫耀一下",
+      "localNote": "骄傲得意，想炫耀一下",
+      "tags": [
+        "得意"
+      ],
+      "usage": "完成一件事、受到夸奖或想轻轻炫耀时，表达自豪和得意。",
+      "intents": [
+        "得意"
+      ],
+      "tones": [
+        "调皮",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C040",
+      "sha256": "9d8e354492ce6c5d338818649ae04bb0eb9e21a4aa0762b3fa3cf92fff15e691",
+      "desc": "骄傲得意，想炫耀一下",
+      "localNote": "骄傲得意，想炫耀一下",
+      "tags": [
+        "得意",
+        "调皮"
+      ],
+      "usage": "完成一件事、受到夸奖或想轻轻炫耀时，表达自豪和得意。",
+      "intents": [
+        "得意"
+      ],
+      "tones": [
+        "调皮",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C041",
+      "sha256": "54db2a23e917529a66ce308485dff6998f2fb9391f0165294d7257c16e208fa7",
+      "desc": "从沙发上滚下来",
+      "localNote": "从沙发上滚下来",
+      "tags": [
+        "疲惫"
+      ],
+      "usage": "忙累了、没力气继续或想躺一会儿时，表达疲惫。",
+      "intents": [
+        "疲惫"
+      ],
+      "tones": [
+        "疲惫"
+      ]
+    },
+    {
+      "id": "C042",
+      "sha256": "9201325596d5fa56bcc520bfb74fd7f1701aef7caef9fbdd0cffd5b489da6d2e",
+      "desc": "疲惫，没什么力气",
+      "localNote": "疲惫，没什么力气",
+      "tags": [
+        "疲惫"
+      ],
+      "usage": "忙累了、没力气继续或想躺一会儿时，表达疲惫。",
+      "intents": [
+        "疲惫"
+      ],
+      "tones": [
+        "疲惫"
+      ]
+    },
+    {
+      "id": "C043",
+      "sha256": "cfc947658e42b2ccd15c463ec4326e38ee7e1e7b998f7b3a055a7b0be0c60886",
+      "desc": "卖萌，软软地求关注",
+      "localNote": "卖萌，软软地求关注",
+      "tags": [
+        "撒娇"
+      ],
+      "usage": "在亲近、轻松的交流里卖萌，软化语气或求一点关注。",
+      "intents": [
+        "求助"
+      ],
+      "tones": [
+        "温柔"
+      ]
+    },
+    {
+      "id": "C044",
+      "sha256": "fb44f6fc1bb2ee2385b9265cd9b2ef89b14dd5ced43eaa606e24bfe586eae465",
+      "desc": "来咯，回应呼唤或加入聊天",
+      "localNote": "来咯，回应呼唤或加入聊天",
+      "tags": [
+        "到场"
+      ],
+      "usage": "回应呼唤、加入聊天或答应过来时，表示“来咯／我到了”。",
+      "intents": [
+        "问候"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C045",
+      "sha256": "ca117f88422fefe8e2e26b6a083d2e7960f0bd3b7602e1824def3578b5d3581d",
+      "desc": "生气，明显不高兴",
+      "localNote": "生气，明显不高兴",
+      "tags": [
+        "生气"
+      ],
+      "usage": "对某件事明显不满、恼火或想抗议时，表达生气。",
+      "intents": [
+        "生气"
+      ],
+      "tones": [
+        "生气"
+      ]
+    },
+    {
+      "id": "C046",
+      "sha256": "aec06d28df4564f723b8c06697c0ef7b55f32b2e6e594984cdd4168d1de75eef",
+      "desc": "想哭，表达难过",
+      "localNote": "想哭，表达难过",
+      "tags": [
+        "难过"
+      ],
+      "usage": "觉得伤心、委屈或想哭时，表达自己的难过。",
+      "intents": [
+        "难过"
+      ],
+      "tones": [
+        "低落"
+      ]
+    },
+    {
+      "id": "C047",
+      "sha256": "bfe2daa2e1fc663825600d78c8ac06bd579d98a7b714a10baedd6928e7ab260e",
+      "desc": "无辜，像在说“不是我”",
+      "localNote": "无辜，像在说“不是我”",
+      "tags": [
+        "无辜"
+      ],
+      "usage": "被误会、被调侃或想表示“不是我”时，摆出无辜的态度。",
+      "intents": [
+        "委屈"
+      ],
+      "tones": [
+        "低落",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C048",
+      "sha256": "2ae8b7d0d0beb2db0fad6bac6bf035421ccfbfc703ab76ff915e119ad415d6f8",
+      "desc": "躺在车中张嘴笑",
+      "localNote": "躺在车中张嘴笑",
+      "tags": [
+        "大笑",
+        "调皮",
+        "玩耍"
+      ],
+      "usage": "被逗笑、遇到好笑的事情或接住对方的笑点。",
+      "intents": [
+        "大笑"
+      ],
+      "tones": [
+        "轻松",
+        "调皮"
+      ]
+    },
+    {
+      "id": "C049",
+      "sha256": "81e73bebc446284ef3f2be3bdbd4319d5baf84e0cfe83d7fb45afee9eee34d0d",
+      "desc": "调皮中带着一点自豪和得意",
+      "localNote": "调皮中带着一点自豪和得意",
+      "tags": [
+        "调皮",
+        "自豪"
+      ],
+      "usage": "做了件自以为不错的小事、接住夸奖或想俏皮地炫耀一下时使用。",
+      "intents": [
+        "调皮",
+        "得意"
+      ],
+      "tones": [
+        "调皮",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C050",
+      "sha256": "5c3381b6b01ecf4f87179c65fc551cad2798fa6476fa2faece99ae0692eef647",
+      "desc": "困了，想睡觉",
+      "localNote": "困了，想睡觉",
+      "tags": [
+        "困倦"
+      ],
+      "usage": "想睡、犯困或撑不住精神时，表示“我困了”。",
+      "intents": [
+        "困倦"
+      ],
+      "tones": [
+        "疲惫"
+      ]
+    },
+    {
+      "id": "C051",
+      "sha256": "732ad4e993d78c7cefa8095f86bcb3f2b3b7918ff8734cb58fe1251edfbc7a0a",
+      "desc": "玩耍时轻松路过",
+      "localNote": "玩耍时轻松路过",
+      "tags": [
+        "路过",
+        "玩耍",
+        "调皮"
+      ],
+      "usage": "短暂冒个泡、随意加入一下话题，或表示“路过看看”。",
+      "intents": [
+        "问候"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C052",
+      "sha256": "871ebf09db5c5bd816f668cb926cfd75cf8435e2103bb8ea3727af0b765b6f42",
+      "desc": "上床，准备睡觉",
+      "localNote": "上床，准备睡觉",
+      "tags": [
+        "睡觉"
+      ],
+      "usage": "准备上床、已经躺下或要结束聊天睡觉时，表示去睡了。",
+      "intents": [
+        "睡觉"
+      ],
+      "tones": [
+        "温柔",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C053",
+      "sha256": "c00ebd38976068bda286b617f9234c450371de6180a300cc6e2f0c422494b000",
+      "desc": "像被逼到墙角，惊讶又害怕地后退",
+      "localNote": "像被逼到墙角，惊讶又害怕地后退",
+      "tags": [
+        "惊讶",
+        "害怕",
+        "退缩"
+      ],
+      "usage": "突然受到惊吓、觉得有压力或想夸张地表示“别过来／我有点怕”时使用。",
+      "intents": [
+        "害怕",
+        "惊讶"
+      ],
+      "tones": [
+        "低落",
+        "惊讶"
+      ]
+    },
+    {
+      "id": "C054",
+      "sha256": "44af68d4ed77276e07b03e4a346f03f61c4c8c80d4977df79ef9f4174c50efaa",
+      "desc": "脸逐渐变红",
+      "localNote": "脸逐渐变红",
+      "tags": [
+        "生气"
+      ],
+      "usage": "对某件事明显不满、恼火或想抗议时，表达生气。",
+      "intents": [
+        "生气"
+      ],
+      "tones": [
+        "生气"
+      ]
+    },
+    {
+      "id": "C055",
+      "sha256": "268c20313c64763c83ab324d8048a227d24c9fc5077e4e14bf4a91902f5f5de3",
+      "desc": "正在吃东西",
+      "localNote": "正在吃东西",
+      "tags": [
+        "吃饭"
+      ],
+      "usage": "表示正在吃饭、要开吃或暂时去吃东西。",
+      "intents": [
+        "吃饭"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C056",
+      "sha256": "6df82e0bc9eba3a4b71e7a3c44729484116a5c8b254565f782178a1f6c8055ca",
+      "desc": "吹着风傻笑",
+      "localNote": "吹着风傻笑",
+      "tags": [
+        "憨笑"
+      ],
+      "usage": "自己忍不住傻乐，或想用憨憨的笑回应轻松的话题。",
+      "intents": [
+        "开心"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C057",
+      "sha256": "13a8f14cbb255341cc6efda2e28749398540a052cf42fcb046917802bdeef007",
+      "desc": "桌边闭眼趴下",
+      "localNote": "桌边闭眼趴下",
+      "tags": [
+        "困倦",
+        "疲惫"
+      ],
+      "usage": "想睡、犯困或撑不住精神时，表示“我困了”。",
+      "intents": [
+        "困倦"
+      ],
+      "tones": [
+        "疲惫"
+      ]
+    },
+    {
+      "id": "C058",
+      "sha256": "054137651273bfcf69460267f9a72dac5f442efd2f3cae32c070dc6d26701021",
+      "desc": "来咯，回应呼唤或加入聊天",
+      "localNote": "来咯，回应呼唤或加入聊天",
+      "tags": [
+        "到场"
+      ],
+      "usage": "回应呼唤、加入聊天或答应过来时，表示“来咯／我到了”。",
+      "intents": [
+        "问候"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C059",
+      "sha256": "4634bc2eefe5a59faa14e69ce74f0d888d723124fef79aa5cf22ecedd7d21578",
+      "desc": "从门旁探头，像在问“叫我吗”",
+      "localNote": "从门旁探头，像在问“叫我吗”",
+      "tags": [
+        "回应呼唤",
+        "围观",
+        "调皮"
+      ],
+      "usage": "被叫名字、被拍一拍或有人找自己时，回应“叫我吗／我在”。",
+      "intents": [
+        "问候"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C060",
+      "sha256": "37025ad6c31e093b73f0c6647e49a37eb430c83955fea889362af03e3ab4bf7f",
+      "desc": "生气地摔东西",
+      "localNote": "生气地摔东西",
+      "tags": [
+        "生气"
+      ],
+      "usage": "对某件事明显不满、恼火或想抗议时，表达生气。",
+      "intents": [
+        "生气"
+      ],
+      "tones": [
+        "生气"
+      ]
+    },
+    {
+      "id": "C061",
+      "sha256": "79217e6bd7e317160d4e575ec3160655df69b65f0531e76e1685c22b64f6c36c",
+      "desc": "悠闲，喝茶",
+      "localNote": "悠闲，喝茶",
+      "tags": [
+        "放松"
+      ],
+      "usage": "休闲、享受当下或忙完想放松时，回应轻松的话题。",
+      "intents": [
+        "放松"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C062",
+      "sha256": "fcbc46fdd7658e2030b9a8e93ba8c79fc84d0cb9b8fb34ba820d4a26f1aafe30",
+      "desc": "生气，明显不高兴",
+      "localNote": "生气，明显不高兴",
+      "tags": [
+        "生气"
+      ],
+      "usage": "对某件事明显不满、恼火或想抗议时，表达生气。",
+      "intents": [
+        "生气"
+      ],
+      "tones": [
+        "生气"
+      ]
+    },
+    {
+      "id": "C063",
+      "sha256": "3b4ebe60c647300c66f1821d54909151cfd58794d1a545f414becf79bb121710",
+      "desc": "求抱抱",
+      "localNote": "求抱抱",
+      "tags": [
+        "求抱抱"
+      ],
+      "usage": "想得到安慰、亲近或回应拥抱时，表达“抱抱我”。",
+      "intents": [
+        "求助"
+      ],
+      "tones": [
+        "温柔"
+      ]
+    },
+    {
+      "id": "C064",
+      "sha256": "cb4d795cb088f40e70c21112a9e76caf0b2580a78733f015163759dd9d69df58",
+      "desc": "没有得到回应，随后失落",
+      "localNote": "没有得到回应，随后失落",
+      "tags": [
+        "失落"
+      ],
+      "usage": "期待的回应没等到、被冷落或互动落空时，表达失落。",
+      "intents": [
+        "难过"
+      ],
+      "tones": [
+        "低落"
+      ]
+    },
+    {
+      "id": "C065",
+      "sha256": "61c926ed5833b1d4333f0533bd4af901009257a551e83a2482bb9ded1fb499bb",
+      "desc": "亲亲，表达亲近",
+      "localNote": "亲亲，表达亲近",
+      "tags": [
+        "亲近"
+      ],
+      "usage": "与已经有亲近互动的人表达喜欢，回应亲亲或亲昵的玩笑。",
+      "intents": [
+        "陪伴"
+      ],
+      "tones": [
+        "温柔"
+      ]
+    },
+    {
+      "id": "C066",
+      "sha256": "fbd8ff2f0b7fe73f5f21da681845926954050bebc8acff13c07bcb3f83aba119",
+      "desc": "来咯，带着抱抱靠近",
+      "localNote": "来咯，带着抱抱靠近",
+      "tags": [
+        "拥抱",
+        "到场"
+      ],
+      "usage": "回应呼唤或欢迎、想亲近对方时，表示“来咯，抱抱”。",
+      "intents": [
+        "陪伴"
+      ],
+      "tones": [
+        "温柔"
+      ]
+    },
+    {
+      "id": "C067",
+      "sha256": "47a12e4fd4ba35fba93ba472eecf81cc49ee967149134240efd4b15c45001c4c",
+      "desc": "来咯，回应呼唤或加入聊天",
+      "localNote": "来咯，回应呼唤或加入聊天",
+      "tags": [
+        "到场"
+      ],
+      "usage": "回应呼唤、加入聊天或答应过来时，表示“来咯／我到了”。",
+      "intents": [
+        "问候"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C068",
+      "sha256": "2833a56f5d68a4347cc79a7750b3cebff85d398d5db23c6ba66e34564ff09a3c",
+      "desc": "开心地跳舞",
+      "localNote": "开心地跳舞",
+      "tags": [
+        "开心",
+        "玩耍"
+      ],
+      "usage": "心情很好、听到喜欢的音乐或想活跃气氛时，用跳舞表达开心。",
+      "intents": [
+        "开心",
+        "玩耍"
+      ],
+      "tones": [
+        "轻松",
+        "调皮"
+      ]
+    },
+    {
+      "id": "C069",
+      "sha256": "c7f8f31d0a7dad3ad9b795f8f7dbc1c58f9c654a9b36273c01b404f6e4153aab",
+      "desc": "生气，明显不高兴",
+      "localNote": "生气，明显不高兴",
+      "tags": [
+        "生气"
+      ],
+      "usage": "对某件事明显不满、恼火或想抗议时，表达生气。",
+      "intents": [
+        "生气"
+      ],
+      "tones": [
+        "生气"
+      ]
+    },
+    {
+      "id": "C070",
+      "sha256": "746f48d056f6ccf4f0f1fdd613df05b163a5ea79ce1c9afc087688658bbbde5e",
+      "desc": "犯错后委屈地想得到谅解",
+      "localNote": "犯错后委屈地想得到谅解",
+      "tags": [
+        "认错",
+        "委屈"
+      ],
+      "usage": "意识到自己弄错或做了小糗事时，表示心虚、认错或不好意思。",
+      "intents": [
+        "求助"
+      ],
+      "tones": [
+        "温柔"
+      ]
+    },
+    {
+      "id": "C071",
+      "sha256": "1bc99e056254273457d9229d42b8f00590a29d6864ded53d9fb0f15e1ebc0e9f",
+      "desc": "开心地跳舞",
+      "localNote": "开心地跳舞",
+      "tags": [
+        "开心",
+        "玩耍"
+      ],
+      "usage": "心情很好、听到喜欢的音乐或想活跃气氛时，用跳舞表达开心。",
+      "intents": [
+        "开心",
+        "玩耍"
+      ],
+      "tones": [
+        "轻松",
+        "调皮"
+      ]
+    },
+    {
+      "id": "C072",
+      "sha256": "c4d3601e45c3327331bcf336883c9946d958084f3fc9b411d9c0e69da9dbd592",
+      "desc": "转身跑开",
+      "localNote": "转身跑开",
+      "tags": [
+        "离开"
+      ],
+      "usage": "准备暂时离开聊天、去忙别的事情，或开玩笑地表示“我先溜了”。",
+      "intents": [
+        "离开"
+      ],
+      "tones": [
+        "中性",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C073",
+      "sha256": "c5e68365cf8766478b1b50d93b8b55129f5b0d997213cabe7cca106063a9ada1",
+      "desc": "从门边跑走",
+      "localNote": "从门边跑走",
+      "tags": [
+        "离开"
+      ],
+      "usage": "准备暂时离开聊天、去忙别的事情，或开玩笑地表示“我先溜了”。",
+      "intents": [
+        "离开"
+      ],
+      "tones": [
+        "中性",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C074",
+      "sha256": "672a74e21d479fbe72f4e982ded5dcc1d6a4a1dd7695e292f40bb4b644170c82",
+      "desc": "抱着西瓜吃瓜、看热闹",
+      "localNote": "抱着西瓜吃瓜、看热闹",
+      "tags": [
+        "围观"
+      ],
+      "usage": "想听后续、凑热闹或安静关注聊天时，表示“我来看看”。",
+      "intents": [
+        "围观"
+      ],
+      "tones": [
+        "中性",
+        "调皮"
+      ]
+    },
+    {
+      "id": "C075",
+      "sha256": "1ef89d873bc2e8fe3c459cba7b340de95882b5b4365476a39ed017896a8f715a",
+      "desc": "抱着半块西瓜",
+      "localNote": "抱着半块西瓜",
+      "tags": [
+        "吃饭"
+      ],
+      "usage": "表示正在吃饭、要开吃或暂时去吃东西。",
+      "intents": [
+        "吃饭"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C076",
+      "sha256": "2e60ea7cfde070e8e540b3b3e9cee7fabfce136c5263679b0cb00c1c659dd82f",
+      "desc": "歪头站着",
+      "localNote": "歪头站着",
+      "tags": [
+        "疑惑"
+      ],
+      "usage": "没听懂、突然被叫到或发现情况不对时，询问“怎么了”。",
+      "intents": [
+        "疑惑"
+      ],
+      "tones": [
+        "中性"
+      ]
+    },
+    {
+      "id": "C077",
+      "sha256": "a6767eea2b4ac0d912e293a9a70db2c4da2a8907fc4225fc14491cb9d1d35b00",
+      "desc": "前来报到",
+      "localNote": "前来报到",
+      "tags": [
+        "到场"
+      ],
+      "usage": "回应呼唤、加入聊天或答应过来时，表示“来咯／我到了”。",
+      "intents": [
+        "问候"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C078",
+      "sha256": "b7f4222454cdcd317a8eedc4377d07382c9cfde9d1568781a98a5c433a430685",
+      "desc": "突然冒出来吓你一下",
+      "localNote": "突然冒出来吓你一下",
+      "tags": [
+        "吓唬"
+      ],
+      "usage": "熟人之间突然冒出来、开玩笑吓一下对方，制造一点惊喜。",
+      "intents": [
+        "调皮"
+      ],
+      "tones": [
+        "调皮",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C079",
+      "sha256": "6a81a277b7a08d192dbcd10e86292832f0bfab8bb01d3929c8e08ddd4224b0a3",
+      "desc": "摇头",
+      "localNote": "摇头",
+      "tags": [
+        "拒绝"
+      ],
+      "usage": "不赞同、没这个意思或不想接受提议时，轻轻摇头否认。",
+      "intents": [
+        "拒绝"
+      ],
+      "tones": [
+        "中性"
+      ]
+    },
+    {
+      "id": "C080",
+      "sha256": "ba93d09ff23f477173ae52855615aee417445bafb463abfde4060a0b864b93ab",
+      "desc": "挠屁股，随意的小动作",
+      "localNote": "挠屁股，随意的小动作",
+      "tags": [
+        "放松"
+      ],
+      "usage": "熟人闲聊时用随意的小动作冒泡，表达放松、没什么特别的事。",
+      "intents": [
+        "放松"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C081",
+      "sha256": "6c9db2a3a7fc885b7cc29a5a8d2d36d4262c9cd08957ab04ddd06c5ceae28a98",
+      "desc": "在跑步机上锻炼",
+      "localNote": "在跑步机上锻炼",
+      "tags": [
+        "运动"
+      ],
+      "usage": "表示正在锻炼、准备运动，或回应运动和活动身体的话题。",
+      "intents": [
+        "运动"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C082",
+      "sha256": "73b5848510168a9ec497ce50588fdfb2ee0bac3d9472a0952a774713059017da",
+      "desc": "看书学习，认真记录",
+      "localNote": "看书学习，认真记录",
+      "tags": [
+        "学习"
+      ],
+      "usage": "正在看书、学习或想认真记下对方说的话时使用。",
+      "intents": [
+        "思考"
+      ],
+      "tones": [
+        "中性"
+      ]
+    },
+    {
+      "id": "C083",
+      "sha256": "2c762095d6309b69ea0bfdfaaecddee17b0065120690d780b28249979975a5e3",
+      "desc": "戴帽子半闭眼",
+      "localNote": "戴帽子半闭眼",
+      "tags": [
+        "困倦",
+        "疲惫"
+      ],
+      "usage": "想睡、犯困或撑不住精神时，表示“我困了”。",
+      "intents": [
+        "困倦"
+      ],
+      "tones": [
+        "疲惫"
+      ]
+    },
+    {
+      "id": "C084",
+      "sha256": "ce3c3c239d75868ed1c335efe57344fd3cb07974224bc4a8e0099c5b52c6b33f",
+      "desc": "我好惨，有点倒霉",
+      "localNote": "我好惨，有点倒霉",
+      "tags": [
+        "自嘲"
+      ],
+      "usage": "自己有点倒霉、狼狈或事情不顺时，用“我好惨”自嘲。",
+      "intents": [
+        "无奈"
+      ],
+      "tones": [
+        "自嘲",
+        "低落"
+      ]
+    },
+    {
+      "id": "C085",
+      "sha256": "bb137e84dfde6e8c26f838ba51c7ea93a507273773a8c5190f719e88b1cd900c",
+      "desc": "忙着处理事情",
+      "localNote": "忙着处理事情",
+      "tags": [
+        "忙碌"
+      ],
+      "usage": "正在忙、要处理事情或需要稍后回复时，说明当前状态。",
+      "intents": [
+        "离开"
+      ],
+      "tones": [
+        "中性",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C086",
+      "sha256": "dd5c96cc97a5c6e46d56cb2e079d8282408139b47858754c4ea337dc8508eb05",
+      "desc": "穿睡衣打哈欠",
+      "localNote": "穿睡衣打哈欠",
+      "tags": [
+        "疲惫"
+      ],
+      "usage": "忙累了、没力气继续或想躺一会儿时，表达疲惫。",
+      "intents": [
+        "疲惫"
+      ],
+      "tones": [
+        "疲惫"
+      ]
+    },
+    {
+      "id": "C087",
+      "sha256": "70d8a9d02e1ea6db31be70b503d65f4f13000477caea7923fb837f717f895d66",
+      "desc": "傻乐",
+      "localNote": "傻乐",
+      "tags": [
+        "憨笑"
+      ],
+      "usage": "自己忍不住傻乐，或想用憨憨的笑回应轻松的话题。",
+      "intents": [
+        "开心"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C088",
+      "sha256": "619fbc5cef536d86c61d3ede1facb1bd62af4108ffcc003a4c5537e15d9f65be",
+      "desc": "上班、工作中",
+      "localNote": "上班、工作中",
+      "tags": [
+        "工作"
+      ],
+      "usage": "要去上班、正在工作或需要先处理手头任务时使用。",
+      "intents": [
+        "离开"
+      ],
+      "tones": [
+        "中性",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C089",
+      "sha256": "b5da7ef1dd98551b17129a311ebdb555cd14aec65147996f87483dffd6e98dfc",
+      "desc": "指着对方走来，质疑“你在干什么”",
+      "localNote": "指着对方走来，质疑“你在干什么”",
+      "tags": [
+        "质疑"
+      ],
+      "usage": "觉得对方的说法或操作有疑点时，追问“你在干什么／怎么回事”。",
+      "intents": [
+        "疑惑"
+      ],
+      "tones": [
+        "中性"
+      ]
+    },
+    {
+      "id": "C090",
+      "sha256": "9dbcc72bac07af1976861dd70d9a604c4edaedc370c2cb3c004f0a21d69a49f1",
+      "desc": "玩耍，悠闲",
+      "localNote": "玩耍，悠闲",
+      "tags": [
+        "玩耍",
+        "放松"
+      ],
+      "usage": "正在玩、准备去玩，或回应轻松活跃的玩笑和邀请。",
+      "intents": [
+        "玩耍"
+      ],
+      "tones": [
+        "轻松",
+        "调皮"
+      ]
+    },
+    {
+      "id": "C091",
+      "sha256": "6ba93d54f71d819600014271ab402a491426a9cf5714b13527e752617bd9f6a8",
+      "desc": "揍你哦，夸张地打闹",
+      "localNote": "揍你哦，夸张地打闹",
+      "tags": [
+        "打闹"
+      ],
+      "usage": "熟人之间夸张地表示“揍你哦”，接住彼此的打闹玩笑。",
+      "intents": [
+        "调皮"
+      ],
+      "tones": [
+        "调皮",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C092",
+      "sha256": "cc3a4e84650530ae939305034b5692d7439ca7ced95b1fdb5c303a25aa8f8c3d",
+      "desc": "喜欢，表达好感",
+      "localNote": "喜欢，表达好感",
+      "tags": [
+        "喜欢"
+      ],
+      "usage": "看到喜欢的东西、听到合心意的话或想表达好感时使用。",
+      "intents": [
+        "开心"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C093",
+      "sha256": "b905295292bdda6aa7634a00cc47e5d80e1e32f40714ecde95f877e4a40b6eb5",
+      "desc": "哭闹着表达不依和委屈",
+      "localNote": "哭闹着表达不依和委屈",
+      "tags": [
+        "哭闹"
+      ],
+      "usage": "用夸张哭闹表达委屈、不依或不满，适合轻松的撒娇和抱怨。",
+      "intents": [
+        "委屈"
+      ],
+      "tones": [
+        "低落",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C094",
+      "sha256": "0a92ceff80d4cda6cfdf98f4ec503ac573b7763658e30039fd15bb5293bc2458",
+      "desc": "哭闹着表达不依和委屈",
+      "localNote": "哭闹着表达不依和委屈",
+      "tags": [
+        "哭闹"
+      ],
+      "usage": "用夸张哭闹表达委屈、不依或不满，适合轻松的撒娇和抱怨。",
+      "intents": [
+        "委屈"
+      ],
+      "tones": [
+        "低落",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C095",
+      "sha256": "4538e4d65101de0c614eb930b0ee194e5900e93205f11fe303ae41fd99edd963",
+      "desc": "哭闹着表达不依和委屈",
+      "localNote": "哭闹着表达不依和委屈",
+      "tags": [
+        "哭闹"
+      ],
+      "usage": "用夸张哭闹表达委屈、不依或不满，适合轻松的撒娇和抱怨。",
+      "intents": [
+        "委屈"
+      ],
+      "tones": [
+        "低落",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C096",
+      "sha256": "4250c872d2efd5ff12d05ae9c899b81d787430ab8187141c8336b7af66a82c02",
+      "desc": "不得了，发出感叹",
+      "localNote": "不得了，发出感叹",
+      "tags": [
+        "惊叹"
+      ],
+      "usage": "遇到很厉害、很夸张或让人意外的事，感叹“不得了”。",
+      "intents": [
+        "惊讶"
+      ],
+      "tones": [
+        "惊讶"
+      ]
+    },
+    {
+      "id": "C097",
+      "sha256": "ea62eec5ccf0af780499f87d3ea2a8b4d4634cd31f6dca647bf79694e74b1780",
+      "desc": "伏倒在地",
+      "localNote": "伏倒在地",
+      "tags": [
+        "疲惫"
+      ],
+      "usage": "忙累了、没力气继续或想躺一会儿时，表达疲惫。",
+      "intents": [
+        "疲惫"
+      ],
+      "tones": [
+        "疲惫"
+      ]
+    },
+    {
+      "id": "C098",
+      "sha256": "4a9a78b3618d749ea998ccbc84ec9cf1eee425efd22f364095b7df9d44c7eebb",
+      "desc": "一手拉眼皮扮可爱的鬼脸，略略略地故意逗你",
+      "localNote": "一手拉眼皮扮可爱的鬼脸，略略略地故意逗你",
+      "tags": [
+        "逗趣",
+        "调皮"
+      ],
+      "usage": "熟人互相打趣时，做可爱的鬼脸逗一下对方。",
+      "intents": [
+        "调皮"
+      ],
+      "tones": [
+        "调皮",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C099",
+      "sha256": "f35ea11c4710ae168e7ee52288bdebccd427431c9339ecce1b39c4c5d18214ac",
+      "desc": "从窗帘后探头",
+      "localNote": "从窗帘后探头",
+      "tags": [
+        "围观",
+        "调皮"
+      ],
+      "usage": "想听后续、凑热闹或安静关注聊天时，表示“我来看看”。",
+      "intents": [
+        "围观"
+      ],
+      "tones": [
+        "中性",
+        "调皮"
+      ]
+    },
+    {
+      "id": "C100",
+      "sha256": "fceb90bd2ffa3480335d45c3c24b4afa8b0a64a3cf42dfca012bbb57be0e6d2f",
+      "desc": "“哈！”地展示强壮和力量",
+      "localNote": "“哈！”地展示强壮和力量",
+      "tags": [
+        "自信"
+      ],
+      "usage": "展示精神、力量或能力时，表达“看我的／我可以”。",
+      "intents": [
+        "得意"
+      ],
+      "tones": [
+        "调皮",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C101",
+      "sha256": "e5171887ebaf581ff193dc69a8d2bbad4c42965707a2284ab67051cc48e6f2c2",
+      "desc": "睡醒",
+      "localNote": "睡醒",
+      "tags": [
+        "睡醒"
+      ],
+      "usage": "刚睡醒、刚起床或重新回来聊天时，说明自己醒了。",
+      "intents": [
+        "问候"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C102",
+      "sha256": "aa2590abb1f535c34a1a356ecf0f5b37577e7cf99905f1ffa0909bd08571298d",
+      "desc": "尴尬地笑一笑",
+      "localNote": "尴尬地笑一笑",
+      "tags": [
+        "尴尬"
+      ],
+      "usage": "没接好话、出了小糗或不知道怎么回应时，用尴尬的笑缓和气氛。",
+      "intents": [
+        "无奈"
+      ],
+      "tones": [
+        "自嘲",
+        "低落"
+      ]
+    },
+    {
+      "id": "C103",
+      "sha256": "3da95a4433f6970e49d9feeb3960697ea228a1e1e6b656ef501bfe2714d618ca",
+      "desc": "疲惫",
+      "localNote": "疲惫",
+      "tags": [
+        "疲惫"
+      ],
+      "usage": "忙累了、没力气继续或想躺一会儿时，表达疲惫。",
+      "intents": [
+        "疲惫"
+      ],
+      "tones": [
+        "疲惫"
+      ]
+    },
+    {
+      "id": "C104",
+      "sha256": "9f9347886d5b6c89ff6e05594e5a70fdbc9b87d2248111d722019b5d2a313653",
+      "desc": "开心地跳舞",
+      "localNote": "开心地跳舞",
+      "tags": [
+        "开心",
+        "玩耍"
+      ],
+      "usage": "心情很好、听到喜欢的音乐或想活跃气氛时，用跳舞表达开心。",
+      "intents": [
+        "开心",
+        "玩耍"
+      ],
+      "tones": [
+        "轻松",
+        "调皮"
+      ]
+    },
+    {
+      "id": "C105",
+      "sha256": "d0d5758042f3ffe934400753162b2fcecae870eb9d9941f437bb6b49b8ff471a",
+      "desc": "坐在桌前，期待开饭",
+      "localNote": "坐在桌前，期待开饭",
+      "tags": [
+        "等饭",
+        "吃饭"
+      ],
+      "usage": "饭还没好、正在等开饭或期待美食时，表达“等着吃”。",
+      "intents": [
+        "吃饭"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C106",
+      "sha256": "72c3e5fd5da4dcbb9d14fe548fc785c001d02eebdca0a5dfdfad5f61ac71cc15",
+      "desc": "坐在餐盘前皱嘴",
+      "localNote": "坐在餐盘前皱嘴",
+      "tags": [
+        "吃饭"
+      ],
+      "usage": "表示正在吃饭、要开吃或暂时去吃东西。",
+      "intents": [
+        "吃饭"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C107",
+      "sha256": "1a7527d055f1ae50a02e9468e19e13968dd59ab05c0a84f9111695ee070fe08f",
+      "desc": "惊讶，没想到会这样",
+      "localNote": "惊讶，没想到会这样",
+      "tags": [
+        "惊讶"
+      ],
+      "usage": "听到意外消息、看到出乎预料的结果时，表示“哇／真的假的”。",
+      "intents": [
+        "惊讶"
+      ],
+      "tones": [
+        "惊讶"
+      ]
+    },
+    {
+      "id": "C108",
+      "sha256": "8f1d85506d9de4d51247130bd22aa828db75c35c678c0db5e5a6ead8608dc893",
+      "desc": "抬手说“yeah”，故作轻松",
+      "localNote": "抬手说“yeah”，故作轻松",
+      "tags": [
+        "故作轻松",
+        "庆祝"
+      ],
+      "usage": "有点勉强或尴尬但想装作没事时，用“耶”撑起轻松的语气。",
+      "intents": [
+        "无奈"
+      ],
+      "tones": [
+        "自嘲",
+        "低落"
+      ]
+    },
+    {
+      "id": "C109",
+      "sha256": "b9345cab5eee93d72503c333a90f097c583eac93d404979285ea06f147c508f7",
+      "desc": "开心地跳舞",
+      "localNote": "开心地跳舞",
+      "tags": [
+        "开心",
+        "玩耍"
+      ],
+      "usage": "心情很好、听到喜欢的音乐或想活跃气氛时，用跳舞表达开心。",
+      "intents": [
+        "开心",
+        "玩耍"
+      ],
+      "tones": [
+        "轻松",
+        "调皮"
+      ]
+    },
+    {
+      "id": "C110",
+      "sha256": "ed8f43c69c5079cbb6e686b99e9bab0b3b9c1081a1ba704c2c4528662af51804",
+      "desc": "生闷气，暂时不想说话",
+      "localNote": "生闷气，暂时不想说话",
+      "tags": [
+        "闷气"
+      ],
+      "usage": "心里不高兴却暂时不想说，或想让对方知道自己有点小情绪。",
+      "intents": [
+        "生气"
+      ],
+      "tones": [
+        "生气"
+      ]
+    },
+    {
+      "id": "C111",
+      "sha256": "40fe9695bb12fdf9ffda6f1b1aa78ce4d74b6658604ebbd5038923f7f93707c3",
+      "desc": "伸手索要，表示“给我”",
+      "localNote": "伸手索要，表示“给我”",
+      "tags": [
+        "索要"
+      ],
+      "usage": "想要对方手里的东西、资源或一份分享时，表达“给我一个／我也要”。",
+      "intents": [
+        "求助"
+      ],
+      "tones": [
+        "温柔"
+      ]
+    },
+    {
+      "id": "C112",
+      "sha256": "de2008251a9a5be065b1d686ae0fb357339231b9c251cc8f8c6f37f4499bc255",
+      "desc": "运动，活动身体",
+      "localNote": "运动，活动身体",
+      "tags": [
+        "运动",
+        "玩耍"
+      ],
+      "usage": "表示正在锻炼、准备运动，或回应运动和活动身体的话题。",
+      "intents": [
+        "运动"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C113",
+      "sha256": "b551135bd7396e9d29ab16abcfaa0f5a11055d9baaf32bd1e25bf2f87819a9fe",
+      "desc": "闭嘴托腮",
+      "localNote": "闭嘴托腮",
+      "tags": [
+        "思考"
+      ],
+      "usage": "需要想一想、拿不定主意或在认真琢磨问题时使用。",
+      "intents": [
+        "思考"
+      ],
+      "tones": [
+        "中性"
+      ]
+    },
+    {
+      "id": "C114",
+      "sha256": "8fe33d439ef34fd6ceb05eb17e2597b661ed2eb44e507c8c08dcf283bae9f812",
+      "desc": "期待地表示“求求了”",
+      "localNote": "期待地表示“求求了”",
+      "tags": [
+        "请求",
+        "期待"
+      ],
+      "usage": "希望对方答应一个小请求、帮个忙或满足期待时，表达“求求了”。",
+      "intents": [
+        "求助"
+      ],
+      "tones": [
+        "温柔"
+      ]
+    },
+    {
+      "id": "C115",
+      "sha256": "b15908995794e2133baeb8e38075a5bc084c1a72b7a5dbf5140c945a809d13b0",
+      "desc": "看着你，注意着对方",
+      "localNote": "看着你，注意着对方",
+      "tags": [
+        "关注"
+      ],
+      "usage": "把注意力放到对方身上，表示“看着你呢／在听你说”。",
+      "intents": [
+        "陪伴"
+      ],
+      "tones": [
+        "温柔"
+      ]
+    },
+    {
+      "id": "C116",
+      "sha256": "bdd4ef7f4e88be1e8eb02db0b6b3bb4a533b04aa02a5f1f13b12ce5514e3673e",
+      "desc": "犯错后不好意思看对方",
+      "localNote": "犯错后不好意思看对方",
+      "tags": [
+        "认错",
+        "关注"
+      ],
+      "usage": "意识到自己弄错或做了小糗事时，表示心虚、认错或不好意思。",
+      "intents": [
+        "求助"
+      ],
+      "tones": [
+        "温柔"
+      ]
+    },
+    {
+      "id": "C117",
+      "sha256": "ff9801ee60b3fbef1764c7e6e4aad88dd44994196e6412fd3278f8c92bdc4945",
+      "desc": "抠鼻子，带着一点调皮的小笑",
+      "localNote": "抠鼻子，带着一点调皮的小笑",
+      "tags": [
+        "调皮",
+        "轻松"
+      ],
+      "usage": "熟人闲聊或互相打趣时，用随意的小动作轻松接话。",
+      "intents": [
+        "调皮"
+      ],
+      "tones": [
+        "调皮",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C118",
+      "sha256": "aac45f3e92b783d9d551cffb9e3542f5dce3eabeadfaf12d96ce6f2d13b312d2",
+      "desc": "面前摆着餐盘",
+      "localNote": "面前摆着餐盘",
+      "tags": [
+        "吃饭"
+      ],
+      "usage": "表示正在吃饭、要开吃或暂时去吃东西。",
+      "intents": [
+        "吃饭"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C119",
+      "sha256": "a72c0d3df6c57f6831e1d063d4e406c13547517c743e300e3b7e603a0b5b104a",
+      "desc": "懊悔，后悔刚才的事",
+      "localNote": "懊悔，后悔刚才的事",
+      "tags": [
+        "懊悔"
+      ],
+      "usage": "发现做错、错过机会或想起不该做的事时，表达后悔。",
+      "intents": [
+        "难过"
+      ],
+      "tones": [
+        "低落"
+      ]
+    },
+    {
+      "id": "C120",
+      "sha256": "37a42301098ed3e7bcaf757215dd6924f1d5b74d24ee0f2a996bbd463aaeb31d",
+      "desc": "想哭，表达难过",
+      "localNote": "想哭，表达难过",
+      "tags": [
+        "难过"
+      ],
+      "usage": "觉得伤心、委屈或想哭时，表达自己的难过。",
+      "intents": [
+        "难过"
+      ],
+      "tones": [
+        "低落"
+      ]
+    },
+    {
+      "id": "C121",
+      "sha256": "6793f7848bdc1f27c6f73e626ca94a9d957731ca97c34cdcd16459ff2700af60",
+      "desc": "来回走动，等着事情推进",
+      "localNote": "来回走动，等着事情推进",
+      "tags": [
+        "等待"
+      ],
+      "usage": "等回复、等人或等事情推进时，表达还在等候。",
+      "intents": [
+        "等待"
+      ],
+      "tones": [
+        "中性"
+      ]
+    },
+    {
+      "id": "C122",
+      "sha256": "c55cc16d6f1f9d874ce1e563ba76bb897f0812341a56c806480c029ea2c017fa",
+      "desc": "期待吃饭、等着开吃",
+      "localNote": "期待吃饭、等着开吃",
+      "tags": [
+        "等饭",
+        "吃饭",
+        "期待"
+      ],
+      "usage": "饭还没好、正在等开饭或期待美食时，表达“等着吃”。",
+      "intents": [
+        "吃饭"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C123",
+      "sha256": "507278925891edee9ae5e1e0febe6122ed3938d6b3200a9f6259b1d8ef2c578f",
+      "desc": "坐沙发打哈欠",
+      "localNote": "坐沙发打哈欠",
+      "tags": [
+        "困倦",
+        "疲惫"
+      ],
+      "usage": "想睡、犯困或撑不住精神时，表示“我困了”。",
+      "intents": [
+        "困倦"
+      ],
+      "tones": [
+        "疲惫"
+      ]
+    },
+    {
+      "id": "C124",
+      "sha256": "060a2779aa6fdd7fa992d2dba09dc0692c4208233fbbaa6a5d4de3293d233215",
+      "desc": "开心、轻松，玩耍",
+      "localNote": "开心、轻松，玩耍",
+      "tags": [
+        "开心",
+        "玩耍"
+      ],
+      "usage": "遇到开心的事、收到好消息或回应让自己高兴的话。",
+      "intents": [
+        "开心"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C125",
+      "sha256": "8f1114d9f9773aaf154becdcb8cfa24e3fb66ef3ae7c0eea9973f17de6ca68bb",
+      "desc": "正在吃东西",
+      "localNote": "正在吃东西",
+      "tags": [
+        "吃饭"
+      ],
+      "usage": "表示正在吃饭、要开吃或暂时去吃东西。",
+      "intents": [
+        "吃饭"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C126",
+      "sha256": "bd6bd0da187358795f80a2c7b25d71449e536638375dd9779427737cabe5051f",
+      "desc": "桌前闭眼点头",
+      "localNote": "桌前闭眼点头",
+      "tags": [
+        "困倦",
+        "疲惫"
+      ],
+      "usage": "想睡、犯困或撑不住精神时，表示“我困了”。",
+      "intents": [
+        "困倦"
+      ],
+      "tones": [
+        "疲惫"
+      ]
+    },
+    {
+      "id": "C127",
+      "sha256": "ac60bf33ed732a4b77f60151709c18a2c9b8e8f0a2936fa54da6e32e3c1c5044",
+      "desc": "突然冒出来吓你一下",
+      "localNote": "突然冒出来吓你一下",
+      "tags": [
+        "吓唬"
+      ],
+      "usage": "熟人之间突然冒出来、开玩笑吓一下对方，制造一点惊喜。",
+      "intents": [
+        "调皮"
+      ],
+      "tones": [
+        "调皮",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C128",
+      "sha256": "7cc480b1f221e6202c980cee27addfe51d38258b2f553a72be3b990af0f45278",
+      "desc": "被撵着跑，赶紧逃开",
+      "localNote": "被撵着跑，赶紧逃开",
+      "tags": [
+        "逃跑"
+      ],
+      "usage": "被追着闹、开玩笑地躲避或想赶紧溜走时使用。",
+      "intents": [
+        "离开"
+      ],
+      "tones": [
+        "中性",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C129",
+      "sha256": "5cc0c09eb832eb202fb1418810b8067452f9116f5d3a63daebebcb98b681fc2d",
+      "desc": "喜欢，表达好感",
+      "localNote": "喜欢，表达好感",
+      "tags": [
+        "喜欢"
+      ],
+      "usage": "看到喜欢的东西、听到合心意的话或想表达好感时使用。",
+      "intents": [
+        "开心"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C130",
+      "sha256": "8d3a0743e1ac8bce0efb48b4ca5d4b6fccb023bb61e9ff08b8fc12274987c8da",
+      "desc": "活动身体，做运动",
+      "localNote": "活动身体，做运动",
+      "tags": [
+        "运动"
+      ],
+      "usage": "表示正在锻炼、准备运动，或回应运动和活动身体的话题。",
+      "intents": [
+        "运动"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C131",
+      "sha256": "59143271c3c5d4bef804266ed4eda0203454960963778b984aceb61fdb447c29",
+      "desc": "看书学习，认真记录",
+      "localNote": "看书学习，认真记录",
+      "tags": [
+        "学习"
+      ],
+      "usage": "正在看书、学习或想认真记下对方说的话时使用。",
+      "intents": [
+        "思考"
+      ],
+      "tones": [
+        "中性"
+      ]
+    },
+    {
+      "id": "C132",
+      "sha256": "b5f331897f57b04ca4a52de55749b24109b0a2b803b3e4ad3911b2cf738cc0fb",
+      "desc": "躺在床上玩手机",
+      "localNote": "躺在床上玩手机",
+      "tags": [
+        "休闲"
+      ],
+      "usage": "休息时吃零食、刷手机或随意消磨时间，分享悠闲的状态。",
+      "intents": [
+        "放松"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C133",
+      "sha256": "9f9b2738a4bdf2c609490deff3a5fa88a9c2238bc4cfa5ac5c13a9ac3af146f1",
+      "desc": "拿着食物啃",
+      "localNote": "拿着食物啃",
+      "tags": [
+        "吃饭"
+      ],
+      "usage": "表示正在吃饭、要开吃或暂时去吃东西。",
+      "intents": [
+        "吃饭"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C134",
+      "sha256": "5c982c71ed808177621cc590b76a38d4c37d323d196893029ae66415ef4c9bd1",
+      "desc": "oi，叫住对方",
+      "localNote": "oi，叫住对方",
+      "tags": [
+        "招呼"
+      ],
+      "usage": "想叫住对方、引起注意或打个招呼时，用“oi／喂”。",
+      "intents": [
+        "问候"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C135",
+      "sha256": "1f475f19931b90034907186f3abf16eceb74bc70a27fc243c98d93fcd1a2b185",
+      "desc": "你看他，引起对方注意",
+      "localNote": "你看他，引起对方注意",
+      "tags": [
+        "指认"
+      ],
+      "usage": "想让对方注意第三个人或某个行为时，表示“你看他”。",
+      "intents": [
+        "围观"
+      ],
+      "tones": [
+        "中性",
+        "调皮"
+      ]
+    },
+    {
+      "id": "C136",
+      "sha256": "70006266046c7044344398882159190b74ce5f8b9813388a81faedb33d6c3d73",
+      "desc": "喝水",
+      "localNote": "喝水",
+      "tags": [
+        "喝水"
+      ],
+      "usage": "表示去喝口水、正在喝水，或轻松提醒对方补水。",
+      "intents": [
+        "休息"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C137",
+      "sha256": "f676f2f8df7caf3933d035e6f21b5e6423557b812ec15aee4f7a5051d6dd603d",
+      "desc": "想哭，表达难过",
+      "localNote": "想哭，表达难过",
+      "tags": [
+        "难过",
+        "委屈"
+      ],
+      "usage": "觉得伤心、委屈或想哭时，表达自己的难过。",
+      "intents": [
+        "难过"
+      ],
+      "tones": [
+        "低落"
+      ]
+    },
+    {
+      "id": "C138",
+      "sha256": "74b1816bbb34d6db7a162606704ce3c96c2f9c58cee80474c9cb2840dbf9a975",
+      "desc": "刷牙、洗漱",
+      "localNote": "刷牙、洗漱",
+      "tags": [
+        "洗漱"
+      ],
+      "usage": "正在刷牙、准备洗漱或要稍后再回消息时使用。",
+      "intents": [
+        "离开"
+      ],
+      "tones": [
+        "中性",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C139",
+      "sha256": "07c6b738e9e2fc8239f70067771146127027fb834368c0e0749b161c0db6bfc4",
+      "desc": "耍帅，故意摆酷",
+      "localNote": "耍帅，故意摆酷",
+      "tags": [
+        "耍帅"
+      ],
+      "usage": "熟人之间摆个酷姿态、接住夸奖或开玩笑地炫一下。",
+      "intents": [
+        "得意"
+      ],
+      "tones": [
+        "调皮",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C140",
+      "sha256": "7304af3df72c28b3019b3ab864b6a5d981611645b99ccc090fdba4f39e8d636b",
+      "desc": "向对方抬头，打个招呼",
+      "localNote": "向对方抬头，打个招呼",
+      "tags": [
+        "招呼",
+        "回应"
+      ],
+      "usage": "刚见面、被叫到或想引起对方注意时，用“oi／嗨”回应。",
+      "intents": [
+        "问候"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C141",
+      "sha256": "f0f93406dc8be1803607089097263c8bf8668ad781926fc3e85a63588ee69601",
+      "desc": "骑车驶来，表示“来咯”",
+      "localNote": "骑车驶来，表示“来咯”",
+      "tags": [
+        "到场"
+      ],
+      "usage": "回应呼唤、加入聊天或答应过来时，表示“来咯／我到了”。",
+      "intents": [
+        "问候"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C142",
+      "sha256": "76c61cea0787e971ead809c277936a6c0781d6f4aab7eb7b80c4cea46288cd89",
+      "desc": "侧躺盖着被子",
+      "localNote": "侧躺盖着被子",
+      "tags": [
+        "睡觉"
+      ],
+      "usage": "准备上床、已经躺下或要结束聊天睡觉时，表示去睡了。",
+      "intents": [
+        "睡觉"
+      ],
+      "tones": [
+        "温柔",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C143",
+      "sha256": "3bb08954c5254aa16e9438b1f11ce4c0f06a8beefb4183438181a17813a055b5",
+      "desc": "生气，明显不高兴",
+      "localNote": "生气，明显不高兴",
+      "tags": [
+        "生气"
+      ],
+      "usage": "对某件事明显不满、恼火或想抗议时，表达生气。",
+      "intents": [
+        "生气"
+      ],
+      "tones": [
+        "生气"
+      ]
+    },
+    {
+      "id": "C144",
+      "sha256": "3196f88dc4310f9e3e87f26cae15eb390b622ee95d78515562eb383a2266f967",
+      "desc": "生气，明显不高兴",
+      "localNote": "生气，明显不高兴",
+      "tags": [
+        "生气"
+      ],
+      "usage": "对某件事明显不满、恼火或想抗议时，表达生气。",
+      "intents": [
+        "生气"
+      ],
+      "tones": [
+        "生气"
+      ]
+    },
+    {
+      "id": "C145",
+      "sha256": "c7b94a48f9c2c4c2e5fd66cb43041d5b66ee13947d4c3ccc635c0f01700d0afe",
+      "desc": "着急，等不及了",
+      "localNote": "着急，等不及了",
+      "tags": [
+        "着急"
+      ],
+      "usage": "等得着急、担心来不及或事情卡住时，表达焦急。",
+      "intents": [
+        "催促"
+      ],
+      "tones": [
+        "调皮"
+      ]
+    },
+    {
+      "id": "C146",
+      "sha256": "790860b3b386fbb493fc3587cf03969b435e22698bce5377fa4ace31af52e3cd",
+      "desc": "跺脚表达着急或小脾气",
+      "localNote": "跺脚表达着急或小脾气",
+      "tags": [
+        "不满"
+      ],
+      "usage": "被逗到或有小意见时，用“哼”表达轻微不满和小脾气。",
+      "intents": [
+        "抗议"
+      ],
+      "tones": [
+        "调皮"
+      ]
+    },
+    {
+      "id": "C147",
+      "sha256": "fbd0a21d3865de496014443a3394d97fecfb8f6beab7b649365a3a47fbb70eb5",
+      "desc": "来到镜头前比耶",
+      "localNote": "来到镜头前比耶",
+      "tags": [
+        "庆祝"
+      ],
+      "usage": "轻快地出场、回应拍照或分享小小的好消息时，比耶表示开心。",
+      "intents": [
+        "庆祝"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C148",
+      "sha256": "19fdd180ef393e0e55cd56da57f6f32edc57b6a0f58fa9331349fef6bb8fafc8",
+      "desc": "抱着玩偶坐着",
+      "localNote": "抱着玩偶坐着",
+      "tags": [
+        "安慰",
+        "拥抱"
+      ],
+      "usage": "回应对方的疲惫或委屈，表达“抱抱你／我陪着你”。",
+      "intents": [
+        "安慰"
+      ],
+      "tones": [
+        "温柔"
+      ]
+    },
+    {
+      "id": "C149",
+      "sha256": "9178b79eff7c2d185c007c4a6e85f1b4d657b2f192dfff56df2f1bcc425b5d62",
+      "desc": "展示强壮，自豪又骄傲",
+      "localNote": "展示强壮，自豪又骄傲",
+      "tags": [
+        "自信",
+        "得意"
+      ],
+      "usage": "展示精神、力量或能力时，表达“看我的／我可以”。",
+      "intents": [
+        "得意"
+      ],
+      "tones": [
+        "调皮",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C150",
+      "sha256": "381288a77a5a1157220829fe0866d33de58e18167e81300fb879b6530d087859",
+      "desc": "偷偷溜走",
+      "localNote": "偷偷溜走",
+      "tags": [
+        "离开"
+      ],
+      "usage": "准备暂时离开聊天、去忙别的事情，或开玩笑地表示“我先溜了”。",
+      "intents": [
+        "离开"
+      ],
+      "tones": [
+        "中性",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C151",
+      "sha256": "4a9fbbb724b89e84a7e5c43f0bf16b5d22e7aab2e53f6c79597afb178f76082a",
+      "desc": "带着笑和惊讶询问“怎么了”",
+      "localNote": "带着笑和惊讶询问“怎么了”",
+      "tags": [
+        "疑惑"
+      ],
+      "usage": "没听懂、突然被叫到或发现情况不对时，询问“怎么了”。",
+      "intents": [
+        "疑惑"
+      ],
+      "tones": [
+        "中性"
+      ]
+    },
+    {
+      "id": "C152",
+      "sha256": "96a673f10e9d81784b399cfaae444809be242203e0eb9858ea7a50fe4f0da4ae",
+      "desc": "困倦中带点难过，趴着打哈欠",
+      "localNote": "困倦中带点难过，趴着打哈欠",
+      "tags": [
+        "困倦",
+        "低落"
+      ],
+      "usage": "又困又有些低落、没精神继续聊时，表达想休息的状态。",
+      "intents": [
+        "困倦"
+      ],
+      "tones": [
+        "疲惫"
+      ]
+    },
+    {
+      "id": "C153",
+      "sha256": "a8b39e6345b4fb1b913903f22a2881168f18c06b9a6e31921ab84ab8fda8ee7c",
+      "desc": "来咯，前来回应",
+      "localNote": "来咯，前来回应",
+      "tags": [
+        "到场"
+      ],
+      "usage": "回应呼唤、加入聊天或答应过来时，表示“来咯／我到了”。",
+      "intents": [
+        "问候"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C154",
+      "sha256": "044666e6a4e38c59250d8a1e1f4fbc17c1eaf1a8c3d4ca2c5112ade9295df2f2",
+      "desc": "表示“等我一下”",
+      "localNote": "表示“等我一下”",
+      "tags": [
+        "稍等"
+      ],
+      "usage": "自己还没准备好、正在赶来或需要一点时间时，请对方等一下。",
+      "intents": [
+        "等待"
+      ],
+      "tones": [
+        "中性"
+      ]
+    },
+    {
+      "id": "C155",
+      "sha256": "7a42980ec9f8d6b2a0d5e38e5a06948a08c793da620e3cb50a509d667c0f3ddf",
+      "desc": "轻松玩耍",
+      "localNote": "轻松玩耍",
+      "tags": [
+        "玩耍"
+      ],
+      "usage": "正在玩、准备去玩，或回应轻松活跃的玩笑和邀请。",
+      "intents": [
+        "玩耍"
+      ],
+      "tones": [
+        "轻松",
+        "调皮"
+      ]
+    },
+    {
+      "id": "C156",
+      "sha256": "a361a1760f7d0b1c80dec5ab7887b1bda71843264fabe055e7afa779c544f57a",
+      "desc": "搬着凳子来了，准备坐下围观",
+      "localNote": "搬着凳子来了，准备坐下围观",
+      "tags": [
+        "围观"
+      ],
+      "usage": "对方开始讲故事、分享后续或有热闹可看时，表示“搬好凳子，等你讲”。",
+      "intents": [
+        "围观"
+      ],
+      "tones": [
+        "中性",
+        "调皮"
+      ]
+    },
+    {
+      "id": "C157",
+      "sha256": "64ee8516271d79971f43bdbe67b8ad52f2578b71eb684683be554921cb166002",
+      "desc": "捧着食物吃",
+      "localNote": "捧着食物吃",
+      "tags": [
+        "吃饭"
+      ],
+      "usage": "表示正在吃饭、要开吃或暂时去吃东西。",
+      "intents": [
+        "吃饭"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C158",
+      "sha256": "edc7bd3b88db4d2c7164fecf3ca665a9ed079a7879680879b38784a2b17bb40c",
+      "desc": "到处寻找，探着看",
+      "localNote": "到处寻找，探着看",
+      "tags": [
+        "寻找"
+      ],
+      "usage": "正在找人、找东西或确认对方在哪儿时，表示“我找找／你在哪”。",
+      "intents": [
+        "疑惑"
+      ],
+      "tones": [
+        "中性"
+      ]
+    },
+    {
+      "id": "C159",
+      "sha256": "36ed6fbbd88ce5abfda558a6074bf3880b730f1fb7bfd0df128606cc1feaae8c",
+      "desc": "树旁坐着",
+      "localNote": "树旁坐着",
+      "tags": [
+        "休息"
+      ],
+      "usage": "暂时停下来、歇一会儿或恢复精神时，说明自己在休息。",
+      "intents": [
+        "休息"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C160",
+      "sha256": "4dc5c83a4f99c210282c37c2a91a83ab0063e37d5aab560a68d7bdd22ddb596b",
+      "desc": "在门框下探身",
+      "localNote": "在门框下探身",
+      "tags": [
+        "围观",
+        "调皮"
+      ],
+      "usage": "想听后续、凑热闹或安静关注聊天时，表示“我来看看”。",
+      "intents": [
+        "围观"
+      ],
+      "tones": [
+        "中性",
+        "调皮"
+      ]
+    },
+    {
+      "id": "C161",
+      "sha256": "20ff5f1b5e0659473859542a4c5a27d263e89401b55c139ca6a5859e503cd11e",
+      "desc": "病了，身体不舒服",
+      "localNote": "病了，身体不舒服",
+      "tags": [
+        "不舒服"
+      ],
+      "usage": "感觉不舒服、生病或没精神时，说明自己的状态并表示想休息。",
+      "intents": [
+        "疲惫"
+      ],
+      "tones": [
+        "疲惫"
+      ]
+    },
+    {
+      "id": "C162",
+      "sha256": "9843bce15569d1285e92bdd6d5becfe00f49c53e61b37fb50ca637c0c7f2674d",
+      "desc": "等着吃饭",
+      "localNote": "等着吃饭",
+      "tags": [
+        "等饭",
+        "等待"
+      ],
+      "usage": "饭还没好、正在等开饭或期待美食时，表达“等着吃”。",
+      "intents": [
+        "吃饭"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C163",
+      "sha256": "620ff9755295cc04a95c659e3a2f6420102c7badfc614c0af605a3f72d84b28a",
+      "desc": "哭着抹眼泪",
+      "localNote": "哭着抹眼泪",
+      "tags": [
+        "难过"
+      ],
+      "usage": "觉得伤心、委屈或想哭时，表达自己的难过。",
+      "intents": [
+        "难过"
+      ],
+      "tones": [
+        "低落"
+      ]
+    },
+    {
+      "id": "C164",
+      "sha256": "dfe5d576d9dae571e6421809328d326e15f66f35242a9de8ab2b3c4e99be426a",
+      "desc": "戴着帽子泡澡",
+      "localNote": "戴着帽子泡澡",
+      "tags": [
+        "洗澡"
+      ],
+      "usage": "正在洗澡、准备去洗澡或要晚点回复时，说明暂时离开。",
+      "intents": [
+        "离开"
+      ],
+      "tones": [
+        "中性",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C165",
+      "sha256": "02dab8c693aa8e82653de9e40354381f39b99adb0d8a63cd763f8921e895220c",
+      "desc": "滑滑梯时张嘴笑",
+      "localNote": "滑滑梯时张嘴笑",
+      "tags": [
+        "开心",
+        "玩耍"
+      ],
+      "usage": "遇到开心的事、收到好消息或回应让自己高兴的话。",
+      "intents": [
+        "开心"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C166",
+      "sha256": "88a6a1c9bbd869c38b3b64fd89ad01732ed4cee9328014577cb7b03c06358ab7",
+      "desc": "躺在泡泡中洗澡",
+      "localNote": "躺在泡泡中洗澡",
+      "tags": [
+        "洗澡"
+      ],
+      "usage": "正在洗澡、准备去洗澡或要晚点回复时，说明暂时离开。",
+      "intents": [
+        "离开"
+      ],
+      "tones": [
+        "中性",
+        "轻松"
+      ]
+    },
+    {
+      "id": "C167",
+      "sha256": "a82cc58d6b8d687ad4fb613bc5f58ae390bd7f694e24515716b847ffd8c695c2",
+      "desc": "开心地说“yeah”",
+      "localNote": "开心地说“yeah”",
+      "tags": [
+        "庆祝"
+      ],
+      "usage": "事情顺利、完成任务或值得高兴时，用“耶”表示开心和庆祝。",
+      "intents": [
+        "庆祝"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C168",
+      "sha256": "9ab96d91aef191fde4c8ab641d2e5f406bacc24b2c1a46cc15a9b6ebd85a16a7",
+      "desc": "举手示意想参与",
+      "localNote": "举手示意想参与",
+      "tags": [
+        "自荐"
+      ],
+      "usage": "回应“谁来／谁知道”，想参与、报名或主动承担一件事时举手。",
+      "intents": [
+        "期待"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C169",
+      "sha256": "49101a7ee2690739af1f0f532aac84a8401965b739789d00a29efa440b348f87",
+      "desc": "滑梯上张嘴笑",
+      "localNote": "滑梯上张嘴笑",
+      "tags": [
+        "开心"
+      ],
+      "usage": "遇到开心的事、收到好消息或回应让自己高兴的话。",
+      "intents": [
+        "开心"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C170",
+      "sha256": "9501d506982cc94e7dcee79ebb488676d043540b43b9866a17d8b3f41472c251",
+      "desc": "扑倒在沙发上",
+      "localNote": "扑倒在沙发上",
+      "tags": [
+        "休息"
+      ],
+      "usage": "暂时停下来、歇一会儿或恢复精神时，说明自己在休息。",
+      "intents": [
+        "休息"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C171",
+      "sha256": "59cc4729f0b401536b4c698b2d44aa2eccfb9065ff65198f680ede2aa1dfa6d4",
+      "desc": "乖乖地待着",
+      "localNote": "乖乖地待着",
+      "tags": [
+        "乖巧"
+      ],
+      "usage": "温顺地答应、表示会配合，或在亲近的聊天里乖乖等候。",
+      "intents": [
+        "陪伴"
+      ],
+      "tones": [
+        "温柔"
+      ]
+    },
+    {
+      "id": "C172",
+      "sha256": "c0a1569fe68bb98aef061537bbf4960b88f04033408c566582d3454aea10c7b1",
+      "desc": "拿着书看书",
+      "localNote": "拿着书看书",
+      "tags": [
+        "学习"
+      ],
+      "usage": "正在看书、学习或想认真记下对方说的话时使用。",
+      "intents": [
+        "思考"
+      ],
+      "tones": [
+        "中性"
+      ]
+    },
+    {
+      "id": "C173",
+      "sha256": "6cc84fc83c61e588883dc1ba47aa3a132e4176124a3b47d89fd1df35e0b0612e",
+      "desc": "转身抬手",
+      "localNote": "转身抬手",
+      "tags": [
+        "问候"
+      ],
+      "usage": "见面、上线或开始聊天时，轻松地打个招呼。",
+      "intents": [
+        "问候"
+      ],
+      "tones": [
+        "轻松",
+        "温柔"
+      ]
+    },
+    {
+      "id": "C174",
+      "sha256": "38a682f76b772532336d5a4fd9d41968de70bb5e97d15ddcd5239ab48cbf3683",
+      "desc": "趴在桌上",
+      "localNote": "趴在桌上",
+      "tags": [
+        "困倦",
+        "疲惫"
+      ],
+      "usage": "想睡、犯困或撑不住精神时，表示“我困了”。",
+      "intents": [
+        "困倦"
+      ],
+      "tones": [
+        "疲惫"
+      ]
+    },
+    {
+      "id": "C175",
+      "sha256": "4081199a90c53baa0a0ca693c77a9b666be1fea45e0db539f768cdbd3b9a6e0a",
+      "desc": "穿冬衣跑步",
+      "localNote": "穿冬衣跑步",
+      "tags": [
+        "运动"
+      ],
+      "usage": "表示正在锻炼、准备运动，或回应运动和活动身体的话题。",
+      "intents": [
+        "运动"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C176",
+      "sha256": "05e0062877b8c9e266180fd2af177e2e60b32d334e0c69d5477d0c672c80d430",
+      "desc": "询问“怎么了”",
+      "localNote": "询问“怎么了”",
+      "tags": [
+        "疑惑"
+      ],
+      "usage": "没听懂、突然被叫到或发现情况不对时，询问“怎么了”。",
+      "intents": [
+        "疑惑"
+      ],
+      "tones": [
+        "中性"
+      ]
+    },
+    {
+      "id": "C177",
+      "sha256": "c927d27694ddda9f13404a2121e1036fd0caa2bdb356e1618c17d3e0c67878aa",
+      "desc": "开心地玩耍",
+      "localNote": "开心地玩耍",
+      "tags": [
+        "开心",
+        "玩耍"
+      ],
+      "usage": "正在玩、玩得高兴或回应一起玩的邀请时，表达开心和活力。",
+      "intents": [
+        "开心",
+        "玩耍"
+      ],
+      "tones": [
+        "轻松",
+        "调皮"
+      ]
+    },
+    {
+      "id": "C178",
+      "sha256": "792670ac3b3c2c619cf54b9d955aeeee4799cdef68a404058846f8663f997103",
+      "desc": "在雪地打滚",
+      "localNote": "在雪地打滚",
+      "tags": [
+        "玩耍",
+        "调皮"
+      ],
+      "usage": "正在玩、准备去玩，或回应轻松活跃的玩笑和邀请。",
+      "intents": [
+        "玩耍"
+      ],
+      "tones": [
+        "轻松",
+        "调皮"
+      ]
+    },
+    {
+      "id": "C179",
+      "sha256": "0c26265101b7c5abcf5ae88606e14fbb11aed18c0a1da52b5d5e38607d518755",
+      "desc": "轻松地跳舞",
+      "localNote": "轻松地跳舞",
+      "tags": [
+        "放松",
+        "开心"
+      ],
+      "usage": "听音乐、休闲放松或想轻松晃一晃时，用跳舞表达自在和好心情。",
+      "intents": [
+        "放松"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    },
+    {
+      "id": "C180",
+      "sha256": "0e357705551d5d09b13959ee89fac89c7503314524382d97ad3d6b60b29b7811",
+      "desc": "戴着耳机听音乐、跳舞",
+      "localNote": "戴着耳机听音乐、跳舞",
+      "tags": [
+        "放松",
+        "开心"
+      ],
+      "usage": "听音乐、休闲放松或想轻松晃一晃时，用跳舞表达自在和好心情。",
+      "intents": [
+        "放松"
+      ],
+      "tones": [
+        "轻松"
+      ]
+    }
+  ]
+}
