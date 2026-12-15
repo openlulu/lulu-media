@@ -1,5 +1,9 @@
 # 水豚噜噜 · 视频清单
 
+[打开噜噜放映室](https://openlulu.github.io/lulu-media/) · [查看发布记录](https://github.com/openlulu/lulu-media/actions/workflows/pages.yml)
+
+页面默认按最新发布排序，可按日期或关键词搜索。点封面播放视频，点同一期的表情预览 GIF，点下载按钮保存原片或 GIF。每次推送到 `main` 后，GitHub Actions 会重新生成封面和兼容浏览器的播放副本，校验通过后发布到 GitHub Pages。
+
 [作者主页](https://www.douyin.com/user/MS4wLjABAAAAxeMJ_tk0kTeL4u1aEtmlTvQRfZSKQvyE03mM8QdakAPYqA-uImaTAtci9KSRO7k6) · 已归档 **137 / 137** 条视频，按北京时间倒序排列。每期目录包含 `video.mp4` 和 2～3 张表情 GIF，共 341 张。
 
 [表情含义与适用场景](GIF.md) · [表情数据清单](gif-catalog.json)
