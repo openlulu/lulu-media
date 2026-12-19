@@ -2,6 +2,33 @@
   "collection": "lulu-curated-20261106",
   "gifs": [
     {
+      "path": "2026-12-18/01.gif",
+      "sha256": "f563b1c1482b6b6bfa083c1af7fa19cbdf374f4aa07ef1ba17e026994ebbd315",
+      "frames_reviewed": 28,
+      "meaning": "悠哉悠哉",
+      "note": "噜噜趴在秋千上，向前荡起时抬头伸爪，荡回时低下头。",
+      "usage": "闲下来享受片刻轻松时",
+      "reference": null
+    },
+    {
+      "path": "2026-12-18/02.gif",
+      "sha256": "7fcb73aba4fe52be203da7a088d21e1bf6d23bc55dd34e015e3ce1798215a8be",
+      "frames_reviewed": 27,
+      "meaning": "再睡五分钟",
+      "note": "噜噜侧躺在蓝被窝里，眼睛睁开一点，两只爪子从脸旁慢慢抬起，嘴巴张开。",
+      "usage": "早上被叫醒还想赖床时",
+      "reference": null
+    },
+    {
+      "path": "2026-12-18/03.gif",
+      "sha256": "f4d9843bc706b604b34627c5de1df9c996d91e9cfb5877e02d9ff7ba946036b4",
+      "frames_reviewed": 27,
+      "meaning": "伸个懒腰～",
+      "note": "近景里噜噜躺在枕头上，爪子从眼前向头顶伸，嘴越张越大，停在伸展的姿势。",
+      "usage": "久坐后准备活动一下时",
+      "reference": null
+    },
+    {
       "path": "2026-12-11/01.gif",
       "sha256": "079daadc634915aa9f24e5ae7dd953e239428fdd5312b3ef8e340c4f3945b0e1",
       "frames_reviewed": 27,
