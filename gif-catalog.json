@@ -2,6 +2,33 @@
   "collection": "lulu-curated-20261106",
   "gifs": [
     {
+      "path": "2026-12-25/01.gif",
+      "sha256": "f38c8e0aae17487d483762be40483a00094078d1167499ac0fe40c082413730d",
+      "frames_reviewed": 25,
+      "meaning": "我来冒个泡",
+      "note": "雪面上先只露出一颗橘子。噜噜顶开积雪探出脑袋，眨了眨眼，睁圆眼睛望着前方。",
+      "usage": "在群里潜水一阵后，出来打声招呼",
+      "reference": null
+    },
+    {
+      "path": "2026-12-25/02.gif",
+      "sha256": "559d44bc154ca91e7ab4f985967fc1afaaed60d0ff74f66e10343049c9730e9e",
+      "frames_reviewed": 27,
+      "meaning": "这下翻车了",
+      "note": "噜噜背对镜头踩着蓝色单板滑行，雪板一歪，扬起一片雪。噜噜侧摔在雪地上，脸贴着雪，转过来眨了眨眼。",
+      "usage": "刚说自己很熟练就失了手，发给朋友自嘲",
+      "reference": null
+    },
+    {
+      "path": "2026-12-25/03.gif",
+      "sha256": "86642b54fe891d532dc3a331a5ad1dfd92d4c968686d3a4c0aa8555abb2fdadd",
+      "frames_reviewed": 27,
+      "meaning": "还好，站稳了",
+      "note": "噜噜往前迈步，身子一晃，张着嘴抬起两只手。它歪向一侧，伸脚撑住，站稳后低头看着脚下。",
+      "usage": "出了点小岔子又及时补救，告诉朋友已经没事了",
+      "reference": null
+    },
+    {
       "path": "2026-12-18/01.gif",
       "sha256": "f563b1c1482b6b6bfa083c1af7fa19cbdf374f4aa07ef1ba17e026994ebbd315",
       "frames_reviewed": 28,
